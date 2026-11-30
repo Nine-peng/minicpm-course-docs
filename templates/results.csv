@@ -1,0 +1,1 @@
+run_id,experiment_id,machine_id,core_commit,config_sha256,model_revision,backend_version,weight_format,kv_cache,batch_size,input_tokens_total,output_tokens_total,repeat_index,status,ttft_ms,request_latency_ms,decode_tokens_per_s,batch_tokens_per_s,peak_rss_mib,peak_vram_mib,quality_metric,quality_score,notes

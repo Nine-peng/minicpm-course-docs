@@ -1,0 +1,22 @@
+# Local environments and secrets
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+# Model assets and caches
+models/
+weights/
+.cache/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+# Temporary exports; curated report/PPT/data files should be tracked
+tmp/
