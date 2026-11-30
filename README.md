@@ -32,6 +32,8 @@ templates/          日志、会议、结果表等可复制模板
 
 组员先阅读 **[成员分工与协作指南](docs/member-guide.md)**：包含个人职责、各自实验与同机对照规则、实验交接和 Git 合并步骤。
 
+组长分派任务可使用 **[模型选型与具体分工方案](docs/selection-and-assignments.md)**：推荐 MiniCPM5-1B，分别以 llama.cpp 和 Transformers 承担量化与缓存/批处理；尚待 M0 验证，不代表已完成选型部署。
+
 1. 阅读 [任务与验收](docs/requirements.md)，确认课程交付物。
 2. 填写 [环境记录](docs/environment.md) 和 [来源登记](references/sources.md)，固定模型 ID、revision、后端版本和硬件。
 3. 按 [分工与里程碑](docs/team-plan.md) 认领任务。
