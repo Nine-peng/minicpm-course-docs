@@ -2,7 +2,7 @@
 
 计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
 
-**当前状态：仓库初始化。尚未选定模型版本、推理后端或完成性能实验。** 初步计划中的 0.5B/1B、INT4/INT8 是待验证选项；显存占用、速度和成绩均不作保证。
+**当前阶段：M0 选型验证，尚未验收通过。** 已有推荐技术路线，尚未冻结实际版本或完成性能实验。组员现在执行 [M0 任务清单](docs/m0-tasks.md)，不用在这一阶段完成全项目工作。
 
 实验安排采用“各自完成实验，按机器分组汇报”：每组优化前后在同一台机器上运行，统一测法，不跨机器混算收益。已登记 `local-laptop-01` 的配置见 [环境记录](docs/environment.md)；其他成员使用 [机器记录模板](templates/environment.md) 新建各自记录。
 
@@ -30,16 +30,23 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
-组员先阅读 **[成员分工与协作指南](docs/member-guide.md)**：包含个人职责、各自实验与同机对照规则、实验交接和 Git 合并步骤。
+阅读顺序：**全项目分工 → M0 当前任务 → 技术选型**；提交时查协作指南，进入正式测量后查实验方案。
 
-组长分派任务可使用 **[模型选型与具体分工方案](docs/selection-and-assignments.md)**：推荐 MiniCPM5-1B + Transformers/PyTorch + bitsandbytes 单后端主线，组合量化、缓存和批处理；尚待 M0 验证，不代表已完成部署。A 彭丽诚（组长）负责加载/量化与协调，B 童晓涵负责推理优化，C 张抒唱负责统一评测与报告。
+| 文件 | 唯一主要作用 | 什么时候看/更新 |
+| --- | --- | --- |
+| [docs/team-plan.md](docs/team-plan.md) | 谁负责什么、M0–M4 阶段与进度、贡献登记 | 全程项目总览；职责和状态只在这里维护 |
+| **[docs/m0-tasks.md](docs/m0-tasks.md)** | **M0 每人要做、交什么、不必做什么及验收条件** | **当前立即执行** |
+| [docs/selection-and-assignments.md](docs/selection-and-assignments.md) | 技术选型理由、候选参数与模块接口；保留历史文件名 | 选型或接口变化时；不再列个人工作清单 |
+| [docs/member-guide.md](docs/member-guide.md) | 日常协作、Git 分支/PR、冲突和借机交接 | 各阶段通用操作手册 |
+| [docs/experiment-plan.md](docs/experiment-plan.md) | E00–E06 正式对照、指标、同机配对和质量口径 | M1–M3；不是 M0 待办表 |
+| [docs/requirements.md](docs/requirements.md) | 课程要求与本组交付边界 | 检查是否满足课程要求 |
+| [docs/environment.md](docs/environment.md) | local-laptop-01 的实际环境记录 | 该机器环境变化时；其他机器独立建记录 |
+| [docs/reproduction.md](docs/reproduction.md) | 验证过的安装/运行/汇总步骤，当前待实现补全 | M1 起逐步完善，M4 按它复现 |
+| [references/sources.md](references/sources.md) | 模型、数据、代码来源与许可 | 获取或更换资源时 |
+| [templates/m0-review.md](templates/m0-review.md) | M0 选型评审填空模板 | 复制到 meetings，再依据真实证据填写 |
+| [report/outline.md](report/outline.md)、[slides/outline.md](slides/outline.md) | 最终报告与答辩提纲 | 各模块补章节，M4 整合 |
 
-1. 阅读 [任务与验收](docs/requirements.md)，确认课程交付物。
-2. 填写 [环境记录](docs/environment.md) 和 [来源登记](references/sources.md)，固定模型 ID、revision、后端版本和硬件。
-3. 按 [分工与里程碑](docs/team-plan.md) 认领任务。
-4. 按 [实验方案](docs/experiment-plan.md) 先完成可重复的基线，再一次改变一个变量。
-5. 每次实验复制 [日志模板](templates/experiment-log.md)，保存原始测量值，并关联核心仓库 commit。
-6. 依据 [复现说明](docs/reproduction.md) 补全命令，最后整理 [项目报告](report/outline.md) 和 [答辩材料](slides/outline.md)。
+运行过程记录在 `logs/`，原始数据及派生结果按 `data/README.md` 归档；讨论与评审放 `meetings/`。同一规则只在对应主文档维护，其他文件通过链接引用。
 
 ## 协作约定
 
