@@ -1,6 +1,6 @@
 # 环境与选型记录
 
-本组统一使用当前这台电脑完成实验，machine_id 为 `local-laptop-01`。硬件信息于 2026-11-30（Asia/Shanghai）通过 Windows CIM、PowerShell 和 NVIDIA-SMI 读取；这是环境清单，不是性能测试结果。三位成员共用此记录，各次实验仍需登记操作者、代码版本和运行条件。
+本页仅记录 `local-laptop-01`，不代表全组必须使用这台电脑。硬件信息于 2026-11-30（Asia/Shanghai）通过 Windows CIM、PowerShell 和 NVIDIA-SMI 读取；这是环境清单，不是性能测试结果。本组采用各自完成实验、按机器分组汇报；其他机器使用 [环境模板](../templates/environment.md) 新建记录，不能复用本页硬件信息。每组优化前后需在同机、相同控制条件下测量。
 
 | 字段 | 值 |
 | --- | --- |

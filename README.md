@@ -4,7 +4,7 @@
 
 **当前状态：仓库初始化。尚未选定模型版本、推理后端或完成性能实验。** 初步计划中的 0.5B/1B、INT4/INT8 是待验证选项；显存占用、速度和成绩均不作保证。
 
-实验统一使用本机 `local-laptop-01`：Ryzen AI 7 H 350（8 核 16 线程）、约 32 GB 内存、RTX 5060 Laptop GPU（8151 MiB 专用显存）。完整信息与待确认的软件环境见 [环境记录](docs/environment.md)。
+实验安排采用“各自完成实验，按机器分组汇报”：每组优化前后在同一台机器上运行，统一测法，不跨机器混算收益。已登记 `local-laptop-01` 的配置见 [环境记录](docs/environment.md)；其他成员使用 [机器记录模板](templates/environment.md) 新建各自记录。
 
 ## 两个仓库
 
@@ -30,7 +30,7 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
-组员先阅读 **[成员分工与协作指南](docs/member-guide.md)**：包含个人职责、本机实验边界、实验交接和 Git 合并步骤。
+组员先阅读 **[成员分工与协作指南](docs/member-guide.md)**：包含个人职责、各自实验与同机对照规则、实验交接和 Git 合并步骤。
 
 1. 阅读 [任务与验收](docs/requirements.md)，确认课程交付物。
 2. 填写 [环境记录](docs/environment.md) 和 [来源登记](references/sources.md)，固定模型 ID、revision、后端版本和硬件。
