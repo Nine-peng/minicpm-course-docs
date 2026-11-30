@@ -30,6 +30,8 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
+组员先阅读 **[成员分工与协作指南](docs/member-guide.md)**：包含个人职责、本机实验边界、实验交接和 Git 合并步骤。
+
 1. 阅读 [任务与验收](docs/requirements.md)，确认课程交付物。
 2. 填写 [环境记录](docs/environment.md) 和 [来源登记](references/sources.md)，固定模型 ID、revision、后端版本和硬件。
 3. 按 [分工与里程碑](docs/team-plan.md) 认领任务。
