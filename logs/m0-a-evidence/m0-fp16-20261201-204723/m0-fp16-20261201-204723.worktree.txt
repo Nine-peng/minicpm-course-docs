@@ -1,0 +1,9 @@
+﻿ M course/.gitignore
+ M course/README.md
+?? course/configs/m0-fp16.json
+?? course/environment-setup.md
+?? course/requirements-m0-lock.txt
+?? course/requirements-m0.txt
+?? course/scripts/check_environment.py
+?? course/scripts/smoke_loader.py
+?? course/src/model_loader.py

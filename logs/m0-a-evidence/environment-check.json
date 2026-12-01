@@ -1,0 +1,71 @@
+{
+  "phase": "M0",
+  "purpose": "smoke",
+  "machine_id": "local-laptop-01",
+  "timestamp": "2026-12-01T15:15:07.483198+08:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "script_sha256": "09959773108d68c79f80a8fbbb0d85529423f2de39b8cf3688b955cc11fbb01e",
+  "core_commit": "f540917b9437aeda9b79210c167928b1684914c7",
+  "core_worktree_status": "M course/.gitignore\n M course/README.md\n?? course/environment-setup.md\n?? course/requirements-m0.txt\n?? course/scripts/check_environment.py",
+  "checks": [
+    {
+      "name": "matmul",
+      "dtype": "torch.float32",
+      "device": "cuda:0",
+      "status": "passed"
+    },
+    {
+      "name": "matmul",
+      "dtype": "torch.float16",
+      "device": "cuda:0",
+      "status": "passed"
+    },
+    {
+      "name": "synthetic_linear",
+      "quantization": "int8",
+      "module": "Linear8bitLt",
+      "weight_dtype": "torch.int8",
+      "output_dtype": "torch.float16",
+      "device": "cuda:0",
+      "relative_l2_error": 0.0065103438682854176,
+      "status": "passed"
+    },
+    {
+      "name": "synthetic_linear",
+      "quantization": "nf4",
+      "module": "Linear4bit",
+      "weight_dtype": "torch.uint8",
+      "output_dtype": "torch.float16",
+      "device": "cuda:0",
+      "relative_l2_error": 0.09288095682859421,
+      "status": "passed"
+    }
+  ],
+  "versions": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "huggingface-hub": "2.5.0"
+  },
+  "cuda_available": true,
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "compiled_arches": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "status": "passed"
+}

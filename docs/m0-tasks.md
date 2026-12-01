@@ -7,7 +7,7 @@
 ## 1. 开始前共同确认
 
 - 阅读 [技术选型](selection-and-assignments.md)：候选模型、后端与精度组合以该文件为准。
-- A/B/C 各登记自己实际使用的机器。A 已有 [local-laptop-01](environment.md)，只补软件变化；其他机器复制 [环境模板](../templates/environment.md)。
+- A/B/C 各登记自己实际使用的机器。A 已有 [local-laptop-01](environment-A.md)，只补软件变化；其他机器复制 [环境模板](../templates/environment.md)。
 - 约定最小接口：A 加载 model/tokenizer，B 接收这个对象生成，C 记录配置、状态与证据。
 - 使用核心仓库现有 `course/benchmarks/prompts.smoke.jsonl` 三条短输入；初始生成上限 32 tokens、确定性生成、非思考模式。保存实际参数与输出，提前 EOS 不等于失败。
 - 每个冒烟配置先成功跑一次即可，不要求预热 2 次/重复 5 次。该重复测量规则适用于后续正式实验。
