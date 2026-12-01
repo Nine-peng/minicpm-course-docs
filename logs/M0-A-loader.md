@@ -161,3 +161,11 @@ B 从核心分支获取 `course/environment-setup.md`、`course/requirements-m0-
 ### 提交对应关系
 
 核心提交：`fffc0682214b96bd7cc238d9d93765e8f6af04a8`。原始运行仍保留起点 HEAD 与未提交状态；提交仅归档相同实现及交接文档，不伪称原运行是在此提交检出后进行。归档脚本/配置已逐字节与提交前工作区核对，全部匹配。
+
+### 发布状态
+
+- 核心本地提交：`fffc0682214b96bd7cc238d9d93765e8f6af04a8`；资料证据本地提交：`36b58c44ce5b03b1f55544dfb35684f20071e6ec`（本发布状态将在后续资料提交补充）。
+- 2026-12-01 尝试推送核心分支：首次 HTTPS 连接被重置，HTTP/1.1 重试连接 github.com:443 失败；远端任务分支未确认发布。
+- GitHub 插件能够确认已登录 Nine-peng，但上传 Git blob 返回 403 Resource not accessible by integration；未创建远端提交或 PR。gh CLI 尚未登录。
+- 本地已准备 B 接入说明和两份 PR 描述。待恢复本机 GitHub 连接及 Git 推送认证，或授予 GitHub 插件相应仓库写权限后，继续发布两个分支、创建目标为组内 main 的 PR 并互链。
+- B 接入、C 审阅、PR 互链与合并均未完成；不把本地提交等同于远端交接完成。
