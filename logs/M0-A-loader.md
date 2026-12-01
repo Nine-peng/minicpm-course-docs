@@ -162,10 +162,24 @@ B 从核心分支获取 `course/environment-setup.md`、`course/requirements-m0-
 
 核心提交：`fffc0682214b96bd7cc238d9d93765e8f6af04a8`。原始运行仍保留起点 HEAD 与未提交状态；提交仅归档相同实现及交接文档，不伪称原运行是在此提交检出后进行。归档脚本/配置已逐字节与提交前工作区核对，全部匹配。
 
-### 发布状态
+### 首次发布受阻记录（已于下文解决）
 
 - 核心本地提交：`fffc0682214b96bd7cc238d9d93765e8f6af04a8`；资料证据本地提交：`36b58c44ce5b03b1f55544dfb35684f20071e6ec`（本发布状态将在后续资料提交补充）。
 - 2026-12-01 尝试推送核心分支：首次 HTTPS 连接被重置，HTTP/1.1 重试连接 github.com:443 失败；远端任务分支未确认发布。
 - GitHub 插件能够确认已登录 Nine-peng，但上传 Git blob 返回 403 Resource not accessible by integration；未创建远端提交或 PR。gh CLI 尚未登录。
 - 本地已准备 B 接入说明和两份 PR 描述。待恢复本机 GitHub 连接及 Git 推送认证，或授予 GitHub 插件相应仓库写权限后，继续发布两个分支、创建目标为组内 main 的 PR 并互链。
 - B 接入、C 审阅、PR 互链与合并均未完成；不把本地提交等同于远端交接完成。
+
+### 发布完成与审阅入口（2026-12-01）
+
+Git HTTPS 仍发生连接重置，改用已登录 Nine-peng 的 GitHub CLI 官方 Git Data API 上传对象。逐项验证 blob、tree 和 commit SHA，远端与本地一致，未重写实验代码或原始证据。
+
+- 核心分支 feat/m0-model-loader：`fffc0682214b96bd7cc238d9d93765e8f6af04a8`；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1)。
+- 资料分支 docs/m0-a-evidence：原证据提交 `36b58c44ce5b03b1f55544dfb35684f20071e6ec`、受阻记录提交 `6f835ec1dc879b5d16259c71edc76a754edc0b96` 均已发布，本节由后续文档提交补充；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1)。
+- 两 PR 描述互链，均以组内 main 为目标；未合并。此前 CLI 未登录的问题已解决，插件写接口仍 403，发布使用 CLI。
+- B 可以获取核心任务分支，按 course/fp16-handoff.md 建立自己的 feat/m0-inference-smoke 分支并接入 FP16；无需等待量化实现。B 实际接入尚未验收。
+- C 按组内分工审阅 A。未代替 C 审阅、未将 PR 合并或整体 M0 标为通过。
+
+- [x] 两仓库任务分支已发布，PR 已创建并互链。
+- [ ] C 完成代码和证据审阅。
+- [ ] B 完成共享接口接入。
