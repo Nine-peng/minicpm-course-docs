@@ -183,3 +183,11 @@ Git HTTPS 仍发生连接重置，改用已登录 Nine-peng 的 GitHub CLI 官�
 - [x] 两仓库任务分支已发布，PR 已创建并互链。
 - [ ] C 完成代码和证据审阅。
 - [ ] B 完成共享接口接入。
+
+### 2026-12-02 B 的 FP16 借机执行
+
+已接收 B 提供的 inference.py 和 smoke_inference.py，原版首次运行因加载配置缺失 device 失败。A（Codex 协助）在独立 test/m0-b-local-validation 分支完成接口、GPU 输入、非思考模板和 EOS/padding 计数适配，实际执行提交为 `3360671c53e03c5ea2c0f30b9196f1a189b78d75`。
+
+实现人记 B 童晓涵，执行人记 A 彭丽诚；适配另列 A（Codex 协助）。FP16 的 cache=on/batch=1、cache=off/batch=1、cache=on/batch=2 共三组通过，退出码 0。缓存开关及单条/批量的共同请求输出、token 数、停止原因一致，批量左 padding 和 ID 映射已核验。原始代码不能直接通过，不能隐去适配。
+
+完整证据和命令见 [B 借机执行记录](m0-b-local-validation/20261202-fp16/README.md)。INT8/NF4 六组尚未执行，B/C 审阅与整体 M0 评审未完成。本次代码及证据暂仅本地归档，未自动上传或替用户发送给 B。

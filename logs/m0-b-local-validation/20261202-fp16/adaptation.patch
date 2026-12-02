@@ -1,0 +1,196 @@
+diff --git a/course/scripts/smoke_inference.py b/course/scripts/smoke_inference.py
+index 5613d39..c1f3432 100644
+--- a/course/scripts/smoke_inference.py
++++ b/course/scripts/smoke_inference.py
+@@ -19,6 +19,8 @@ import argparse
+ import importlib
+ import json
+ import sys
++import subprocess
++import hashlib
+ from pathlib import Path
+ 
+ from course.src.inference import Request, run_inference
+@@ -46,6 +48,7 @@ def main(argv: list[str] | None = None) -> int:
+     parser = argparse.ArgumentParser(description="M0-B cache/batch smoke check")
+     parser.add_argument("--prompts", default="course/benchmarks/prompts.smoke.jsonl")
+     parser.add_argument("--loader", default="course.src.model_loader:load_model")
++    parser.add_argument("--config", default="course/configs/m0-fp16.json")
+     parser.add_argument("--precisions", default="fp16,int8,nf4")
+     parser.add_argument("--cache", default="on,off")
+     parser.add_argument("--batch", default="1,2")
+@@ -78,6 +81,13 @@ def main(argv: list[str] | None = None) -> int:
+     load_model = get_loader(args.loader)
+     out_path = Path(args.out)
+     out_path.parent.mkdir(parents=True, exist_ok=True)
++    if out_path.exists():
++        raise FileExistsError(f"Refusing to overwrite or append to existing evidence: {out_path}")
++    base_config = json.loads(Path(args.config).read_text(encoding="utf-8-sig"))
++    commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
++    worktree = subprocess.check_output(["git", "status", "--short"], text=True).strip()
++    print(f"core_commit={commit}\nworktree={worktree!r}\nargv={sys.argv!r}")
++    loaded_precision = None
+ 
+     rows = []
+     for precision, cache, batch in combos:
+@@ -85,18 +95,39 @@ def main(argv: list[str] | None = None) -> int:
+         if cache == "off" and batch == 2:
+             print(f"skip  precision={precision} cache=off batch=2 (M0 不要求)")
+             continue
+-        model, tokenizer, meta = load_model({"precision": precision})
+-        reqs = prompts[:batch]
++        if precision != loaded_precision:
++            if loaded_precision is not None:
++                del model, tokenizer
++                import gc
++                import torch
++                gc.collect()
++                torch.cuda.empty_cache()
++            model_config = {**base_config, "precision": precision}
++            model, tokenizer, meta = load_model(model_config)
++            loaded_precision = precision
++        reqs = prompts if batch == 1 else prompts[:2]
+         payload = run_inference(
+             model,
+             tokenizer,
+             reqs,
+-            config={"max_new_tokens": args.max_new_tokens, "precision": precision},
++            config={"max_new_tokens": args.max_new_tokens, "precision": precision,
++                    "use_chat_template": True},
+             cache_enabled=(cache == "on"),
+             batch_size=batch,
+         )
+-        ok = all(r.status == "ok" for r in payload["results"])
++        ok = (all(r.status == "ok" for r in payload["results"])
++              and not payload["warnings"]
++              and [r.request_id for r in payload["results"]] == [r.request_id for r in reqs])
++        if batch == 2:
++            ok = ok and any(x["padding_tokens"] > 0 for x in payload["batch_checks"])
+         row = {
++            "phase": "M0", "purpose": "smoke", "machine_id": "local-laptop-01",
++            "implemented_by": "B 童晓涵", "executed_by": "A 彭丽诚",
++            "adapted_by": "A (Codex assisted)", "core_commit": commit,
++            "worktree_status": worktree, "model_config": model_config,
++            "config_sha256": hashlib.sha256(Path(args.config).read_bytes()).hexdigest(),
++            "generation_config": payload["config"],
++            "batch_checks": payload["batch_checks"],
+             "precision": precision,
+             "cache": cache,
+             "batch": batch,
+diff --git a/course/src/inference.py b/course/src/inference.py
+index 05216ff..654cc44 100644
+--- a/course/src/inference.py
++++ b/course/src/inference.py
+@@ -67,7 +67,7 @@ def _normalize_requests(requests: Iterable[Any]) -> list[Request]:
+             req = item
+         elif isinstance(item, dict):
+             req = Request(
+-                request_id=str(item.get("request_id") or item.get("id")),
++                request_id=str(item.get("request_id") or item.get("id") or ""),
+                 prompt=str(item["prompt"]),
+                 max_new_tokens=item.get("max_new_tokens"),
+             )
+@@ -99,10 +99,12 @@ def _encode(tokenizer: Any, texts: Sequence[str], use_chat_template: bool) -> di
+                 [{"role": "user", "content": t}],
+                 tokenize=False,
+                 add_generation_prompt=True,
++                enable_thinking=False,
+             )
+             for t in texts
+         ]
+-    return tokenizer(list(texts), return_tensors="pt", padding=True, truncation=False)
++    return tokenizer(list(texts), return_tensors="pt", padding=True, truncation=False,
++                     add_special_tokens=not use_chat_template)
+ 
+ 
+ def _generate(model: Any, inputs: dict[str, Any], max_new_tokens: int, cache_enabled: bool):
+@@ -144,7 +146,9 @@ def run_inference(
+     """
+     config = dict(config or {})
+     max_new_tokens = int(config.get("max_new_tokens", 32))
+-    use_chat_template = bool(config.get("use_chat_template", False))
++    use_chat_template = bool(config.get("use_chat_template", True))
++    if use_chat_template and not getattr(tokenizer, "chat_template", None):
++        raise ValueError("chat template required for M0 non-thinking generation")
+     if batch_size < 1:
+         raise ValueError("batch_size 必须 >= 1")
+ 
+@@ -152,6 +156,7 @@ def run_inference(
+     _prepare_tokenizer(tokenizer)
+     warnings: list[str] = []
+     results: dict[str, Result] = {}
++    batch_checks: list[dict[str, Any]] = []
+ 
+     for start in range(0, len(reqs), batch_size):
+         chunk = reqs[start : start + batch_size]
+@@ -159,13 +164,28 @@ def run_inference(
+         started = time.perf_counter()
+         try:
+             inputs = _encode(tokenizer, texts, use_chat_template)
++            inputs = inputs.to(model.device)
+             input_len = int(inputs["input_ids"].shape[1])
+-            output, warn = _generate(
+-                model,
+-                inputs,
+-                max_new_tokens=max(r.max_new_tokens or max_new_tokens for r in chunk),
+-                cache_enabled=cache_enabled,
+-            )
++            limits = {r.max_new_tokens or max_new_tokens for r in chunk}
++            if len(limits) != 1:
++                raise ValueError("M0 requires equal max_new_tokens within each batch")
++            limit = limits.pop()
++            batch_checks.append({
++                "request_ids": [r.request_id for r in chunk],
++                "padding_side": tokenizer.padding_side,
++                "input_device": str(inputs["input_ids"].device),
++                "input_shape": list(inputs["input_ids"].shape),
++                "attention_mask": inputs["attention_mask"].tolist(),
++                "padding_tokens": int((inputs["attention_mask"] == 0).sum().item()),
++                "use_cache_passed": cache_enabled,
++            })
++            import torch
++            with torch.inference_mode():
++                output, warn = _generate(
++                    model, inputs, max_new_tokens=limit, cache_enabled=cache_enabled,
++                )
++            if output.shape[0] != len(chunk):
++                raise RuntimeError("Output count differs from request count")
+             if warn:
+                 warnings.append(warn)
+             elapsed_ms = (time.perf_counter() - started) * 1000
+@@ -174,15 +194,24 @@ def run_inference(
+             prompts_tokens = inputs["attention_mask"].sum(dim=1).tolist()
+             for idx, req in enumerate(chunk):
+                 generated = new_ids[idx]
++                eos = getattr(model.generation_config, "eos_token_id", None)
++                eos = [eos] if isinstance(eos, int) else list(eos or [])
++                if not eos and tokenizer.eos_token_id is not None:
++                    eos = [tokenizer.eos_token_id]
++                ids = generated.tolist()
++                eos_index = next((i for i, token in enumerate(ids) if token in eos), None)
++                if eos_index is not None:
++                    generated = generated[:eos_index + 1]
++                    finish_reason = "eos"
++                else:
++                    finish_reason = "max_new_tokens" if len(ids) >= limit else "unknown"
+                 results[req.request_id] = Result(
+                     request_id=req.request_id,
+-                    status="ok",
++                    status="ok" if tokenizer.decode(generated, skip_special_tokens=True).strip() else "error",
+                     text=tokenizer.decode(generated, skip_special_tokens=True),
+                     prompt_tokens=int(prompts_tokens[idx]),
+                     generated_tokens=int(generated.shape[0]),
+-                    finish_reason="max_new_tokens"
+-                    if generated.shape[0] >= (req.max_new_tokens or max_new_tokens)
+-                    else "eos",
++                    finish_reason=finish_reason,
+                     elapsed_ms=elapsed_ms,
+                 )
+         except Exception as exc:  # 单批失败不影响其他批
+@@ -211,5 +240,6 @@ def run_inference(
+         "cache_enabled": cache_enabled,
+         "batch_size": batch_size,
+         "warnings": warnings,
++        "batch_checks": batch_checks,
+         "results": ordered,
+     }

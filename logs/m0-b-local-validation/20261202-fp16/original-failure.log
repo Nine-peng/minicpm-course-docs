@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Homework\COA project\MiniCPM\course\scripts\smoke_inference.py", line 127, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "D:\Homework\COA project\MiniCPM\course\scripts\smoke_inference.py", line 88, in main
+    model, tokenizer, meta = load_model({"precision": precision})
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Homework\COA project\MiniCPM\course\src\model_loader.py", line 20, in load_model
+    device = torch.device(config["device"])
+                          ~~~~~~^^^^^^^^^^
+KeyError: 'device'
