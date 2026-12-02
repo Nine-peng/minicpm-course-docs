@@ -58,6 +58,6 @@ A 审 B、B 审 C、C 审 A；A 协调合并顺序，C 协助证据验收。借�
 
 | 成员 | 实际任务 | 核心 commit/PR | 资料 commit/PR | 实验/报告位置 |
 | --- | --- | --- | --- | --- |
-| 彭丽诚 | M0 环境与来源核验、FP16 加载入口及三条真实生成；量化及联调待完成 | fffc0682214b96bd7cc238d9d93765e8f6af04a8；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1) | 36b58c4（原始证据）；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1) | logs/M0-A-loader.md |
+| 彭丽诚 | M0 环境、来源、三种精度加载与九组联调实测完成；待三人评审 | bcf9eb103bd99f0dc30aa70d56d3bfe097a92881；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1) | 36b58c4（原始证据）；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1) | logs/M0-A-loader.md |
 | 童晓涵 | 待登记 | 待填 | 待填 | 待填 |
 | 张抒唱 | 待登记 | 待填 | 待填 | 待填 |

@@ -1,0 +1,39 @@
+{
+  "groups_passed": 9,
+  "total_requests": 24,
+  "checks": [
+    {
+      "precision": "fp16",
+      "cache_on_off_equal": true,
+      "batch_single_equal": true,
+      "tokens": [
+        28,
+        2,
+        32
+      ],
+      "quantized_modules": 0
+    },
+    {
+      "precision": "int8",
+      "cache_on_off_equal": true,
+      "batch_single_equal": true,
+      "tokens": [
+        24,
+        2,
+        32
+      ],
+      "quantized_modules": 168
+    },
+    {
+      "precision": "nf4",
+      "cache_on_off_equal": true,
+      "batch_single_equal": true,
+      "tokens": [
+        32,
+        2,
+        32
+      ],
+      "quantized_modules": 168
+    }
+  ]
+}

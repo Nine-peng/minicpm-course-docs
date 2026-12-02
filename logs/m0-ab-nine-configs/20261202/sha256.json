@@ -1,0 +1,14 @@
+{
+  "commit.txt": "a3abe9d947b33f97ac67975a71955d8dd8bb7d1b358223673142d5a284c53a66",
+  "exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "m0-b-smoke-2.jsonl": "7c8a54225c4ef2b54b8fddf467f9166436d832bc84b2fb175c571aa2c62bf97d",
+  "README.md": "54bd83f5f69bf5729d229f7a14af1b689ba5c062d44d1beffadd3a57c0d831c0",
+  "terminal-output.log": "b5cc1a5e4bea5421896b7d4db46a39bc18576bde97b3ca96e7b2329e95ed10de",
+  "verification.json": "961d3144409b39688042825f552565b0f5368f32391c6200b92a5f8316fc94bb",
+  "source\\inference.py": "227878962cad56605f821d060bae4f25d1061253629919d965c428d40cf36ace",
+  "source\\m0-fp16.json": "37ffecf4b9295da9d93d63221f0a0fa4455cffa23d3bd415380543e6aa31b8a2",
+  "source\\m0-int8.json": "6448efc8aa0dcae2a9d346c1f52740d60bfeeb05d40cebb8d0f6a978ad53bbfc",
+  "source\\m0-nf4.json": "3dcb79c6d1c6a1aec16fe533c3304432a24792df4c641ae5a0ccefbc13fccd18",
+  "source\\model_loader.py": "41f517ec206a7f00209c8d7f377435f2abca970c8d199fc19ba179d9349f3b64",
+  "source\\smoke_inference.py": "7cc3607b92d12f13838a3601d17d2bd18839dd4b78a0e754f4d463a782721408"
+}

@@ -54,3 +54,7 @@ GPU 专用显存和驱动来自 `nvidia-smi --query-gpu=name,memory.total,driver
 ## 2026-12-01 FP16 生成补充
 
 A 已执行三条短生成，参数设备均为 cuda:0、浮点参数均为 FP16。输入/输出与局限见 [M0-A 日志](../logs/M0-A-loader.md#4-fp16-真实加载与生成)。此前 synthetic 环境测试和本次真实模型生成分别保留，不将任一项视为整体 M0 通过。
+
+## 2026-12-02 量化与组合验证
+
+同一环境已完成 FP16/LLM.int8()/NF4 九组检查。量化线性层分别为 0/168/168，实际权重 FP16/INT8/打包 UINT8(NF4)，NF4 计算 dtype=FP16；所有模型参数及探测的 KV Cache 均在 cuda:0，缓存 dtype=FP16。完整量化参数、非量化模块及逐配置证据见 [九组记录](../logs/m0-ab-nine-configs/20261202/README.md)。整体 M0 仍待评审。
