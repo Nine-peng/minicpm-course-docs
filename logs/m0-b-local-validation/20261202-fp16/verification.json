@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "groups": 3,
+  "results": 8,
+  "cache_on_off_equal": true,
+  "single_batch_equal_for_shared_requests": true,
+  "left_padding_tokens": 1,
+  "short_request_generated_tokens": 2,
+  "short_request_finish_reason": "eos",
+  "unverified_precisions": [
+    "int8",
+    "nf4"
+  ]
+}

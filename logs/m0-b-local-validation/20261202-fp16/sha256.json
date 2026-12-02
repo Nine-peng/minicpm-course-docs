@@ -1,0 +1,16 @@
+{
+  "adaptation.patch": "d95b3c3dc4a4cce3eeba2d5a6607929cf1d630868e7a6c463e04a05614a0f35b",
+  "commit.txt": "4a4424f95e3d9a451d24a6b08c94509075e60c50673a0e506e9420a4a1be95b7",
+  "exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "m0-b-smoke.jsonl": "1a58917f0d35be8a7b10f6ee254c88fcf2219388fc3d575e75398980e3e56943",
+  "original-failure.log": "0db39054dcbfc2b67ed9b64a1b754cf7a64819209e245139deddffb8fb5dd550",
+  "README.md": "ae63caa6bb520f63d267c112c486eff8b83a2365a173549551f1a4fc600331d9",
+  "terminal-output.log": "71eb9f0e8faaf9c44784c355b25e37b7f754bfb80a9903d532d5550806acb46f",
+  "verification.json": "6ae446cb122474c2982d6a2d0aeb7e79aabf46f83f1c1fc7da876fe9481fa852",
+  "adapted/inference.py": "227878962cad56605f821d060bae4f25d1061253629919d965c428d40cf36ace",
+  "adapted/m0-fp16.json": "37ffecf4b9295da9d93d63221f0a0fa4455cffa23d3bd415380543e6aa31b8a2",
+  "adapted/model_loader.py": "09cdd4dd1d3dbf703ed80e5ce80fca783d36e9b844df2a988081dee61fb0fe7b",
+  "adapted/smoke_inference.py": "7cc3607b92d12f13838a3601d17d2bd18839dd4b78a0e754f4d463a782721408",
+  "original/inference.py": "712a05ff9f8ea70df855428a93f602a6c356b11f2e60139115503310d1c189af",
+  "original/smoke_inference.py": "3bc6cc52001982621ff89a369f36b4950cf8003690708d2e09f4ebc89eb58e1b"
+}

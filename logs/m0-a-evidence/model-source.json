@@ -1,0 +1,61 @@
+{
+  "phase": "M0",
+  "purpose": "source-verification",
+  "date": "2026-12-01",
+  "model_id": "openbmb/MiniCPM5-1B",
+  "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+  "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+  "model_card_license": "apache-2.0",
+  "model_config": {
+    "_name_or_path": "openbmb/MiniCPM5-1B",
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "bos_token_id": 0,
+    "eos_token_id": [
+      1,
+      130073
+    ],
+    "pad_token_id": 1,
+    "hidden_act": "silu",
+    "hidden_size": 1536,
+    "initializer_range": 0.02,
+    "intermediate_size": 4608,
+    "max_position_embeddings": 131072,
+    "model_type": "llama",
+    "num_attention_heads": 16,
+    "num_hidden_layers": 24,
+    "num_key_value_heads": 2,
+    "head_dim": 128,
+    "rms_norm_eps": 1E-06,
+    "rope_theta": 5000000,
+    "rope_scaling": null,
+    "tie_word_embeddings": false,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "5.6.2",
+    "use_cache": true,
+    "vocab_size": 130560
+  },
+  "files": [
+    {
+      "file": "README.md",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B/resolve/ac83f813ba7da263c51a9f3ec37c2072597e54af/README.md",
+      "sha256": "2676ec151c565465c7321d69455d67fffb7e8361012e783ab8f1cd1742d2c81f"
+    },
+    {
+      "file": "config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B/resolve/ac83f813ba7da263c51a9f3ec37c2072597e54af/config.json",
+      "sha256": "6a6509b646cb3169616c5ffc3196e7ccaf9d4d6bc17b266581d241a31c217714"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B/resolve/ac83f813ba7da263c51a9f3ec37c2072597e54af/tokenizer_config.json",
+      "sha256": "094efb3cf1ff412284cc5945fc99dff58673a912760d04483a04aa1c716f66fd"
+    },
+    {
+      "file": "chat_template.jinja",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-1B/resolve/ac83f813ba7da263c51a9f3ec37c2072597e54af/chat_template.jinja",
+      "sha256": "7451a05cf1e28a79d97d7c0bc951028c0b1915119bf9046acd06a0e3d931f47c"
+    }
+  ]
+}

@@ -17,21 +17,30 @@
 | 后台负载快照 | NVIDIA-SMI 报告 GPU 利用率 0%、显存使用 0 MiB；存在图形进程，该快照不代表整个测试期间空闲。CPU 后台负载尚未测量 |
 | Python / Git | 当前 PATH 对应 Python 3.12.10；Git 2.56.0.windows.4 |
 | 编译器 / 构建参数 | 尚未核验；按选定后端补齐 |
-| CUDA 等运行时 | NVIDIA-SMI 显示驱动支持 CUDA 13.1；当前 PATH 未发现 nvcc，不能据此认定已安装或未安装 CUDA Toolkit；实际后端 CUDA 运行时待核验 |
-| WSL | 已列出 Ubuntu 与 docker-desktop；本次采集使用 Windows，尚未选定原生 Windows 或 WSL 实验环境，也未核验发行版版本 |
-| 当前 Python 推理依赖 | 当前 Python 的包元数据中未检测到 torch、transformers、accelerate、bitsandbytes、llama-cpp-python；不代表其他虚拟环境或 WSL 中没有安装 |
-| 推理后端 / 版本或 commit | 待填 |
-| 模型完整 ID / revision / 许可证 | 待填 |
-| tokenizer / revision / chat template | 待填 |
-| 权重精度 / 量化格式 / 文件 SHA256 | 待填 |
+| CUDA 等运行时 | 2026-12-01 实测 PyTorch CUDA 12.8、cuDNN 91002（9.10.2）；驱动支持上限仍为 CUDA 13.1。使用预编译 wheel，未安装单独 CUDA Toolkit |
+| WSL | M0 第 1–3 步使用原生 Windows；未更改 WSL 环境 |
+| 当前 Python 推理依赖 | 独立 `.venv-m0`：Python 3.12.10、torch 2.10.0+cu128、transformers 5.24.1、bitsandbytes 0.50.2、accelerate 1.16.0、huggingface-hub 2.5.0；全局 Python 未修改 |
+| 推理后端 / 版本或 commit | Transformers + PyTorch，环境运算及 FP16 三条真实生成通过，量化模型推理待验证；完整依赖见核心仓库 course/requirements-m0-lock.txt |
+| 模型完整 ID / revision / 许可证 | openbmb/MiniCPM5-1B / ac83f813ba7da263c51a9f3ec37c2072597e54af / 官方模型卡声明 Apache-2.0；权重已下载并完成 FP16 加载 |
+| tokenizer / revision / chat template | 与模型同仓库、同 revision；模板已读取，使用 add_generation_prompt=True、enable_thinking=False；tokenizer 实际加载通过 |
+| 权重精度 / 量化格式 / 文件 SHA256 | 原模型 config 声明 BF16；拟验证 FP16、LLM.int8()、NF4，FP16 实际加载通过，INT8/NF4 模型加载待完成；小文件 SHA256 见来源表，权重 SHA256：7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d |
 | 初始化来源 commit / 本组实验 commit | 核心仓库初始检出 `f4293a1a7bde05d1acce99488235792615fc241b`；这是代码来源版本，尚非性能基线；实际实验 commit 按每次日志登记 |
-| 线程数 / GPU offload / 设备分配 | 待填 |
+| 线程数 / GPU offload / 设备分配 | 环境冒烟在 cuda:0 执行，无 CPU 回退；正式模型设备分配和线程策略待加载阶段记录 |
 
 选型检查：模型架构能否被所选后端加载、量化是否支持、缓存能否控制、能否取得所需计时事件。通过实际小样本运行再冻结环境；不要仅凭参数规模估计可运行性。
 
+## 2026-12-01 M0 环境验证补充
+
+- 虚拟环境：`D:\Homework\COA project\.venv-m0`，在两个 Git 仓库之外。调用该环境的 `Scripts/python.exe`，无需激活或更改执行策略。
+- 实际 GPU：RTX 5060 Laptop GPU，compute capability 12.0；PyTorch 构建包含 sm120。
+- `pip check` 通过；GPU FP32/FP16 矩阵乘法与 CPU 参考一致；bitsandbytes INT8/NF4 小型 synthetic 层前向运算通过，输出在 cuda:0。具体版本、dtype、误差及脚本 SHA256 见 [原始 JSON](../logs/m0-a-evidence/environment-check.json)。
+- stderr 为空。此次属于环境功能检查，无 MiniCPM 模型生成、性能测量或量化质量结论。
+- 采集时仍未接电，电源模式为“平衡”；未改动系统设置。后续正式测量应统一接电条件。
+- 模型来源、安装命令、下载问题和修复见 [M0-A 日志](../logs/M0-A-loader.md)；M0 仍待模型和组合验收。
+
 ## 正式实验前补齐
 
-- 确定原生 Windows 或 WSL，安装独立实验环境，记录实际依赖版本。
+- 已建立原生 Windows 独立环境，后续真实模型验证若需调整依赖，保留本次版本及证据并记录变化。
 - 核验推理后端对 GPU、模型架构、量化格式及缓存控制的支持，再冻结模型和配置。
 - 接通电源，固定电源模式、线程数、GPU 分配和后台负载条件；本次没有修改系统设置。
 - 每轮记录实际空闲内存/显存、温度及异常；磁盘剩余空间、电池和负载都是采集时快照。
@@ -41,3 +50,11 @@
 系统/CPU/内存/GPU 使用 `Get-CimInstance` 查询；磁盘使用 `Get-Volume -DriveLetter D` 与 `Get-PhysicalDisk`；电源方案使用 `powercfg /getactivescheme`，接电状态来自 `root/wmi` 的 `BatteryStatus`。
 
 GPU 专用显存和驱动来自 `nvidia-smi --query-gpu=name,memory.total,driver_version,utilization.gpu,memory.used --format=csv`。Python 依赖通过当前解释器的 `importlib.metadata` 检查，不包含其他环境。容量换算采用 1 GiB = 2^30 bytes、1 MiB = 2^20 bytes。
+
+## 2026-12-01 FP16 生成补充
+
+A 已执行三条短生成，参数设备均为 cuda:0、浮点参数均为 FP16。输入/输出与局限见 [M0-A 日志](../logs/M0-A-loader.md#4-fp16-真实加载与生成)。此前 synthetic 环境测试和本次真实模型生成分别保留，不将任一项视为整体 M0 通过。
+
+## 2026-12-02 量化与组合验证
+
+同一环境已完成 FP16/LLM.int8()/NF4 九组检查。量化线性层分别为 0/168/168，实际权重 FP16/INT8/打包 UINT8(NF4)，NF4 计算 dtype=FP16；所有模型参数及探测的 KV Cache 均在 cuda:0，缓存 dtype=FP16。完整量化参数、非量化模块及逐配置证据见 [九组记录](../logs/m0-ab-nine-configs/20261202/README.md)。整体 M0 仍待评审。

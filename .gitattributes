@@ -1,0 +1,4 @@
+
+# Preserve archived execution bytes so SHA256 manifests survive checkout.
+logs/m0-ab-nine-configs/** -text
+logs/m0-b-local-validation/** -text

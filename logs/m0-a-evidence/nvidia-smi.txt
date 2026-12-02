@@ -1,0 +1,2 @@
+name, memory.total [MiB], driver_version, utilization.gpu [%], memory.used [MiB]
+NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 591.44, 0 %, 65 MiB

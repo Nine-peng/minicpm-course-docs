@@ -1,6 +1,6 @@
 # 实验机器环境：<machine_id>
 
-复制到 `docs/environment-<machine_id>.md`，每台机器独立填写。不要覆盖其他机器记录；环境变更需记录日期及关联实验。现有 `local-laptop-01` 保留在 `docs/environment.md`。
+复制到 `docs/environment-<machine_id>.md`，每台机器独立填写。不要覆盖其他机器记录；环境变更需记录日期及关联实验。现有 `local-laptop-01` 保留在 `docs/environment-A.md`。
 
 | 字段 | 实际值 |
 | --- | --- |

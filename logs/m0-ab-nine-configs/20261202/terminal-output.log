@@ -1,0 +1,115 @@
+core_commit=429527cd6a19521336b51d4bece847f307e4cd9b
+worktree='?? logs/'
+argv=['D:\\Homework\\COA project\\MiniCPM\\course\\scripts\\smoke_inference.py', '--precisions', 'fp16,int8,nf4', '--out', 'logs/m0-b-smoke-2.jsonl']
+W1202 16:52:04.099000 13676 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]
+Loading weights:   9%|▊         | 19/219 [00:00<00:01, 167.30it/s]
+Loading weights:  16%|█▋        | 36/219 [00:00<00:01, 153.71it/s]
+Loading weights:  24%|██▎       | 52/219 [00:00<00:01, 151.85it/s]
+Loading weights:  31%|███       | 68/219 [00:00<00:01, 137.21it/s]
+Loading weights:  37%|███▋      | 82/219 [00:00<00:01, 133.78it/s]
+Loading weights:  45%|████▌     | 99/219 [00:00<00:00, 140.06it/s]
+Loading weights:  52%|█████▏    | 114/219 [00:00<00:00, 133.86it/s]
+Loading weights:  58%|█████▊    | 128/219 [00:00<00:00, 131.17it/s]
+Loading weights:  65%|██████▌   | 143/219 [00:01<00:00, 134.16it/s]
+Loading weights:  72%|███████▏  | 157/219 [00:01<00:00, 132.12it/s]
+Loading weights:  78%|███████▊  | 171/219 [00:01<00:00, 126.72it/s]
+Loading weights:  86%|████████▋ | 189/219 [00:01<00:00, 132.97it/s]
+Loading weights:  95%|█████████▍| 207/219 [00:01<00:00, 139.88it/s]
+Loading weights: 100%|██████████| 219/219 [00:01<00:00, 141.19it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+OK  precision=fp16  cache=on  batch=1
+     smoke-001: status=ok tokens=28 finish=eos text='计算机中的缓存主要用于存储频繁访问或较 soon 访问的数据，以减少 CPU 等'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components found i'
+OK  precision=fp16  cache=on  batch=2
+     smoke-001: status=ok tokens=28 finish=eos text='计算机中的缓存主要用于存储频繁访问或较 soon 访问的数据，以减少 CPU 等'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+OK  precision=fp16  cache=off batch=1
+     smoke-001: status=ok tokens=28 finish=eos text='计算机中的缓存主要用于存储频繁访问或较 soon 访问的数据，以减少 CPU 等'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components found i'
+skip  precision=fp16 cache=off batch=2 (M0 不要求)
+
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/219 [00:00<02:30,  1.45it/s]
+Loading weights:   1%|          | 2/219 [00:01<02:17,  1.58it/s]
+Loading weights:   3%|▎         | 6/219 [00:01<00:35,  5.96it/s]
+Loading weights:   7%|▋         | 16/219 [00:01<00:10, 19.14it/s]
+Loading weights:  12%|█▏        | 26/219 [00:01<00:05, 32.64it/s]
+Loading weights:  15%|█▌        | 33/219 [00:01<00:04, 39.66it/s]
+Loading weights:  20%|██        | 44/219 [00:01<00:03, 54.46it/s]
+Loading weights:  24%|██▍       | 53/219 [00:01<00:02, 62.52it/s]
+Loading weights:  28%|██▊       | 62/219 [00:02<00:02, 68.84it/s]
+Loading weights:  32%|███▏      | 71/219 [00:02<00:02, 73.50it/s]
+Loading weights:  37%|███▋      | 81/219 [00:02<00:01, 78.15it/s]
+Loading weights:  41%|████      | 90/219 [00:02<00:01, 81.26it/s]
+Loading weights:  45%|████▌     | 99/219 [00:02<00:01, 82.96it/s]
+Loading weights:  49%|████▉     | 108/219 [00:02<00:01, 83.23it/s]
+Loading weights:  53%|█████▎    | 117/219 [00:02<00:01, 83.52it/s]
+Loading weights:  58%|█████▊    | 126/219 [00:02<00:01, 84.62it/s]
+Loading weights:  62%|██████▏   | 135/219 [00:02<00:00, 84.68it/s]
+Loading weights:  66%|██████▌   | 144/219 [00:02<00:00, 85.20it/s]
+Loading weights:  70%|███████   | 154/219 [00:03<00:00, 87.57it/s]
+Loading weights:  74%|███████▍  | 163/219 [00:03<00:00, 88.12it/s]
+Loading weights:  80%|███████▉  | 175/219 [00:03<00:00, 91.90it/s]
+Loading weights:  84%|████████▍ | 185/219 [00:03<00:00, 90.07it/s]
+Loading weights:  89%|████████▉ | 195/219 [00:03<00:00, 89.87it/s]
+Loading weights:  95%|█████████▍| 207/219 [00:03<00:00, 97.81it/s]
+Loading weights:  99%|█████████▉| 217/219 [00:03<00:00, 97.51it/s]
+Loading weights: 100%|██████████| 219/219 [00:03<00:00, 58.79it/s]
+OK  precision=int8  cache=on  batch=1
+     smoke-001: status=ok tokens=24 finish=eos text='计算机中的缓存主要用于存储频繁访问或较近的数据，以减少CPU等待数据的时间，从而'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components of a co'
+OK  precision=int8  cache=on  batch=2
+     smoke-001: status=ok tokens=24 finish=eos text='计算机中的缓存主要用于存储频繁访问或较近的数据，以减少CPU等待数据的时间，从而'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+OK  precision=int8  cache=off batch=1
+     smoke-001: status=ok tokens=24 finish=eos text='计算机中的缓存主要用于存储频繁访问或较近的数据，以减少CPU等待数据的时间，从而'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components of a co'
+skip  precision=int8 cache=off batch=2 (M0 不要求)
+
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/219 [00:00<02:32,  1.43it/s]
+Loading weights:   1%|          | 2/219 [00:01<02:25,  1.49it/s]
+Loading weights:   5%|▍         | 10/219 [00:01<00:20, 10.15it/s]
+Loading weights:  10%|█         | 22/219 [00:01<00:07, 24.90it/s]
+Loading weights:  14%|█▍        | 31/219 [00:01<00:05, 35.10it/s]
+Loading weights:  18%|█▊        | 40/219 [00:01<00:03, 45.06it/s]
+Loading weights:  22%|██▏       | 49/219 [00:01<00:03, 54.07it/s]
+Loading weights:  26%|██▋       | 58/219 [00:01<00:02, 61.90it/s]
+Loading weights:  31%|███       | 67/219 [00:02<00:02, 67.52it/s]
+Loading weights:  35%|███▍      | 76/219 [00:02<00:01, 73.15it/s]
+Loading weights:  39%|███▉      | 85/219 [00:02<00:01, 76.77it/s]
+Loading weights:  43%|████▎     | 94/219 [00:02<00:01, 79.42it/s]
+Loading weights:  47%|████▋     | 103/219 [00:02<00:01, 81.18it/s]
+Loading weights:  51%|█████     | 112/219 [00:02<00:01, 81.41it/s]
+Loading weights:  56%|█████▌    | 122/219 [00:02<00:01, 81.18it/s]
+Loading weights:  60%|█████▉    | 131/219 [00:02<00:01, 79.73it/s]
+Loading weights:  64%|██████▍   | 140/219 [00:02<00:00, 80.48it/s]
+Loading weights:  68%|██████▊   | 149/219 [00:03<00:00, 79.97it/s]
+Loading weights:  72%|███████▏  | 158/219 [00:03<00:00, 80.71it/s]
+Loading weights:  76%|███████▋  | 167/219 [00:03<00:00, 81.01it/s]
+Loading weights:  80%|████████  | 176/219 [00:03<00:00, 76.96it/s]
+Loading weights:  84%|████████▍ | 184/219 [00:03<00:00, 73.89it/s]
+Loading weights:  88%|████████▊ | 193/219 [00:03<00:00, 74.80it/s]
+Loading weights:  92%|█████████▏| 202/219 [00:03<00:00, 78.12it/s]
+Loading weights:  96%|█████████▋| 211/219 [00:03<00:00, 80.39it/s]
+Loading weights: 100%|██████████| 219/219 [00:03<00:00, 55.46it/s]
+OK  precision=nf4   cache=on  batch=1
+     smoke-001: status=ok tokens=32 finish=max_new_tokens text='缓存是计算机系统为了提高数据访问速度而使用的临时存储机制，它将频繁使用的数据存储'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components of a co'
+OK  precision=nf4   cache=on  batch=2
+     smoke-001: status=ok tokens=32 finish=max_new_tokens text='缓存是计算机系统为了提高数据访问速度而使用的临时存储机制，它将频繁使用的数据存储'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+OK  precision=nf4   cache=off batch=1
+     smoke-001: status=ok tokens=32 finish=max_new_tokens text='缓存是计算机系统为了提高数据访问速度而使用的临时存储机制，它将频繁使用的数据存储'
+     smoke-002: status=ok tokens=2 finish=eos text='42'
+     smoke-003: status=ok tokens=32 finish=max_new_tokens text='Here are three common components of a co'
+skip  precision=nf4 cache=off batch=2 (M0 不要求)
+
+9/9 组通过；结果写入 logs\m0-b-smoke-2.jsonl
