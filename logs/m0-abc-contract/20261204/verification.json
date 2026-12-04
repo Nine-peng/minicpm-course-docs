@@ -1,0 +1,18 @@
+{
+  "source_configs": 9,
+  "derived_batches": 21,
+  "requests": 24,
+  "request_payloads_preserved": true,
+  "source_core_commit_preserved": true,
+  "model_inference_code_unchanged_from_actual_run": true,
+  "C_source_commit": "c7abb956d535bbcd6438e4dcbbd55d166335afb1",
+  "C_source_bytes_preserved": true,
+  "B_remote_inference_matches_actual_run": false,
+  "B_integration_source": "429527cd6a19521336b51d4bece847f307e4cd9b (tested adapted version)",
+  "files_sha256": {
+    "course/scripts/validate_records.py": "1512262772c3d0cc63689e7d2bf8fe58b1437f357d4057add0d71200fa8c01b7",
+    "course/scripts/test_validate_records.py": "913cdee706252e47b1c07c067758abc732e8f34bb0e55a78ebe6ff0339d7eb37",
+    "course/scripts/normalize_m0_evidence.py": "59385c528194780b5a0e802c109bf61976998a45293a65ad3b06c9c23d72b2ed"
+  },
+  "source_sha256": "7c8a54225c4ef2b54b8fddf467f9166436d832bc84b2fb175c571aa2c62bf97d"
+}

@@ -1,0 +1,350 @@
+{
+  "captured_at": "2026-12-04T10:20:24.268220+08:00",
+  "phase": "M1",
+  "purpose": "preparation_only",
+  "machine_id": "local-laptop-01",
+  "python": "3.12.10",
+  "versions": {
+    "accelerate": "1.16.0",
+    "annotated-doc": "0.0.7",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "bitsandbytes": "0.50.2",
+    "click": "8.5.1",
+    "colorama": "0.4.6",
+    "filelock": "4.3.2",
+    "fsspec": "2026.9.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.0",
+    "httpcore2": "2.17.0",
+    "httpx2": "2.17.0",
+    "huggingface_hub": "2.5.0",
+    "idna": "3.20",
+    "Jinja2": "3.1.6",
+    "markdown-it-py": "4.3.0",
+    "MarkupSafe": "3.0.4",
+    "mdurl": "0.1.2",
+    "mpmath": "1.3.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pip": "25.0.1",
+    "psutil": "7.2.2",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "Pygments": "2.21.0",
+    "PyYAML": "6.0.4",
+    "regex": "2026.11.30",
+    "rich": "15.0.0",
+    "safetensors": "0.8.0",
+    "setuptools": "84.2.1",
+    "shellingham": "1.5.4",
+    "sympy": "1.14.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.10.0+cu128",
+    "tqdm": "4.70.1",
+    "transformers": "5.24.1",
+    "truststore": "0.10.5",
+    "typer": "0.29.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+  },
+  "lock_check": [
+    {
+      "package": "accelerate",
+      "expected": "1.16.0",
+      "actual": "1.16.0",
+      "matches": true
+    },
+    {
+      "package": "annotated-doc",
+      "expected": "0.0.7",
+      "actual": "0.0.7",
+      "matches": true
+    },
+    {
+      "package": "annotated-types",
+      "expected": "0.8.0",
+      "actual": "0.8.0",
+      "matches": true
+    },
+    {
+      "package": "anyio",
+      "expected": "4.16.0",
+      "actual": "4.16.0",
+      "matches": true
+    },
+    {
+      "package": "bitsandbytes",
+      "expected": "0.50.2",
+      "actual": "0.50.2",
+      "matches": true
+    },
+    {
+      "package": "click",
+      "expected": "8.5.1",
+      "actual": "8.5.1",
+      "matches": true
+    },
+    {
+      "package": "colorama",
+      "expected": "0.4.6",
+      "actual": "0.4.6",
+      "matches": true
+    },
+    {
+      "package": "filelock",
+      "expected": "4.3.2",
+      "actual": "4.3.2",
+      "matches": true
+    },
+    {
+      "package": "fsspec",
+      "expected": "2026.9.0",
+      "actual": "2026.9.0",
+      "matches": true
+    },
+    {
+      "package": "h11",
+      "expected": "0.16.0",
+      "actual": "0.16.0",
+      "matches": true
+    },
+    {
+      "package": "hf-xet",
+      "expected": "1.8.0",
+      "actual": "1.8.0",
+      "matches": true
+    },
+    {
+      "package": "httpcore2",
+      "expected": "2.17.0",
+      "actual": "2.17.0",
+      "matches": true
+    },
+    {
+      "package": "httpx2",
+      "expected": "2.17.0",
+      "actual": "2.17.0",
+      "matches": true
+    },
+    {
+      "package": "huggingface_hub",
+      "expected": "2.5.0",
+      "actual": "2.5.0",
+      "matches": true
+    },
+    {
+      "package": "idna",
+      "expected": "3.20",
+      "actual": "3.20",
+      "matches": true
+    },
+    {
+      "package": "Jinja2",
+      "expected": "3.1.6",
+      "actual": "3.1.6",
+      "matches": true
+    },
+    {
+      "package": "markdown-it-py",
+      "expected": "4.3.0",
+      "actual": "4.3.0",
+      "matches": true
+    },
+    {
+      "package": "MarkupSafe",
+      "expected": "3.0.4",
+      "actual": "3.0.4",
+      "matches": true
+    },
+    {
+      "package": "mdurl",
+      "expected": "0.1.2",
+      "actual": "0.1.2",
+      "matches": true
+    },
+    {
+      "package": "mpmath",
+      "expected": "1.3.0",
+      "actual": "1.3.0",
+      "matches": true
+    },
+    {
+      "package": "networkx",
+      "expected": "3.7",
+      "actual": "3.7",
+      "matches": true
+    },
+    {
+      "package": "numpy",
+      "expected": "2.5.5",
+      "actual": "2.5.5",
+      "matches": true
+    },
+    {
+      "package": "packaging",
+      "expected": "26.4",
+      "actual": "26.4",
+      "matches": true
+    },
+    {
+      "package": "pip",
+      "expected": "25.0.1",
+      "actual": "25.0.1",
+      "matches": true
+    },
+    {
+      "package": "psutil",
+      "expected": "7.2.2",
+      "actual": "7.2.2",
+      "matches": true
+    },
+    {
+      "package": "pydantic",
+      "expected": "2.14.4",
+      "actual": "2.14.4",
+      "matches": true
+    },
+    {
+      "package": "pydantic_core",
+      "expected": "2.50.5",
+      "actual": "2.50.5",
+      "matches": true
+    },
+    {
+      "package": "Pygments",
+      "expected": "2.21.0",
+      "actual": "2.21.0",
+      "matches": true
+    },
+    {
+      "package": "PyYAML",
+      "expected": "6.0.4",
+      "actual": "6.0.4",
+      "matches": true
+    },
+    {
+      "package": "regex",
+      "expected": "2026.11.30",
+      "actual": "2026.11.30",
+      "matches": true
+    },
+    {
+      "package": "rich",
+      "expected": "15.0.0",
+      "actual": "15.0.0",
+      "matches": true
+    },
+    {
+      "package": "safetensors",
+      "expected": "0.8.0",
+      "actual": "0.8.0",
+      "matches": true
+    },
+    {
+      "package": "setuptools",
+      "expected": "84.2.1",
+      "actual": "84.2.1",
+      "matches": true
+    },
+    {
+      "package": "shellingham",
+      "expected": "1.5.4",
+      "actual": "1.5.4",
+      "matches": true
+    },
+    {
+      "package": "sympy",
+      "expected": "1.14.0",
+      "actual": "1.14.0",
+      "matches": true
+    },
+    {
+      "package": "tokenizers",
+      "expected": "0.23.3",
+      "actual": "0.23.3",
+      "matches": true
+    },
+    {
+      "package": "torch",
+      "expected": "2.10.0+cu128",
+      "actual": "2.10.0+cu128",
+      "matches": true
+    },
+    {
+      "package": "tqdm",
+      "expected": "4.70.1",
+      "actual": "4.70.1",
+      "matches": true
+    },
+    {
+      "package": "transformers",
+      "expected": "5.24.1",
+      "actual": "5.24.1",
+      "matches": true
+    },
+    {
+      "package": "truststore",
+      "expected": "0.10.5",
+      "actual": "0.10.5",
+      "matches": true
+    },
+    {
+      "package": "typer",
+      "expected": "0.29.3",
+      "actual": "0.29.3",
+      "matches": true
+    },
+    {
+      "package": "typing-inspection",
+      "expected": "0.4.5",
+      "actual": "0.4.5",
+      "matches": true
+    },
+    {
+      "package": "typing_extensions",
+      "expected": "4.16.0",
+      "actual": "4.16.0",
+      "matches": true
+    }
+  ],
+  "all_locked_versions_match": true,
+  "lock_sha256": "ff2a7b93e2f00bc7f66e320863fbdd6335df0893a11518db31f0d936405bf6b9",
+  "evidence": [
+    {
+      "local": "D:\\Homework\\COA project\\MiniCPM\\logs\\m0-b-smoke.jsonl",
+      "archive": "logs/m0-b-local-validation/20261202-fp16/m0-b-smoke.jsonl",
+      "local_sha256": "1a58917f0d35be8a7b10f6ee254c88fcf2219388fc3d575e75398980e3e56943",
+      "archive_sha256": "1a58917f0d35be8a7b10f6ee254c88fcf2219388fc3d575e75398980e3e56943",
+      "identical": true
+    },
+    {
+      "local": "D:\\Homework\\COA project\\MiniCPM\\logs\\m0-b-smoke-2.jsonl",
+      "archive": "logs/m0-ab-nine-configs/20261202/m0-b-smoke-2.jsonl",
+      "local_sha256": "7c8a54225c4ef2b54b8fddf467f9166436d832bc84b2fb175c571aa2c62bf97d",
+      "archive_sha256": "7c8a54225c4ef2b54b8fddf467f9166436d832bc84b2fb175c571aa2c62bf97d",
+      "identical": true
+    }
+  ],
+  "ac_power": "online",
+  "power_scheme": {
+    "exit_code": 0,
+    "stdout": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+    "stderr": ""
+  },
+  "gpu_snapshot": {
+    "exit_code": 0,
+    "stdout": "name, driver_version, utilization.gpu [%], memory.used [MiB], temperature.gpu\nNVIDIA GeForce RTX 5060 Laptop GPU, 591.44, 0 %, 168 MiB, 47",
+    "stderr": ""
+  },
+  "core_base": "bcf9eb103bd99f0dc30aa70d56d3bfe097a92881",
+  "docs_base": "520c70b32ec08ebd09e40dce034c96f5c2519fc3",
+  "not_performed": [
+    "model_loading",
+    "GPU_compute_test",
+    "smoke_rerun",
+    "fresh_install",
+    "formal_benchmark"
+  ]
+}

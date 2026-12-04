@@ -147,6 +147,8 @@ $runExit = $LASTEXITCODE
 
 ## 5. 交接与后续验收
 
+**最新状态索引（2026-12-04）：** 下列首次 FP16 交接与发布段落按时间保留。当前三种精度与九组链路均已有实测证据，B 的推理入口已参与执行；待 B/C 对新增结果审阅和三人评审。直接核验请看本页末尾九组记录及 [M1 A 交接索引](M1-A-baseline.md#c-核验-m0-的入口)，不要将下方历史“仅支持 fp16”理解为现状。
+
 B 从核心分支获取 `course/environment-setup.md`、`course/requirements-m0-lock.txt` 及 `course/fp16-handoff.md`，通过 `load_model(config)` 接收 model/tokenizer/metadata。当前仅支持 fp16；int8/nf4 明确报错。B 接入、C 审阅及组合测试尚未完成。
 
 

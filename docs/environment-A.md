@@ -20,12 +20,12 @@
 | CUDA 等运行时 | 2026-12-01 实测 PyTorch CUDA 12.8、cuDNN 91002（9.10.2）；驱动支持上限仍为 CUDA 13.1。使用预编译 wheel，未安装单独 CUDA Toolkit |
 | WSL | M0 第 1–3 步使用原生 Windows；未更改 WSL 环境 |
 | 当前 Python 推理依赖 | 独立 `.venv-m0`：Python 3.12.10、torch 2.10.0+cu128、transformers 5.24.1、bitsandbytes 0.50.2、accelerate 1.16.0、huggingface-hub 2.5.0；全局 Python 未修改 |
-| 推理后端 / 版本或 commit | Transformers + PyTorch，环境运算及 FP16 三条真实生成通过，量化模型推理待验证；完整依赖见核心仓库 course/requirements-m0-lock.txt |
+| 推理后端 / 版本或 commit | Transformers + PyTorch；2026-12-02 已完成三种精度九组功能验证，实际执行 commit 429527cd6a19521336b51d4bece847f307e4cd9b；完整依赖见核心仓库 course/requirements-m0-lock.txt |
 | 模型完整 ID / revision / 许可证 | openbmb/MiniCPM5-1B / ac83f813ba7da263c51a9f3ec37c2072597e54af / 官方模型卡声明 Apache-2.0；权重已下载并完成 FP16 加载 |
 | tokenizer / revision / chat template | 与模型同仓库、同 revision；模板已读取，使用 add_generation_prompt=True、enable_thinking=False；tokenizer 实际加载通过 |
-| 权重精度 / 量化格式 / 文件 SHA256 | 原模型 config 声明 BF16；拟验证 FP16、LLM.int8()、NF4，FP16 实际加载通过，INT8/NF4 模型加载待完成；小文件 SHA256 见来源表，权重 SHA256：7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d |
+| 权重精度 / 量化格式 / 文件 SHA256 | 原模型 config 声明 BF16；FP16、LLM.int8()、NF4 实际加载与生成均已通过，具体参数见下方九组记录；小文件 SHA256 见来源表，权重 SHA256：7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d |
 | 初始化来源 commit / 本组实验 commit | 核心仓库初始检出 `f4293a1a7bde05d1acce99488235792615fc241b`；这是代码来源版本，尚非性能基线；实际实验 commit 按每次日志登记 |
-| 线程数 / GPU offload / 设备分配 | 环境冒烟在 cuda:0 执行，无 CPU 回退；正式模型设备分配和线程策略待加载阶段记录 |
+| 线程数 / GPU offload / 设备分配 | 九组模型及 Cache 均在 cuda:0，无 CPU 回退；M1 正式线程策略待三人确认 |
 
 选型检查：模型架构能否被所选后端加载、量化是否支持、缓存能否控制、能否取得所需计时事件。通过实际小样本运行再冻结环境；不要仅凭参数规模估计可运行性。
 
@@ -58,3 +58,7 @@ A 已执行三条短生成，参数设备均为 cuda:0、浮点参数均为 FP16
 ## 2026-12-02 量化与组合验证
 
 同一环境已完成 FP16/LLM.int8()/NF4 九组检查。量化线性层分别为 0/168/168，实际权重 FP16/INT8/打包 UINT8(NF4)，NF4 计算 dtype=FP16；所有模型参数及探测的 KV Cache 均在 cuda:0，缓存 dtype=FP16。完整量化参数、非量化模块及逐配置证据见 [九组记录](../logs/m0-ab-nine-configs/20261202/README.md)。整体 M0 仍待评审。
+
+## 2026-12-04 M1 准备快照
+
+现有虚拟环境的锁定依赖版本逐项匹配；未升级依赖或重新执行 GPU/模型检查。当前已接电，电源方案为平衡，未改系统设置。原始依赖、GPU 快照及日志哈希见 [准备记录](../logs/m1-a-preparation/20261204/preparation.json)，任务交接见 [M1 A 日志](../logs/M1-A-baseline.md)。本快照不代表未来实验时的电源、温度或后台负载；正式运行时另记。独立环境安装复现待最终依赖冻结后执行。
