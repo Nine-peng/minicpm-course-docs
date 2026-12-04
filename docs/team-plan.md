@@ -52,8 +52,8 @@ A 审 B、B 审 C、C 审 A；A 协调合并顺序，C 协助证据验收。借�
 
 | 阶段 | 状态 | 计划完成日期 | 评审/证据 |
 | --- | --- | --- | --- |
-| M0 | 未验收通过 | 待填 | 待完成选型评审 |
-| M1 | 未开始正式基线测量 | 待填 | 待填 |
+| M0 | 技术证据与字段交接齐备，待三人确认 | 待填 | [评审记录（待确认）](../meetings/M0-selection-review.md)；C 校验器接入 21/21 通过 |
+| M1 | 准备中，未开始正式基线测量 | 待填 | [A 准备与集成记录](../logs/M1-A-baseline.md)；待 B/C 测量接口和正式输入 |
 | M2 | 未开始 | 待填 | 待填 |
 | M3 | 未开始 | 待填 | 待填 |
 | M4 | 未开始最终交付 | 待填 | 待填 |
@@ -61,5 +61,5 @@ A 审 B、B 审 C、C 审 A；A 协调合并顺序，C 协助证据验收。借�
 | 成员 | 实际任务 | 核心 commit/PR | 资料 commit/PR | 实验/报告位置 |
 | --- | --- | --- | --- | --- |
 | 彭丽诚 | M0 环境、来源、三种精度加载与九组联调实测完成；待三人评审 | bcf9eb103bd99f0dc30aa70d56d3bfe097a92881；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1) | 36b58c4（原始证据）；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1) | logs/M0-A-loader.md |
-| 童晓涵 | 待登记 | 待填 | 待填 | 待填 |
-| 张抒唱 | 待登记 | 待填 | 待填 | 待填 |
+| 童晓涵 | 共享推理与九组冒烟，已确认九组；实测适配版用于集成 | 实际执行 429527c；远端早期分支 de13e12 不等同于实测适配版 | B 日志已在资料 main 5b6b609 | logs/M0-B-inference.md |
+| 张抒唱 | M0 字段校验器与构造数据测试；A 已将真实证据接入校验器 | c7abb956d535bbcd6438e4dcbbd55d166335afb1 | b15d04e4191cec420a533b0a9555db21e1c6bc0f | logs/M0-C-records.md；logs/m0-abc-contract/20261204/README.md |
