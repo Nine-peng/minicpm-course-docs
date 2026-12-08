@@ -1,36 +1,40 @@
 # 实验日志：M1-B 默认推理入口与生成事件
 
-- 日期 / 操作者 / machine_id：2026-12-08 / 实现人：童晓涵（B）/ 实现环境 `personal-laptop-02`（无 CUDA）；真实 GPU 验证待借 `local-laptop-01`
-- 问题与假设：E00 需要一个稳定的单请求入口，并给 C 提供可复核的 TTFT / 解码吞吐事件；假设在 `generate` 上挂只读 `logits_processor` 不会改变输出与停止行为
-- 核心仓库 commit / 资料仓库版本：分支 `feat/m1-inference-baseline`（本地，待推送）；基线包含 M0 适配版 `inference.py`
-- 模型、后端及环境记录链接：`openbmb/MiniCPM5-1B` revision `ac83f813ba7da263c51a9f3ec37c2072597e54af`；执行环境同 A 的 [environment-A](../docs/environment-A.md)
-- 配置路径 / 配置 SHA256 / 数据 source_id：复用 `course/configs/m1-e00.validation.json`（A 提供）；本日志只新增事件开关，不改生成参数
+- 日期 / 操作者 / machine_id：2026-12-08 / 实现人：童晓涵（B）/ 实现环境 `personal-laptop-02`（无 CUDA）；GPU 验证由 A 在 `local-laptop-01` 借机执行
+- 问题与假设：E00 需要稳定的单请求入口，并给 C 提供可复核的 TTFT / 解码吞吐事件；假设在 `generate` 上挂只读事件回调不改变输出与停止行为
+- 核心仓库 commit / 资料仓库版本：`fac81a0`（`feat/m1-inference-baseline`）；上一版 `3ed7508` 的 CPU 时钟事件已按 A 的审阅意见替换
+- 模型、后端及环境记录链接：`openbmb/MiniCPM5-1B` revision `ac83f813ba7da263c51a9f3ec37c2072597e54af`；执行环境 [environment-A](../docs/environment-A.md)
+- 配置路径 / 配置 SHA256 / 数据 source_id：`course/configs/m1-e00.validation.json`（A 提供）；本日志只新增事件参数，不改生成参数
 - 完整命令与工作目录：见第 3 节
-- 同机 baseline_run_id / 唯一变化变量：M1 validation 阶段，不适用；不产生正式性能数据
+- 同机 baseline_run_id / 唯一变化变量：validation 阶段，不适用；不产生正式性能数据
 - 基线与优化的机器及控制条件一致性检查：不适用（未做正式测量）
-- 预热 / 重复数 / 计时与内存采样口径：见第 4 节；本阶段不做正式重复
-- 原始数据、输出、错误日志路径及校验值：单元测试输出随终端保留；真实 run 待执行后补
-- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 6/6 通过；真实 GPU validation 未执行
+- 预热 / 重复数 / 计时与内存采样口径：见第 4 节
+- 原始数据、输出、错误日志路径及校验值：A 的 validation 证据在资料仓库 `logs/m1-b-events-validation/20261208/`（6 条请求、294 个事件）；该次为旧版 CPU 时钟事件，不能作为正式 TTFT
+- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 8/8 通过；A 的 validation 6/6 成功、事件数与生成 token 数一致
 - 正确性与质量检查：见第 5 节
-- 失败、OOM、异常和排除原因：无失败；事件回调后端兼容性未在 transformers 5.24.1 上实测，见第 7 节
+- 失败、OOM、异常和排除原因：无失败；事件时点问题已修订，见第 4、7 节
 - 解释、局限与下一步：见第 8 节
 - 审阅人 / 对应 PR：彭丽诚 / 核心 `feat/m1-inference-baseline`、资料 `docs/m1-b-baseline`；同时审阅 C 的 PR #3
 
 ## 1. 目的与范围
 
-M1-B 要做三件事：固化 E00 默认路径（FP16、默认缓存开启、batch=1、确定性）、给 C 提供首/末 token 事件与 token 数、明确停止原因。不涉及吞吐优化、静态缓存、长度分桶（M2/M3）。
+M1-B 固化 E00 默认路径（FP16、默认缓存开启、batch=1、确定性），并给 C 提供首/末 token 事件与 token 数、明确停止原因。不涉及吞吐优化、静态缓存、长度分桶（M2/M3）。
 
-## 2. 默认路径与接口
+## 2. 默认路径与事件实现（2026-12-08 修订）
 
 ```text
 run_inference(model, tokenizer, requests, config,
-              cache_enabled=True, batch_size=1, capture_events=True)
+              cache_enabled=True, batch_size=1,
+              capture_events=True, event_mode="auto")
 ```
 
-- 直接接收 `load_model()` 返回的 model/tokenizer；不复制加载、量化代码。
-- 默认 `cache_enabled=True`、`batch_size=1`、`do_sample=False`、非思考 chat template。
-- 后端不接受 `use_cache` 或 `logits_processor` 时，逐项退回并把原因写入 `warnings`；不会一边回退一边声称执行了目标配置。
-- `capture_events=False` 时不装回调，`ttft/decode/request_latency` 全为 `None`，`event_source="none"`。
+`event_mode`：`auto`（有 CUDA 用 CUDA Event，否则 CPU 时钟）/ `cuda` / `cpu` / `off`。
+
+**时点**：改用 `StoppingCriteria`——它在 token 已写入 `input_ids` 之后被调用，即“该 token 已选定”；不再是 `logits_processor` 的“选 token 之前”。
+
+**同步**：GPU 上每步只 `cuda.Event(enable_timing=True).record()`，**不做逐步 synchronize**；生成结束后 `torch.cuda.synchronize()` 一次，再用 `elapsed_time` 反算各步毫秒。这样时间戳落在 GPU 时间线上，避免 CPU 时钟测到“入队时刻”的问题，也不引入逐步停顿。
+
+**退回**：后端不接受 `stopping_criteria` 时，退回 `logits_processor` 记录 CPU 时钟，`event_source="cpu_clock_unsynchronized"` 并在 `warnings` 说明——该模式不能当作正式 TTFT/解码吞吐。
 
 每请求返回：
 
@@ -40,33 +44,36 @@ run_inference(model, tokenizer, requests, config,
 | `prompt_tokens` | 输入真实 token 数（不含 padding） |
 | `generated_tokens` | 生成 token 数，含终止 EOS，不含输入与 EOS 后补齐 |
 | `stop_reason` | `eos` / `max_new_tokens` / `empty` / `error` / `unknown` |
-| `ttft_ms` | 首 token 被选定时刻 − 进入函数时刻（含分词） |
-| `request_latency_ms` | 末 token 被选定时刻 − 进入函数时刻 |
+| `ttft_ms` | 首 token 选定完成（GPU 侧）− 输入已就绪；不含分词与加载 |
+| `request_latency_ms` | 末 token 选定完成 − 输入已就绪 |
 | `decode_tokens_per_s` | `(生成数-1)*1000/(末-首)`；单 token 为 `None` |
-| `event_source` | `logits_processor` 或 `none` |
-| `token_events` | 每 token 的选定时刻（`index`, `time_ms`） |
-| `tokenize_ms` | 编码耗时，单独给出，便于 C 决定是否扣除 |
+| `event_source` | `cuda_event` / `cpu_clock_unsynchronized` / `none` |
+| `token_events` | 每 token 时点（`index`, `time_ms`） |
+| `tokenize_ms` | 编码耗时，单独给出 |
+
+返回体另有 `event_source`、`sync_total_ms`（一次同步的耗时）与 `batch_checks[].event_steps / generated_steps`，用于核对“事件数 = 生成步数”。
 
 ## 3. 命令
 
 ```powershell
-# 单元测试（CPU 即可，不需要 GPU/真实模型）
+# 单元测试（CPU、假模型，不需要 GPU）
 python -m unittest course.tests.test_inference_events -v
 
-# 真实 validation（由 A 在 local-laptop-01 借机执行，实现人 B / 执行人 A）
+# 真实 validation（A 在 local-laptop-01 借机执行；实现人 B / 执行人 A）
 python -m course.scripts.run_experiment course/configs/m1-e00.validation.json `
-  --output logs/m1-b-events-validation.jsonl
-python -m course.scripts.validate_m1_records logs/m1-b-events-validation.jsonl
-python -m course.scripts.summarize_m1_records logs/m1-b-events-validation.jsonl
+  --output logs/m1-b-events-2.jsonl
+python -m course.scripts.validate_m1_records logs/m1-b-events-2.jsonl
 ```
+
+配置需允许 `event_mode`（本版默认 `auto` 即 CUDA Event）。若 C 的 contract 尚未放行事件字段，先用第 8 节的对齐表协商，不绕过校验。
 
 ## 4. 计时口径（需 C 确认）
 
-- 起点：进入 `run_inference`（含分词），不含进程启动、模型加载、C 的调用前开销。
-- 首 token：首个生成 token 被选定（logits 已算出、即将采样）的时刻，不是首个可见字符串片段。
-- 末 token：末个生成 token 被选定的时刻；不含之后的 decode 与拼接开销，因此会比 C 的 `call_wall_ms` 略小。
-- 单 token 输出没有“首到末”的间隔，解码吞吐为 `None`，不除以 1 硬算。
-- 现有限制：事件是 CPU 侧时间戳，未读取 CUDA event；E00 为 batch=1 同步调用，够用，但不宣称是 GPU kernel 级计时。
+- 起点：输入张量就绪、进入 `generate` 之前（CUDA start event），**不含分词、模型加载、C 的调用前开销**；分词耗时由 `tokenize_ms` 单独给出。
+- 首 token：首个 token 写入 `input_ids` 之后（stopping criteria 触发点）在 GPU 时间线上的时刻，含 prefill。
+- 末 token：末个 token 选定完成；不含之后的 decode 与字符串拼接，因此会比 C 的 `call_wall_ms` 略小，属预期。
+- 单 token 输出没有首到末间隔，解码吞吐为 `None`，不除以 1 硬算。
+- 观测开销：每个生成步一次 `cudaEventRecord`（微秒级、非阻塞），生成结束后一次 `synchronize`（其耗时记入 `sync_total_ms`）。相对 128 token、数十毫秒级生成可以忽略，但 A 的重跑需记录 `sync_total_ms`；如需量化，可另跑一次 `event_mode=off` 对照，只比较 `call_wall_ms`，不混入正式样本。
 
 ## 5. 正确性检查
 
@@ -75,21 +82,37 @@ python -m course.scripts.summarize_m1_records logs/m1-b-events-validation.jsonl
 - [x] 单 token：解码吞吐为 `None`，不伪造
 - [x] batch=2：左 padding、`padding_tokens=1`、两条 request_id 与输出一一对应
 - [x] 空输出：`status=error`，错误信息非空
-- [x] 事件回调不改变输出、生成数与停止原因；关闭事件时无回调调用
-- [ ] 真实模型上事件是否被 transformers 5.24.1 接受、事件数是否等于生成 token 数：待借机验证
+- [x] 事件不改变输出、生成数与停止原因；关闭事件时无回调
+- [x] 事件步数与生成步数一致（`event_steps == generated_steps`）
+- [x] 后端拒绝 `stopping_criteria` 时退回并被标记，不冒充正式计时
+- [ ] 真实模型上 CUDA Event 的可用性、`sync_total_ms` 量级：待 A 重跑后补
 
-## 6. 验证结果
+## 6. 已完成的 GPU validation（旧版事件）
 
-`python -m unittest course.tests.test_inference_events`：6/6 通过（CPU、假模型，不涉及 GPU 与真实权重）。测试覆盖停止行为、计数、batch 映射、空输出与事件纯读性。
+A 于 2026-12-08 在 `local-laptop-01` 跑通一次：6 条请求全部成功，294 个事件，事件数与生成 token 数一致，输出与停止原因同此前一致。证据在 `logs/m1-b-events-validation/20261208/`。
+
+**该次使用的是旧版 `logits_processor` CPU 时钟**，时间戳取在选 token 之前且没有 GPU 同步，因此其中的 TTFT/解码吞吐不能作为正式数据；本次修订后需重跑一次 validation（只补受影响部分，不重跑 M0）。
 
 ## 7. 失败与限制
 
-1. 本机无 CUDA、无 transformers/bitsandbytes，无法本地跑真实模型；真实 validation 必须借 A 的 `local-laptop-01`。
-2. 事件依赖 `model.generate(logits_processor=[...])`。若该版本不接受，代码会退回并在 `warnings` 中说明，`event_source` 变 `none`；此时 TTFT/解码吞吐按缺失处理，不伪造。
-3. 未测 CUDA event 级计时；事件是 CPU 时间戳，适合 token 级粗粒度，不适合 kernel 级分析。
+1. 本机无 CUDA、无 transformers/bitsandbytes，真实模型只能借 A 的机器验证。
+2. CUDA Event 记录的是 GPU 时间线，但 stopping criteria 的调用本身在 CPU 侧；如果后端把采样与 criteria 调用错位（例如异步采样），时间点会有偏差。A 的重跑需核对 `event_steps == generated_steps`，并抽查首个事件是否明显晚于 `sync_total_ms` 量级。
+3. 事件仍不是 kernel 级计时，不能用于 profiler 级分析；E00 只要求请求级 TTFT/解码吞吐。
 
-## 8. 下一步
+## 8. 与 C 的字段与统计对齐
 
-1. 推送 `feat/m1-inference-baseline`，请 A 在其机器上用 `m1-e00.validation.json` 跑一次带事件的 validation，回传 JSONL。
-2. 与 C 对齐：确认 `records.py` 允许事件数值、`timing_boundary` 支持 token 事件、`METRICS` 纳入 TTFT/解码吞吐（审阅意见见 PR #3）。
-3. 真实 validation 通过后，把 `event_source`、事件数与 token 数的对照补进本日志，供 C 冻结正式测法。
+| B（Result） | C 记录字段 | 说明 |
+| --- | --- | --- |
+| `ttft_ms` | `ttft_ms` | 无事件时 `None` + reason |
+| `request_latency_ms` | `request_latency_ms` | 同上 |
+| `decode_tokens_per_s` | `decode_tokens_per_s` | 单 token 为 `None`，不计入均值 |
+| `stop_reason` | `finish_reason` | 建议直接存 `stop_reason` 原名 |
+| `event_source` | `token_timing_reason` | `cuda_event` / `cpu_clock_unsynchronized` / `none` |
+
+统计：三项指标随每请求重复样本进入 `mean/median/stdev/n`；`decode_tokens_per_s` 为 `None` 的样本不参与该指标统计但保留行；轮级吞吐用 `sum(generated_tokens)/sum(latency)` 并注明是聚合值，不与单请求字段同名混用。
+
+## 9. 下一步
+
+1. 推送 `fac81a0`，请 A 用新提交重跑一次 validation（只补受影响验证，不重跑 M0），回传 JSONL 与 `sync_total_ms`。
+2. C 修完 PR #3 的三个阻塞项后，B 复核 `records.py` 是否接受事件数值、`METRICS` 是否含 TTFT/解码吞吐。
+3. 重跑通过后，把 `event_steps`、`sync_total_ms`、事件数对照补进本日志，供 C 冻结正式测法。
