@@ -1,0 +1,9 @@
+test_bundle_is_portable_preserves_input_and_binds_current_code (course.tests.test_prepare_m1_run.PrepareRunTests.test_bundle_is_portable_preserves_input_and_binds_current_code) ... ok
+test_dirty_runtime_cannot_be_claimed_as_clean_commit (course.tests.test_prepare_m1_run.PrepareRunTests.test_dirty_runtime_cannot_be_claimed_as_clean_commit) ... ok
+test_draft_and_changed_inputs_leave_no_bundle (course.tests.test_prepare_m1_run.PrepareRunTests.test_draft_and_changed_inputs_leave_no_bundle) ... ok
+test_existing_bundle_is_not_overwritten (course.tests.test_prepare_m1_run.PrepareRunTests.test_existing_bundle_is_not_overwritten) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.233s
+
+OK

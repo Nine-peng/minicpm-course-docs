@@ -1,0 +1,25 @@
+{
+  "phase": "M1",
+  "preparation_only": true,
+  "model_executed": false,
+  "prepared_utc": "2026-12-08T11:10:57.981394+00:00",
+  "code_commit": "dbfbfd201758a4f749891b80f1166000bae9f177",
+  "template_path": "D:\\Homework\\COA project\\MiniCPM\\course\\configs\\m1-e00.validation.json",
+  "template_sha256": "18bbd7ccd5f1d0e7d6aff20f0d0c50d67635aa9099756a9618422b3673f4731d",
+  "config_sha256": "eeb3de8daa61c4efc95fedbd55e144e579fec49f40dd085033773986c3ff64ba",
+  "prompts_sha256": "3bcfad205dddf29479c0da5573beb9a161443adb240c4af7b45d67d3e070ff08",
+  "request_count": 3,
+  "machine_id": "local-laptop-01",
+  "environment_notes": "Preparation rehearsal only; no model run; power/background load not controlled.",
+  "python_executable": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "psutil": "7.2.2"
+  },
+  "runtime_worktree_clean": true,
+  "note": "Package metadata is not an installation/GPU validation. If code, inputs or execution conditions change, prepare a new directory; do not edit this snapshot."
+}

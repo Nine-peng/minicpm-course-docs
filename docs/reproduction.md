@@ -1,5 +1,7 @@
 # 复现指南
 
+2026-12-08补充：核心已新增 `course/scripts/prepare_m1_run.py`，用实际HEAD和原字节输入生成独立运行目录，操作见核心 `course/m1-run-guide.md`。已完成一次不加载模型的[准备演练](../logs/m1-a-run-preparation/20261208/README.md)。下面历史validation命令保留；下一次实际运行优先使用准备工具生成的新配置，避免沿用模板中的旧code_commit。正式性能/质量草案仍不可运行。
+
 更新：2026-12-08。M0 已通过，M1 统一入口的首次真实 validation 已成功；正式 E00 性能/质量命令等待输入和测法冻结。本页不将 validation 标成正式基线。
 
 ## 版本与安装
