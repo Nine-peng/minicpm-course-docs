@@ -1,0 +1,53 @@
+{
+  "run_id": "b7acab0100d04353b554a2e77d081ed4",
+  "code_commit": "d3e60ca7e499b90fef1e24bab5944b006767b5ba",
+  "requests": [
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-001",
+      "generated_tokens": 28,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.076
+    },
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-002",
+      "generated_tokens": 2,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.065
+    },
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-003",
+      "generated_tokens": 117,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.276
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-001",
+      "generated_tokens": 28,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.109
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-002",
+      "generated_tokens": 2,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.095
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-003",
+      "generated_tokens": 117,
+      "event_source": "cuda_event",
+      "sync_total_ms": 0.065
+    }
+  ],
+  "sync_total_ms_all_calls": 0.686,
+  "sync_total_ms_validation_calls": 0.269,
+  "event_count": 294,
+  "output_matches_previous": true,
+  "note": "sync_total_ms is B final CUDA synchronize host wait only, not all callback overhead or C synchronizations; values rounded by B to 0.001ms."
+}
