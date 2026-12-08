@@ -1,0 +1,5 @@
+# Preserve the exact executed evidence bytes and their recorded SHA256 on checkout.
+*.json -text
+*.jsonl -text
+*.log -text
+*.txt -text
