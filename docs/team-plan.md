@@ -1,10 +1,10 @@
 # 全项目分工与阶段总览
 
-更新时间：2026-12-04。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
+更新时间：2026-12-08。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
 
-当前阶段：**M0 技术审阅通过，三人验收确认待补；M1 准备中**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)，原范围见 [M0 任务清单](m0-tasks.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
+当前阶段：**M0 已通过；M1 集成推进中，正式 E00 尚未完成**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)，原范围见 [M0 任务清单](m0-tasks.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
 
-下一阶段分工已细化为 [M1 任务清单](m1-tasks.md)，可提前准备配置与接口；正式 E00 测量仍须等待 M0 评审通过及测法、输入冻结。
+下一阶段分工已细化为 [M1 任务清单](m1-tasks.md)，C 的统一入口已交付，A 接入配置与真实 validation；正式 E00 仍须冻结测法、输入和质量集。
 
 ## 1. 全项目职责
 
@@ -34,8 +34,8 @@
 
 | 阶段 | 目标 | A 彭丽诚 | B 童晓涵 | C 张抒唱 | 阶段完成条件 |
 | --- | --- | --- | --- | --- | --- |
-| **M0 当前** | 选型可行性 | 环境与三种精度最小加载 | 接口、缓存开关和 batch=2 冒烟 | 输入、字段草案与证据汇总 | 候选链路通过最小验证，选型评审形成结论；详见任务清单 |
-| M1 | 可复现正常基线 | 固定加载/配置与依赖 | 默认缓存单请求入口 | 完整测量、评分和保存入口 | 各实际实验机器 E00 可复现，有正式原始数据 |
+| M0 已通过 | 选型可行性 | 环境与三种精度最小加载 | 接口、缓存开关和 batch=2 冒烟 | 输入、字段草案与证据汇总 | 候选链路通过最小验证，选型评审形成结论；详见任务清单 |
+| **M1 当前** | 可复现正常基线 | 固定加载/配置与依赖 | 默认缓存单请求入口 | 完整测量、评分和保存入口 | 各实际实验机器 E00 可复现，有正式原始数据 |
 | M2 | 单项优化 | E01 量化与质量退化 | E02 缓存、E04 批处理、E05 分桶 | 校验、统计和单项图表 | 单项对照、正确性与分析完整 |
 | M3 | 联合验证 | 集成协调、量化配置 | E06 组合执行和消融 | 同机配对、联合质量/性能分析 | 在一台兼容机器测 E00、单项和组合，结果或失败限制有证据 |
 | M4 | 交付 | 量化章节与审阅 | 推理章节与复现修复 | 报告/PPT、来源和贡献整合 | 两仓库一致、完整复现、交付与上游 PR 材料齐全 |
@@ -52,14 +52,16 @@ A 审 B、B 审 C、C 审 A；A 协调合并顺序，C 协助证据验收。借�
 
 | 阶段 | 状态 | 计划完成日期 | 评审/证据 |
 | --- | --- | --- | --- |
-| M0 | 技术审阅通过，三人验收确认待补 | 待填 | [评审记录](../meetings/M0-selection-review.md)；C 校验器接入 21/21 通过 |
-| M1 | 准备中，未开始正式基线测量 | 待填 | [A 准备与集成记录](../logs/M1-A-baseline.md)；待 B/C 测量接口和正式输入 |
+| M0 | 已通过；B/C 结论由 A 转述补记 | 2026-12-08（登记日期） | [评审记录](../meetings/M0-selection-review.md)；C 校验器接入 21/21 通过 |
+| M1 | 一次真实 validation 已通过，未完成正式 E00 | 待填 | [A 准备与集成记录](../logs/M1-A-baseline.md)；C 入口 9b71a91，正式输入/质量集待冻结 |
 | M2 | 未开始 | 待填 | 待填 |
 | M3 | 未开始 | 待填 | 待填 |
 | M4 | 未开始最终交付 | 待填 | 待填 |
 
 | 成员 | 实际任务 | 核心 commit/PR | 资料 commit/PR | 实验/报告位置 |
 | --- | --- | --- | --- | --- |
-| 彭丽诚 | M0 环境、来源、三种精度加载与九组联调实测完成；待三人评审 | bcf9eb103bd99f0dc30aa70d56d3bfe097a92881；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1) | 36b58c4（原始证据）；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1) | logs/M0-A-loader.md |
+| 彭丽诚 | M0 环境、来源、三种精度加载与九组联调实测与 M0 评审完成 | bcf9eb103bd99f0dc30aa70d56d3bfe097a92881；[核心 PR #1](https://github.com/Nine-peng/MiniCPM/pull/1) | 36b58c4（原始证据）；[资料 PR #1](https://github.com/Nine-peng/minicpm-course-docs/pull/1) | logs/M0-A-loader.md |
 | 童晓涵 | 共享推理与九组冒烟，已确认九组；实测适配版用于集成 | 实际执行 429527c；远端早期分支 de13e12 不等同于实测适配版 | B 日志已在资料 main 5b6b609 | logs/M0-B-inference.md |
 | 张抒唱 | M0 字段校验器与构造数据测试；A 已将真实证据接入校验器 | c7abb956d535bbcd6438e4dcbbd55d166335afb1 | b15d04e4191cec420a533b0a9555db21e1c6bc0f | logs/M0-C-records.md；logs/m0-abc-contract/20261204/README.md |
+| 彭丽诚 | M1 配置对接、真实 validation 执行、证据与复现说明；Codex 协助 | b4a1fc4；[核心 PR #4](https://github.com/Nine-peng/MiniCPM/pull/4) | 本次资料更新 | logs/M1-A-baseline.md；logs/m1-validation/20261208/README.md |
+| 张抒唱 | M1 测量、记录校验、汇总和5项契约测试；A完成真实联调 | 9b71a91；[核心 PR #3](https://github.com/Nine-peng/MiniCPM/pull/3) | 真实执行证据由 A 归档 | logs/m1-validation/20261208/README.md |

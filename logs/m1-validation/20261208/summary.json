@@ -1,0 +1,179 @@
+{
+  "run_id": "d63570a9063e4e89a11dcb91974f593c",
+  "synthetic": false,
+  "config": {
+    "phase": "M1",
+    "experiment_id": "E00",
+    "purpose": "validation",
+    "status": "ready",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "fp16",
+    "device": "cuda:0",
+    "use_cache": true,
+    "batch_size": 1,
+    "max_new_tokens": 128,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "../benchmarks/prompts.smoke.jsonl",
+    "prompts_sha256": "3bcfad205dddf29479c0da5573beb9a161443adb240c4af7b45d67d3e070ff08",
+    "source_id": "course/benchmarks/prompts.smoke.jsonl",
+    "source_version": "9b71a91a90a07ed023e1dc4a2240deb2aae99e9d",
+    "license": "project-authored smoke prompts; validation only",
+    "preprocessing": "UTF-8 JSONL; id mapped to request_id; fixed chat template; no truncation",
+    "environment_notes": "Existing .venv-m0, cached offline weights; one torch intra-op thread. Desktop background load uncontrolled; validation only. See archived environment.txt.",
+    "code_commit": "9b71a91a90a07ed023e1dc4a2240deb2aae99e9d",
+    "warmup_runs": 1,
+    "repeat_runs": 1,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": []
+  },
+  "config_sha256": "78c1e27aa7d2b638a6a687a2672729657a6417ed7d44fa923ff6a793481a0f6c",
+  "requests": {
+    "smoke-001": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 1,
+          "mean": 1712.06009999878,
+          "median": 1712.06009999878,
+          "stdev": null
+        },
+        "batch_tokens_per_s": {
+          "n": 1,
+          "mean": 16.354566057593395,
+          "median": 16.354566057593395,
+          "stdev": null
+        },
+        "peak_rss_mib": {
+          "n": 1,
+          "mean": 1834.9609375,
+          "median": 1834.9609375,
+          "stdev": null
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 1,
+          "mean": 2072.24755859375,
+          "median": 2072.24755859375,
+          "stdev": null
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 1,
+          "mean": 2114.0,
+          "median": 2114.0,
+          "stdev": null
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "smoke-002": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 1,
+          "mean": 125.84020000213059,
+          "median": 125.84020000213059,
+          "stdev": null
+        },
+        "batch_tokens_per_s": {
+          "n": 1,
+          "mean": 15.89317245177724,
+          "median": 15.89317245177724,
+          "stdev": null
+        },
+        "peak_rss_mib": {
+          "n": 1,
+          "mean": 1834.9921875,
+          "median": 1834.9921875,
+          "stdev": null
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 1,
+          "mean": 2071.28564453125,
+          "median": 2071.28564453125,
+          "stdev": null
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 1,
+          "mean": 2114.0,
+          "median": 2114.0,
+          "stdev": null
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "smoke-003": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 1,
+          "mean": 7189.858499998081,
+          "median": 7189.858499998081,
+          "stdev": null
+        },
+        "batch_tokens_per_s": {
+          "n": 1,
+          "mean": 16.27292108739431,
+          "median": 16.27292108739431,
+          "stdev": null
+        },
+        "peak_rss_mib": {
+          "n": 1,
+          "mean": 1835.00390625,
+          "median": 1835.00390625,
+          "stdev": null
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 1,
+          "mean": 2076.5029296875,
+          "median": 2076.5029296875,
+          "stdev": null
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 1,
+          "mean": 2114.0,
+          "median": 2114.0,
+          "stdev": null
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    }
+  },
+  "rounds": [
+    {
+      "repeat": 1,
+      "successes": 3,
+      "failures": 0,
+      "generated_tokens": 147,
+      "quality": {
+        "n": 0,
+        "mean": null,
+        "median": null,
+        "stdev": null
+      },
+      "batch_tokens_per_s": 16.283111152683478
+    }
+  ]
+}
