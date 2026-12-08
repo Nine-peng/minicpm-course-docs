@@ -1,0 +1,7 @@
+2026-12-08 Asia/Shanghai. B token callback validation only. Background load uncontrolled. AC status not verified.
+d2d9abca9656aa4c3cf15ed39dd67eb186988900
+ M course/configs/m1-e00.validation.json
+?? logs/
+电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)
+name, driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 5060 Laptop GPU, 591.44, 8151 MiB, 131 MiB, 0 %, 48

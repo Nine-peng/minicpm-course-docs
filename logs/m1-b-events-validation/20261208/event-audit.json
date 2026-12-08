@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "run_id": "0b25844b30cb407caa0b1b78f82bb527",
+  "code_commit": "d2d9abca9656aa4c3cf15ed39dd67eb186988900",
+  "previous_run_id": "d63570a9063e4e89a11dcb91974f593c",
+  "record_sha256": "300d310a6d0ce452b5c81aacac048f05361196cb5b5b642257a97bbf0b48d040",
+  "checks": [
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-001",
+      "generated_tokens": 28,
+      "captured_events": 28,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    },
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-002",
+      "generated_tokens": 2,
+      "captured_events": 2,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    },
+    {
+      "purpose": "warmup",
+      "request_id": "smoke-003",
+      "generated_tokens": 117,
+      "captured_events": 117,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-001",
+      "generated_tokens": 28,
+      "captured_events": 28,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-002",
+      "generated_tokens": 2,
+      "captured_events": 2,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    },
+    {
+      "purpose": "validation",
+      "request_id": "smoke-003",
+      "generated_tokens": 117,
+      "captured_events": 117,
+      "finish_reason": "eos",
+      "matches_previous_output": true
+    }
+  ],
+  "total_events": 294,
+  "limitation": "Previous run used earlier inference code. This is output regression evidence, not a same-code capture-on/off performance experiment. Raw timing remains diagnostic only."
+}

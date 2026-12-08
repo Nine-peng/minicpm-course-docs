@@ -1,0 +1,17 @@
+test_batch_mapping_and_left_padding (course.tests.test_inference_events.EventAndStopTests.test_batch_mapping_and_left_padding) ... ok
+test_empty_output_is_error (course.tests.test_inference_events.EventAndStopTests.test_empty_output_is_error) ... ok
+test_eos_stops_and_counts_terminal_token (course.tests.test_inference_events.EventAndStopTests.test_eos_stops_and_counts_terminal_token) ... ok
+test_events_do_not_change_tokens (course.tests.test_inference_events.EventAndStopTests.test_events_do_not_change_tokens) ... ok
+test_max_new_tokens_stop (course.tests.test_inference_events.EventAndStopTests.test_max_new_tokens_stop) ... ok
+test_single_token_has_no_decode_throughput (course.tests.test_inference_events.EventAndStopTests.test_single_token_has_no_decode_throughput) ... ok
+test_config_accepts_smoke_ids (course.tests.test_m1_measurement.MeasurementTests.test_config_accepts_smoke_ids) ... ok
+test_config_rejects_changed_input (course.tests.test_m1_measurement.MeasurementTests.test_config_rejects_changed_input) ... ok
+test_draft_rejected_before_reading_input (course.tests.test_m1_measurement.MeasurementTests.test_draft_rejected_before_reading_input) ... ok
+test_raw_token_events_survive_json_without_becoming_benchmark_metrics (course.tests.test_m1_measurement.MeasurementTests.test_raw_token_events_survive_json_without_becoming_benchmark_metrics) ... ok
+test_rejects_missing_metric_or_duplicate (course.tests.test_m1_measurement.MeasurementTests.test_rejects_missing_metric_or_duplicate) ... ok
+test_single_token_and_failed_repeat (course.tests.test_m1_measurement.MeasurementTests.test_single_token_and_failed_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.160s
+
+OK

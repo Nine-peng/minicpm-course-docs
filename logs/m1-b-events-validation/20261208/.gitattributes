@@ -1,0 +1,5 @@
+# Raw evidence must retain the executed bytes and SHA256 on checkout.
+*.json -text
+*.jsonl -text
+*.log -text
+*.txt -text
