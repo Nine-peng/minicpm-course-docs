@@ -1,0 +1,10 @@
+{
+  "tests.log": "ebd118d95ca99d8b780850ee9dc698a156a5afd11505dde9fee84e2b9e0ff557",
+  "prepare.log": "736fd04ecd04d010194a865ba0ec7f5cf3dc647ebedbeb4d21869826638853d7",
+  "config-check.log": "2e91606cfaf7dd27fc40e4ca00a0d87afd80be1c34df3b2b515ed6ab7818a58a",
+  "draft-rejection.log": "4e5f839f93e02f4c98219e7141f9c513d1b1fc33cd37321db504a704b2ebdba0",
+  "bundle/config.json": "eeb3de8daa61c4efc95fedbd55e144e579fec49f40dd085033773986c3ff64ba",
+  "bundle/inputs.jsonl": "3bcfad205dddf29479c0da5573beb9a161443adb240c4af7b45d67d3e070ff08",
+  "bundle/template.source.json": "18bbd7ccd5f1d0e7d6aff20f0d0c50d67635aa9099756a9618422b3673f4731d",
+  "bundle/preparation.json": "59a866e85199fea1d98805e041a35dbf107fb7bda3c5d5dfa6a0cab893765a11"
+}
