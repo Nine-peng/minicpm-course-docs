@@ -1,5 +1,7 @@
 # 实验日志：M1-B 默认推理入口与生成事件
 
+最新状态（2026-12-08，A/Codex借机补记）：真实GPU回调兼容性验证已通过，6/6请求、294事件、事件数与生成数一致。正式TTFT/解码计时仍待B/C修正确认，不能将本次成功解释为计时口径通过。见[借机证据和问题](m1-b-events-validation/20261208/README.md)。以下B原日志保留交付时状态，最新结果以末节为准。
+
 - 日期 / 操作者 / machine_id：2026-12-08 / 实现人：童晓涵（B）/ 实现环境 `personal-laptop-02`（无 CUDA）；真实 GPU 验证待借 `local-laptop-01`
 - 问题与假设：E00 需要一个稳定的单请求入口，并给 C 提供可复核的 TTFT / 解码吞吐事件；假设在 `generate` 上挂只读 `logits_processor` 不会改变输出与停止行为
 - 核心仓库 commit / 资料仓库版本：分支 `feat/m1-inference-baseline`（本地，待推送）；基线包含 M0 适配版 `inference.py`
@@ -93,3 +95,13 @@ python -m course.scripts.summarize_m1_records logs/m1-b-events-validation.jsonl
 1. 推送 `feat/m1-inference-baseline`，请 A 在其机器上用 `m1-e00.validation.json` 跑一次带事件的 validation，回传 JSONL。
 2. 与 C 对齐：确认 `records.py` 允许事件数值、`timing_boundary` 支持 token 事件、`METRICS` 纳入 TTFT/解码吞吐（审阅意见见 PR #3）。
 3. 真实 validation 通过后，把 `event_source`、事件数与 token 数的对照补进本日志，供 C 冻结正式测法。
+
+## 9. A 借机执行补记（2026-12-08）
+
+实现人 B 童晓涵，执行人 A 彭丽诚，Codex 协助。B原始提交3ed7508f5da4b19f350f751237f18d5c26d62f53已推送；本次保留其inference.py和测试，C原始入口来源9b71a91，A只补原始事件保存。实际运行代码d2d9abca9656aa4c3cf15ed39dd67eb186988900，run_id 0b25844b30cb407caa0b1b78f82bb527。
+
+[回传JSONL](m1-b-events-validation/20261208/m1-b-events-validation.jsonl)包含3条预热+3条验证，全成功、退出0；每轮事件数28/2/117，与生成数一致，未出现回调跳过/参数回退。C校验和汇总通过，12项相关测试通过；与上一轮无事件记录的文本、token数和停止原因一致。完整命令、环境、哈希、回归范围见[证据README](m1-b-events-validation/20261208/README.md)。
+
+审阅发现：原第4节“token被选定”的描述需要修正。已安装transformers先调用logits_processor、后argmax；B在回调入口记录主机时间，没有逐事件GPU同步。当前值只证明回调触发，不能据此验收正式TTFT/解码吞吐。原始数值存于b_token_diagnostics，顶层正式指标保留null。B/C需落实可靠事件时点/同步口径并更新记录统计，或明确暂不测这些指标。
+
+本补记是A执行和代码审阅结果，不代替B/C对新计时口径的确认。无需重复M0九组。

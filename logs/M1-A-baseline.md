@@ -70,3 +70,9 @@ A 已完成当前能独立推进的加载/配置对接、一次统一 validation
 3. C 校验和统计，另一成员在独立环境完成一次安装与运行复现，按分工完成 PR 审阅和 M1 验收。
 
 不重复本次联调，除非后续接口/计时实现发生变化或出现异常。核心配置提交 b4a1fc4，已推送到 `feat/m1-a-integration`，见 [A 配置 PR #4](https://github.com/Nine-peng/MiniCPM/pull/4)，基于 [C 测量 PR #3](https://github.com/Nine-peng/MiniCPM/pull/3)。按分工 B 审 #3、C 审 #4；#3 合入后把 #4 的目标改为 main，再合入 A 配置。资料分支 `docs/m0-accepted-m1-start` 保存验收与实测证据，不把分支交付误写成 M1 已验收，也不声称这两个 M1 PR 已在 main。
+
+## 2026-12-08：B 新增事件后的针对性借机验证
+
+收到B的借机请求后，基于已有A/C集成接入B提交3ed7508；保留其推理实现，只补C runner原始事件的序列化。实际执行代码d2d9abca9656aa4c3cf15ed39dd67eb186988900。新validation 6/6请求成功，共294事件，原始事件数量与生成token数量一致；输出/停止与上一轮记录一致，未重跑M0。
+
+[新JSONL及证据](m1-b-events-validation/20261208/README.md)已归档。审阅确认B使用的是token选择前、未逐步同步GPU的主机回调时间戳，不能直接当正式TTFT。B/C尚需确认并落实事件口径，当前原始值保留为diagnostic_only；正式指标为空。C的PR #3本次查询仍为9b71a91，没有新的正式数据集交付。本次未修改docs/m1-tasks.md。
