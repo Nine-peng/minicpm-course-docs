@@ -1,0 +1,10 @@
+{
+  "config.executed.json": "78c1e27aa7d2b638a6a687a2672729657a6417ed7d44fa923ff6a793481a0f6c",
+  "prompts.smoke.jsonl": "3bcfad205dddf29479c0da5573beb9a161443adb240c4af7b45d67d3e070ff08",
+  "environment.txt": "ed27807a9b1fa30d40be1f5ddf0c9eb9a9136ee040fcca11912eb6a1cd51c416",
+  "records.jsonl": "c98fbf7beac658344376bfe5efb4783179e447048f8aceb7497958859cb396f4",
+  "console.log": "7650d32fa44127ff6d9688bb4e5a041b70d2f6c9b555dd56bec300385ef2b6e3",
+  "exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "validation.log": "ba2c1935ea882b5c0df95df7a20d4bab7954e9b0ba98950b2952a95ba5b44685",
+  "summary.json": "4916642aaeff450bcc64d5a1c06a4a5bb258bd7c8de74d80c503eb99eeae449d"
+}
