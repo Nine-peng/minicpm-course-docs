@@ -10,7 +10,7 @@
 - 基线与优化的机器及控制条件一致性检查：不适用（未做正式测量）
 - 预热 / 重复数 / 计时与内存采样口径：见第 4 节
 - 原始数据、输出、错误日志路径及校验值：A 的 validation 证据在资料仓库 `logs/m1-b-events-validation/20261208/`（6 条请求、294 个事件）；该次为旧版 CPU 时钟事件，不能作为正式 TTFT
-- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 8/8 通过；A 的 validation 6/6 成功、事件数与生成 token 数一致
+- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 11/11 通过；A 的 validation 6/6 成功、事件数与生成 token 数一致
 - 正确性与质量检查：见第 5 节
 - 失败、OOM、异常和排除原因：无失败；事件时点问题已修订，见第 4、7 节
 - 解释、局限与下一步：见第 8 节
@@ -74,6 +74,7 @@ python -m course.scripts.validate_m1_records logs/m1-b-events-2.jsonl
 - 末 token：末个 token 选定完成；不含之后的 decode 与字符串拼接，因此会比 C 的 `call_wall_ms` 略小，属预期。
 - 单 token 输出没有首到末间隔，解码吞吐为 `None`，不除以 1 硬算。
 - 观测开销：每个生成步一次 `cudaEventRecord`（微秒级、非阻塞），生成结束后一次 `synchronize`（其耗时记入 `sync_total_ms`）。相对 128 token、数十毫秒级生成可以忽略，但 A 的重跑需记录 `sync_total_ms`；如需量化，可另跑一次 `event_mode=off` 对照，只比较 `call_wall_ms`，不混入正式样本。
+- 诊断字段边界：`Result.elapsed_ms` 从**进入 `run_inference`** 起累计，batch>1 时包含之前批次，因此不是单请求耗时；`Result.batch_elapsed_ms` 只覆盖本批（编码+生成）。两者仅供排查，不得作为 E00 的请求延迟或吞吐来源；正式值只用 `request_latency_ms` / `ttft_ms` / `decode_tokens_per_s`。
 
 ## 5. 正确性检查
 
@@ -85,6 +86,9 @@ python -m course.scripts.validate_m1_records logs/m1-b-events-2.jsonl
 - [x] 事件不改变输出、生成数与停止原因；关闭事件时无回调
 - [x] 事件步数与生成步数一致（`event_steps == generated_steps`）
 - [x] 后端拒绝 `stopping_criteria` 时退回并被标记，不冒充正式计时
+- [x] batch=2 两行 EOS 提前程度不同：事件按本行长度截断（2 条 vs 4 条），首 token 时点一致、末 token 时点不同
+- [x] 后端拒绝 `use_cache` 时明确失败：`status=error`、错误含 `use_cache`，不静默回退成无缓存运行
+- [x] 诊断计时边界：`elapsed_ms` 自进入 `run_inference` 累计（batch>1 含之前批次），`batch_elapsed_ms` 只含本批；都不是正式计时来源
 - [ ] 真实模型上 CUDA Event 的可用性、`sync_total_ms` 量级：待 A 重跑后补
 
 ## 6. 已完成的 GPU validation（旧版事件）
