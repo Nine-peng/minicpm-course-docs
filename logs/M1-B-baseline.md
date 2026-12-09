@@ -10,7 +10,7 @@
 - 基线与优化的机器及控制条件一致性检查：不适用（未做正式测量）
 - 预热 / 重复数 / 计时与内存采样口径：见第 4 节
 - 原始数据、输出、错误日志路径及校验值：A 的 validation 证据在资料仓库 `logs/m1-b-events-validation/20261208/`（6 条请求、294 个事件）；该次为旧版 CPU 时钟事件，不能作为正式 TTFT
-- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 11/11 通过；A 的 validation 6/6 成功、事件数与生成 token 数一致
+- 结果摘要（含单位、样本数、离散程度）：CPU 单元测试 11/11；A 复用 E00 证据核对 1192 条请求，事件步数与生成步数全部一致、无 CPU 回退；`sync_total_ms` 中位数 0.082–0.083 ms（范围 0.050–0.578 ms）
 - 正确性与质量检查：见第 5 节
 - 失败、OOM、异常和排除原因：无失败；事件时点问题已修订，见第 4、7 节
 - 解释、局限与下一步：见第 8 节
@@ -89,19 +89,30 @@ python -m course.scripts.validate_m1_records logs/m1-b-events-2.jsonl
 - [x] batch=2 两行 EOS 提前程度不同：事件按本行长度截断（2 条 vs 4 条），首 token 时点一致、末 token 时点不同
 - [x] 后端拒绝 `use_cache` 时明确失败：`status=error`、错误含 `use_cache`，不静默回退成无缓存运行
 - [x] 诊断计时边界：`elapsed_ms` 自进入 `run_inference` 累计（batch>1 含之前批次），`batch_elapsed_ms` 只含本批；都不是正式计时来源
-- [ ] 真实模型上 CUDA Event 的可用性、`sync_total_ms` 量级：待 A 重跑后补
+- [x] 真实模型上 CUDA Event 可用、事件计数与生成步数一致；`sync_total_ms` 量级见第 6.1 节
 
 ## 6. 已完成的 GPU validation（旧版事件）
 
 A 于 2026-12-08 在 `local-laptop-01` 跑通一次：6 条请求全部成功，294 个事件，事件数与生成 token 数一致，输出与停止原因同此前一致。证据在 `logs/m1-b-events-validation/20261208/`。
 
-**该次使用的是旧版 `logits_processor` CPU 时钟**，时间戳取在选 token 之前且没有 GPU 同步，因此其中的 TTFT/解码吞吐不能作为正式数据；本次修订后需重跑一次 validation（只补受影响部分，不重跑 M0）。
+**该次使用的是旧版 `logits_processor` CPU 时钟**，时间戳取在选 token 之前且没有 GPU 同步，因此其中的 TTFT/解码吞吐不能作为正式数据。
+
+## 6.1 集成后核对（2026-12-10，复用 E00 证据）
+
+A 已接入 `1a9fd3e`；CUDA 记录与同步逻辑未变，因此复用已有 E00 证据，没有新增 GPU 实测：
+
+- 1192 条请求全部满足 `event_steps == generated_steps`；
+- 无 CPU 回退（`event_source` 均为 `cuda_event`）；
+- `sync_total_ms` 中位数 0.082–0.083 ms，范围 0.050–0.578 ms。
+
+**解释边界**：`sync_total_ms` 只是生成结束后一次 `synchronize` 的等待时间，**不代表全部观测开销**；每步一次 `cudaEventRecord` 的入队开销没有单独测量。因此不能据此宣称“观测开销可忽略”，只能说末尾同步在亚毫秒级；如需完整开销，须另跑 `event_mode=off` 对照（比较 `call_wall_ms`），且不进正式样本。
 
 ## 7. 失败与限制
 
 1. 本机无 CUDA、无 transformers/bitsandbytes，真实模型只能借 A 的机器验证。
-2. CUDA Event 记录的是 GPU 时间线，但 stopping criteria 的调用本身在 CPU 侧；如果后端把采样与 criteria 调用错位（例如异步采样），时间点会有偏差。A 的重跑需核对 `event_steps == generated_steps`，并抽查首个事件是否明显晚于 `sync_total_ms` 量级。
+2. CUDA Event 记录的是 GPU 时间线，但 stopping criteria 的调用本身在 CPU 侧；若后端把采样与 criteria 调用错位（例如异步采样），时间点会有偏差。现有 1192 条证据中事件步数均与生成步数一致，未暴露该问题。
 3. 事件仍不是 kernel 级计时，不能用于 profiler 级分析；E00 只要求请求级 TTFT/解码吞吐。
+4. 观测开销只测得末尾同步段（亚毫秒级），逐步 `cudaEventRecord` 的入队成本未单独量化。
 
 ## 8. 与 C 的字段与统计对齐
 
@@ -117,6 +128,8 @@ A 于 2026-12-08 在 `local-laptop-01` 跑通一次：6 条请求全部成功，
 
 ## 9. 下一步
 
-1. 推送 `fac81a0`，请 A 用新提交重跑一次 validation（只补受影响验证，不重跑 M0），回传 JSONL 与 `sync_total_ms`。
-2. C 修完 PR #3 的三个阻塞项后，B 复核 `records.py` 是否接受事件数值、`METRICS` 是否含 TTFT/解码吞吐。
-3. 重跑通过后，把 `event_steps`、`sync_total_ms`、事件数对照补进本日志，供 C 冻结正式测法。
+M1-B 的实现与自测已完成，不需要再占用 GPU。剩余事项：
+
+1. C 的 `records.py` 放行事件数值、`METRICS` 纳入 TTFT/解码吞吐后，用这次 E00 证据重新校验（不需要重跑模型）。
+2. C 冻结正式输入/质量集与测法后，A 跑正式 E00；B 不再参与重复验证。
+3. 若后续要量化观测开销，另跑一次 `event_mode=off` 对照，并在日志中单列，不混入正式样本。
