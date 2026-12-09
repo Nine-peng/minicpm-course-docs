@@ -1,9 +1,9 @@
 # 日常协作与 Git 操作指南
 
-更新时间：2026-11-30。**本文件只说明“怎样协作、交接、提交和合并”，适用于 M0–M4。** 不在这里重复成员职责、技术选型或实验矩阵。
+更新时间：2026-12-10。**本文件只说明“怎样协作、交接、提交和合并”，适用于 M0–M4。** 不在这里重复成员职责、技术选型或实验矩阵。
 
 - 谁负责什么、目前在哪个阶段：[team-plan.md](team-plan.md)
-- 现在具体做什么：[m0-tasks.md](m0-tasks.md)
+- 现在具体做什么：[M1任务清单](m1-tasks.md)；M0已完成，历史见[m0-tasks.md](m0-tasks.md)
 - 用什么模型/后端、接口如何衔接：[selection-and-assignments.md](selection-and-assignments.md)
 - 正式测量与同机配对：[experiment-plan.md](experiment-plan.md)
 
@@ -85,6 +85,8 @@ git pull --ff-only origin main
 ```
 
 ## 5. 借机执行和结果归档
+
+当前M1只借机执行质量协议修复的3–5题验证及通过后一次质量全量；不重新申请已完成的M0、旧validation、B CUDA核对或5轮性能。独立环境复跑暂缓、不作为M1阻塞项；保留说明及原始证据，不把未做写成通过。A统一审阅，B/C只处理本模块具体问题。详见[M1清单](m1-tasks.md)和[复现说明](reproduction.md)。
 
 开发、统计和文档可在各自电脑完成；设备不支持的运行检查可交给其他成员执行。不同机器可以同时运行，同一机器性能测量避免并行重负载。正式同机基线和联合验证规则以 experiment-plan 为准。
 

@@ -36,4 +36,4 @@ A 彭丽诚统一审阅，Codex 协助；2026-12-09 开始，跨日于 2026-12-1
 ..\.venv-m0\Scripts\python.exe -X utf8 -m unittest -v course.tests.test_inference_events.EventAndStopTests.test_batch_early_eos_maps_events_per_request course.tests.test_inference_events.EventAndStopTests.test_use_cache_rejected_fails_explicitly course.tests.test_inference_events.EventAndStopTests.test_elapsed_ms_is_cumulative_across_batches
 ```
 
-B 此次要求的两项 CUDA 核对已有证据，无需再借 GPU。后续 C 完成 token 指标契约时，B 只需配合接口变更；A 统一审阅。M1 尚需质量回答协议修复、指标处理结论和一次独立安装/运行复现，不安排互相审阅或重复 M0/E00。
+B 此次要求的两项 CUDA 核对已有证据，无需再借 GPU。后续 C 完成 token 指标契约时，B 只需配合具体接口变更；A 统一审阅。2026-12-10按组长时间约束，独立安装/独立复现暂缓，不作为M1阻塞项。M1尚需质量协议修复、指标处理结论和Git/评审收尾，不安排互相审阅或重复M0/E00。

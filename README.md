@@ -2,11 +2,11 @@
 
 计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
 
-**当前阶段：M0 已通过；M1 集成推进中，正式 E00 尚未完成。** 加载、推理、记录校验及真实证据已集成，见 [M0 评审记录](meetings/M0-selection-review.md)。已有九组无需重跑；正式 E00 尚未测量。
+**当前阶段（2026-12-10）：M0已通过；M1性能E00完成、B本次交付已核验，质量协议待修复，尚未整体验收。** 已有M0、旧validation和5轮性能不重跑；结果见[E00记录](logs/m1-e00/20261209/README.md)。
 
-当前按 [M1 任务清单](docs/m1-tasks.md) 推进。C 统一入口已交付，A 对接配置与真实 validation；正式 E00 仍须确认测法、性能输入和质量集。
+当前按[M1任务清单](docs/m1-tasks.md)推进：C提交质量修订和3–5题配置，A确认后只补质量全量；C优先离线整理指标，A收尾PR/验收。独立环境复跑暂缓、不作为M1阻塞项，如实记录未执行。可转发给B/C的文字见[交接消息](docs/m1-handoff-messages.md)。
 
-2026-12-08 的一次真实联调已通过，见 [证据](logs/m1-validation/20261208/README.md)。M1 代码发布于 [C PR #3](https://github.com/Nine-peng/MiniCPM/pull/3) 和后续 [A PR #4](https://github.com/Nine-peng/MiniCPM/pull/4)，尚待组内审阅合入；不要在仅包含 M0 的核心 main 上直接运行 M1 命令。
+统一交付位于核心 `run/m1-e00` / [PR #7](https://github.com/Nine-peng/MiniCPM/pull/7) 与资料 `docs/m1-e00-results` / [PR #9](https://github.com/Nine-peng/minicpm-course-docs/pull/9)。实际运行SHA、后续集成SHA与main状态分别记录，不能混用；最终结论见[M1评审记录](meetings/M1-baseline-review.md)。
 
 实验安排采用“各自完成实验，按机器分组汇报”：每组优化前后在同一台机器上运行，统一测法，不跨机器混算收益。已登记 `local-laptop-01` 的配置见 [环境记录](docs/environment-A.md)；其他成员使用 [机器记录模板](templates/environment.md) 新建各自记录。
 
