@@ -1,0 +1,8 @@
+test_batch_early_eos_maps_events_per_request (course.tests.test_inference_events.EventAndStopTests.test_batch_early_eos_maps_events_per_request) ... ok
+test_use_cache_rejected_fails_explicitly (course.tests.test_inference_events.EventAndStopTests.test_use_cache_rejected_fails_explicitly) ... ok
+test_elapsed_ms_is_cumulative_across_batches (course.tests.test_inference_events.EventAndStopTests.test_elapsed_ms_is_cumulative_across_batches) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.041s
+
+OK

@@ -1,0 +1,82 @@
+{
+  "reviewed_b_commit": "1a9fd3e8a0722fe99996ca3e0ca66f4e4a88f7b2",
+  "previous_b_commit": "fac81a0834cce73d6cb91674772ee87e8fa2c7b4",
+  "unchanged_components": {
+    "_StopRecorder": true,
+    "_LogitsFallbackRecorder": true,
+    "_encode": true,
+    "_eos_ids": true
+  },
+  "new_gpu_execution": false,
+  "evidence_scope": "Prior batch=1 CUDA execution at 9fd1b77; not a GPU run of 1a9fd3e. Batch=2 early EOS is CPU fake-model evidence.",
+  "runs": {
+    "performance": {
+      "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+      "execution_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+      "records_sha256": "2f386bcc3b94a2fd8d4c30ea76e3bf244b57a40134624e747f824ebcfb1f2b90",
+      "request_count": 672,
+      "batch_checks": 672,
+      "mismatches": [],
+      "event_steps_total": 42658,
+      "generated_steps_total": 42658,
+      "sync_total_ms": {
+        "n": 672,
+        "minimum": 0.059,
+        "median": 0.082,
+        "mean": 0.0885610119047619,
+        "maximum": 0.578,
+        "total": 59.513
+      },
+      "sync_total_ms_measured": {
+        "n": 480,
+        "minimum": 0.059,
+        "median": 0.082,
+        "mean": 0.08995416666666667,
+        "maximum": 0.578,
+        "total": 43.178
+      },
+      "first_event_ms": {
+        "n": 672,
+        "minimum": 56.169281005859375,
+        "median": 70.45232009887695,
+        "mean": 72.9616650626773,
+        "maximum": 366.33905029296875,
+        "total": 49030.23892211914
+      }
+    },
+    "quality": {
+      "run_id": "8b359a907c1b4d028957fa47010c110b",
+      "execution_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+      "records_sha256": "18c01bee970c5bdaa96f83856388a66bdfedbe14dc3461f4ac851209569fbd05",
+      "request_count": 520,
+      "batch_checks": 520,
+      "mismatches": [],
+      "event_steps_total": 4160,
+      "generated_steps_total": 4160,
+      "sync_total_ms": {
+        "n": 520,
+        "minimum": 0.05,
+        "median": 0.083,
+        "mean": 0.08865,
+        "maximum": 0.277,
+        "total": 46.098
+      },
+      "sync_total_ms_measured": {
+        "n": 520,
+        "minimum": 0.05,
+        "median": 0.083,
+        "mean": 0.08865,
+        "maximum": 0.277,
+        "total": 46.098
+      },
+      "first_event_ms": {
+        "n": 520,
+        "minimum": 47.316959381103516,
+        "median": 72.19055938720703,
+        "mean": 79.31569979007428,
+        "maximum": 208.3720245361328,
+        "total": 41244.16389083862
+      }
+    }
+  }
+}
