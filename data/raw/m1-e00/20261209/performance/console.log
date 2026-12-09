@@ -1,0 +1,18 @@
+W1209 18:49:20.838000 41080 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/219 [00:00<01:31,  2.39it/s]
+Loading weights:  16%|█▋        | 36/219 [00:00<00:02, 87.28it/s]
+Loading weights:  25%|██▍       | 54/219 [00:00<00:01, 108.35it/s]
+Loading weights:  33%|███▎      | 72/219 [00:00<00:01, 113.20it/s]
+Loading weights:  40%|████      | 88/219 [00:00<00:01, 115.44it/s]
+Loading weights:  47%|████▋     | 103/219 [00:01<00:00, 123.49it/s]
+Loading weights:  54%|█████▍    | 118/219 [00:01<00:00, 122.49it/s]
+Loading weights:  60%|██████    | 132/219 [00:01<00:00, 115.05it/s]
+Loading weights:  68%|██████▊   | 150/219 [00:01<00:00, 129.60it/s]
+Loading weights:  75%|███████▍  | 164/219 [00:01<00:00, 132.06it/s]
+Loading weights:  81%|████████▏ | 178/219 [00:01<00:00, 134.21it/s]
+Loading weights:  88%|████████▊ | 192/219 [00:01<00:00, 134.84it/s]
+Loading weights:  94%|█████████▍| 206/219 [00:01<00:00, 136.02it/s]
+Loading weights: 100%|██████████| 219/219 [00:01<00:00, 117.74it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.

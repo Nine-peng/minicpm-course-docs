@@ -1,5 +1,36 @@
 # 复现指南
 
+## 2026-12-09 正式 E00 入口
+
+最新执行版本为核心 `9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c`，本次运行与局限见 [E00 归档说明](../logs/m1-e00/20261209/README.md)。性能模板为 `course/configs/m1-e00.performance.json`。质量 520 题均生成了无效格式，当前 `m1-e00.quality.json` 已退回不可运行草案；先修回答协议和少量试题，勿照旧重跑 520 题。本节替代下文“正式输入尚未冻结”的历史状态。历史实际配置仍在原始归档中保留。
+
+已运行的本机实验不需要重跑。另一成员的一次独立安装与复现依旧待登记；可在可用 CUDA 机器或借机的新环境完成，记录本人执行及新 run_id，不要求 B/C 各跑一遍全部正式数据。以下给出今后确有需要时的正式运行入口，必须先按安装说明完成环境，在核心仓库根目录执行。另一机器应修改 machine_id 和真实环境说明；首次联网下载与缓存齐备后的离线运行分别处理。
+
+```powershell
+$python = '..\.venv-m0\Scripts\python.exe' # 独立环境须改为实际路径
+$runLabel = 'm1-e00-' + (Get-Date -Format 'yyyyMMdd-HHmmss')
+$machine = 'local-laptop-01' # 换机器必须修改
+$notes = '填写实际接电、电源方案、后台负载；torch threads=1，RSS=10ms'
+# 先检查实际接电与环境；不得直接把上面的提示词当真实条件存档。
+foreach ($purpose in @('performance')) { # quality 暂停；完成修订和小样本验证后另行冻结
+    $bundle = "course/results/$runLabel/$purpose"
+    & $python -X utf8 -m course.scripts.prepare_m1_run "course/configs/m1-e00.$purpose.json" --output-dir $bundle --machine-id $machine --environment-notes $notes
+    if ($LASTEXITCODE -ne 0) { throw '准备失败，停止运行' }
+    & $python -X utf8 -m course.scripts.run_experiment "$bundle/config.json" --output "$bundle/records.jsonl" *> "$bundle/console.log"
+    $runExit = $LASTEXITCODE
+    $runExit | Set-Content "$bundle/exit-code.txt"
+    if ($runExit -ne 0) { throw '运行失败，保留现场及日志' }
+    & $python -X utf8 -m course.scripts.validate_m1_records "$bundle/records.jsonl"
+    if ($LASTEXITCODE -ne 0) { throw '校验失败' }
+    & $python -X utf8 -m course.scripts.summarize_m1_records "$bundle/records.jsonl" > "$bundle/summary.json"
+    if ($LASTEXITCODE -ne 0) { throw '汇总失败' }
+}
+```
+
+准备工具绑定执行时实际 HEAD，不修改旧记录 SHA；两种 purpose 串行，输出拒绝覆盖。环境快照、执行人、退出码与原始 JSONL 均需保留。质量正确数以固定 520 分母计算；性能汇总排除 192 条预热，保留 480 条正式请求。旧 smoke/validation 的 3 条输入不属于正式 E00 数据。
+
+## 以下为此前 validation 记录与说明
+
 2026-12-08补充：核心已新增 `course/scripts/prepare_m1_run.py`，用实际HEAD和原字节输入生成独立运行目录，操作见核心 `course/m1-run-guide.md`。已完成一次不加载模型的[准备演练](../logs/m1-a-run-preparation/20261208/README.md)。下面历史validation命令保留；下一次实际运行优先使用准备工具生成的新配置，避免沿用模板中的旧code_commit。正式性能/质量草案仍不可运行。
 
 更新：2026-12-08。M0 已通过，M1 统一入口的首次真实 validation 已成功；正式 E00 性能/质量命令等待输入和测法冻结。本页不将 validation 标成正式基线。

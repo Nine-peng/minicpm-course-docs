@@ -1,0 +1,23 @@
+{
+  "model_executed": false,
+  "AC_at_initial_check": 0,
+  "context_limit": 131072,
+  "datasets": {
+    "performance": {
+      "count": 96,
+      "min": 72,
+      "max": 523,
+      "mean": 178.83333333333334,
+      "median": 172.0,
+      "total": 17168
+    },
+    "quality": {
+      "count": 520,
+      "min": 65,
+      "max": 329,
+      "mean": 112.30192307692307,
+      "median": 101.0,
+      "total": 58397
+    }
+  }
+}

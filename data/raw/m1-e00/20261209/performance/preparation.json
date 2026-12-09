@@ -1,0 +1,25 @@
+{
+  "phase": "M1",
+  "preparation_only": true,
+  "model_executed": false,
+  "prepared_utc": "2026-12-09T10:49:03.571528+00:00",
+  "code_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+  "template_path": "D:\\Homework\\COA project\\MiniCPM\\course\\configs\\m1-e00.performance.json",
+  "template_sha256": "9a4f4abbbba79e1642b04e7f3482829fdf54fc21cfc9df04dd3a0b0cc4d2517d",
+  "config_sha256": "d1fe45a40d2bbc9dd9f7fe93ded9f7c116130261d18793da4b5f66d9f6ff584b",
+  "prompts_sha256": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+  "request_count": 96,
+  "machine_id": "local-laptop-01",
+  "environment_notes": "AC connected verified before launch; Windows Balanced plan; torch intra-op threads=1; RSS sampling=10ms; desktop background apps not terminated; sequential GPU runs.",
+  "python_executable": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "psutil": "7.2.2"
+  },
+  "runtime_worktree_clean": true,
+  "note": "Package metadata is not an installation/GPU validation. If code, inputs or execution conditions change, prepare a new directory; do not edit this snapshot."
+}
