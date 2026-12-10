@@ -2,7 +2,7 @@
 
 更新：2026-12-10。**M0 已通过；M1 性能基线完成，质量基线待修复，尚未整体验收。** 本页按组长最新要求压缩剩余工作，替代旧版重复安装、独立复跑和交叉审阅安排。
 
-最新质量进展：C的v2补丁已接入并只执行4题，2题格式有效但答错，2题256tokens截断，smoke_passed=false。详见[v2试跑](../logs/m1-quality-v2-smoke4/20261210/README.md)。现等待C针对结果修订/确认，full配置保持锁定，未跑新版520题。
+最新质量进展：C的v3受限单选协议已接入并只执行4题，合法答案4/4，准确率1/4（25%），smoke_passed=true。详见[v3试跑](../logs/m1-quality-v3-smoke4/20261210/README.md)。等待C确认结果后安排新版520题，full配置继续锁定；旧质量与v2记录保留。
 
 全项目分工见 [team-plan.md](team-plan.md)，测法见 [experiment-plan.md](experiment-plan.md)，证据见 [E00 记录](../logs/m1-e00/20261209/README.md)。给成员的可转发文字见 [交接消息](m1-handoff-messages.md)。
 

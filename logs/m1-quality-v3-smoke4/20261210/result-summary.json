@@ -1,0 +1,61 @@
+{
+  "code_commit": "b4c0e81ec22e24a9ec5a0adc5d809d603440c38f",
+  "patch_source_commit": "f2e1ed6847089c255977ed976fc218329272515d",
+  "run_id": "3f1fb413eda545f7b3f6c5a999c3e15b",
+  "smoke_passed": true,
+  "quality": {
+    "denominator": 4,
+    "correct": 1,
+    "incorrect": 3,
+    "invalid_outputs": 0,
+    "failures": 0,
+    "accuracy": 0.25,
+    "valid_wrong": 3
+  },
+  "option_token_ids": [
+    54,
+    55,
+    56,
+    57
+  ],
+  "executed_by": "A",
+  "implemented_by": "C; integrated with current B by A",
+  "requests": [
+    {
+      "request_id": "ceval-accountant-22",
+      "text": "A",
+      "prediction_option": "A",
+      "reference_answer": "B",
+      "score": 0,
+      "generated_tokens": 1,
+      "finish_reason": "max_new_tokens"
+    },
+    {
+      "request_id": "ceval-computer_network-8",
+      "text": "A",
+      "prediction_option": "A",
+      "reference_answer": "A",
+      "score": 1,
+      "generated_tokens": 1,
+      "finish_reason": "max_new_tokens"
+    },
+    {
+      "request_id": "ceval-high_school_politics-8",
+      "text": "A",
+      "prediction_option": "A",
+      "reference_answer": "B",
+      "score": 0,
+      "generated_tokens": 1,
+      "finish_reason": "max_new_tokens"
+    },
+    {
+      "request_id": "ceval-middle_school_physics-8",
+      "text": "A",
+      "prediction_option": "A",
+      "reference_answer": "D",
+      "score": 0,
+      "generated_tokens": 1,
+      "finish_reason": "max_new_tokens"
+    }
+  ]
+}
