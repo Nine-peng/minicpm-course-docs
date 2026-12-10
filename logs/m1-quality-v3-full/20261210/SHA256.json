@@ -1,0 +1,15 @@
+{
+  "config.json": "a9f1f0a4456bbf7d7c1fc589a6a6b0a64a86f474ce5773b3905dd2f5ad609d98",
+  "console.log": "39463cff72e7dd5851cdd2cf86ff96d41fc10e286dddd61a7fa4450beb83c02f",
+  "exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "full520.jsonl": "b3f2ac4aae85e76855a5174a3b1b11254eb5c150413aa7f9c578a18689653b9f",
+  "inputs.jsonl": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5",
+  "preparation.json": "8e022a1167c85766bed8ab230ba4e640449c7f886d0321dc0a3abbc87550d6e4",
+  "README.md": "726746ebe680efeadeb141dab1b675cc26748adf91cedf8c35bbdf78d72d2b79",
+  "review-exit.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "review.jsonl": "c978b21c6057342eeee422581f346f5bdbbf985d3f0b80abfcf93cd44b14dff7",
+  "smoke-review.jsonl": "da6baa725348be3c8fb20fc5dc9dfcf935dda02efd394e510e73a08a419d53e2",
+  "summarize.py": "0d576d767b309007e11af5835608be3d9eb62958abb11bb427c9e558fec4a0d0",
+  "summary.json": "5b32310ef89a862d63bf514f2d305643813955fbc8b18ed77403cea47d3c1b4a",
+  "template.source.json": "c8f47a8c73410c36889b079d946e040b57e0c3eb4f54e176db3d686eaf9ad9e5"
+}

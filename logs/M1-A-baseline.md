@@ -1,5 +1,7 @@
 # M1 A：基线准备与执行记录
 
+2026-12-10 v3全量：经C确认，仅跑一次520题，实际commit`b4c0e81ec22e24a9ec5a0adc5d809d603440c38f`，run_id`3112b529a7104fe28505e4b22574ca70`。正确133/520（25.58%）、有效答错387、无效0、失败0；A/B/C/D为487/14/14/5。运行及审阅退出0，见[全量归档](m1-quality-v3-full/20261210/README.md)。旧性能与质量均保留，等待结果/限制确认，不自动追加实验。
+
 2026-12-10质量v3补充：C源f2e1ed6，实际执行`b4c0e81ec22e24a9ec5a0adc5d809d603440c38f`，run_id`3f1fb413eda545f7b3f6c5a999c3e15b`。只跑4题，合法4/4、准确率1/4（25%），smoke_passed=true；完整结果见[v3试跑](m1-quality-v3-smoke4/20261210/README.md)。正式520题继续暂停，等待C确认；旧实验均未重复。
 
 2026-12-10质量v2补充：接收C离线补丁，仅跑固定4题，实际commit494e0ea、run_id62232454c6c74ec79f55d4cdefe458fc。4题推理成功，2题有效答案但答错、2题在256tokens截断，C验收smoke_passed=false；未跑520题，等待C确认并修订。原始JSONL及完整交付见[v2试跑](m1-quality-v2-smoke4/20261210/README.md)。
