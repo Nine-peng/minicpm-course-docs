@@ -2,11 +2,11 @@
 
 计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
 
-**当前阶段：M0 已通过；M1 集成推进中，正式 E00 尚未完成。** 加载、推理、记录校验及真实证据已集成，见 [M0 评审记录](meetings/M0-selection-review.md)。已有九组无需重跑；正式 E00 尚未测量。
+**当前阶段（2026-12-10）：M0已通过；M1技术验收通过（保留质量与指标限制），PR合并待完成；M2可开始开发准备。** 已有M0、旧validation和5轮性能不重跑；结果见[E00记录](logs/m1-e00/20261209/README.md)和[v3质量结果](logs/m1-quality-v3-full/20261210/README.md)。
 
-当前按 [M1 任务清单](docs/m1-tasks.md) 推进。C 统一入口已交付，A 对接配置与真实 validation；正式 E00 仍须确认测法、性能输入和质量集。
+当前按[M1任务清单](docs/m1-tasks.md)收尾：C的质量与指标说明已获A确认，A收尾PR合并；并行准备[M2单项优化任务](docs/m2-tasks.md)，正式测量前按清单冻结条件。独立环境复跑暂缓、不作为M1阻塞项，如实记录未执行。可转发给B/C的文字见[交接消息](docs/m1-handoff-messages.md)。
 
-2026-12-08 的一次真实联调已通过，见 [证据](logs/m1-validation/20261208/README.md)。M1 代码发布于 [C PR #3](https://github.com/Nine-peng/MiniCPM/pull/3) 和后续 [A PR #4](https://github.com/Nine-peng/MiniCPM/pull/4)，尚待组内审阅合入；不要在仅包含 M0 的核心 main 上直接运行 M1 命令。
+统一交付位于核心 `run/m1-e00` / [PR #7](https://github.com/Nine-peng/MiniCPM/pull/7) 与资料 `docs/m1-e00-results` / [PR #9](https://github.com/Nine-peng/minicpm-course-docs/pull/9)。实际运行SHA、后续集成SHA与main状态分别记录，不能混用；最终结论见[M1评审记录](meetings/M1-baseline-review.md)。
 
 实验安排采用“各自完成实验，按机器分组汇报”：每组优化前后在同一台机器上运行，统一测法，不跨机器混算收益。已登记 `local-laptop-01` 的配置见 [环境记录](docs/environment-A.md)；其他成员使用 [机器记录模板](templates/environment.md) 新建各自记录。
 
@@ -34,13 +34,14 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
-阅读顺序：**全项目分工 → M1 当前任务 → 技术选型**；提交时查协作指南，进入正式测量后查实验方案。
+阅读顺序：**全项目分工 → M1收尾 / M2任务 → 技术选型**；提交时查协作指南，进入正式测量后查实验方案。
 
 | 文件 | 唯一主要作用 | 什么时候看/更新 |
 | --- | --- | --- |
 | [docs/team-plan.md](docs/team-plan.md) | 谁负责什么、M0–M4 阶段与进度、贡献登记 | 全程项目总览；职责和状态只在这里维护 |
 | **[docs/m0-tasks.md](docs/m0-tasks.md)** | **M0 每人要做、交什么、不必做什么及验收条件** | 已验收，保留要求与证据索引 |
 | [docs/m1-tasks.md](docs/m1-tasks.md) | M1 三人任务、交付、依赖和基线验收条件 | 当前执行；正式测量须冻结输入与测法 |
+| [docs/m2-tasks.md](docs/m2-tasks.md) | M2单项优化分工、公共入口改造、执行顺序与验收 | 现在可开发；正式测量须满足进入条件 |
 | [docs/selection-and-assignments.md](docs/selection-and-assignments.md) | 技术选型理由、候选参数与模块接口；保留历史文件名 | 选型或接口变化时；不再列个人工作清单 |
 | [docs/member-guide.md](docs/member-guide.md) | 日常协作、Git 分支/PR、冲突和借机交接 | 各阶段通用操作手册 |
 | [docs/experiment-plan.md](docs/experiment-plan.md) | E00–E06 正式对照、指标、同机配对和质量口径 | M1–M3；不是 M0 待办表 |

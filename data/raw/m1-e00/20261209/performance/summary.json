@@ -1,0 +1,4032 @@
+{
+  "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+  "synthetic": false,
+  "config": {
+    "phase": "M1",
+    "experiment_id": "E00",
+    "purpose": "performance",
+    "status": "frozen",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "fp16",
+    "device": "cuda:0",
+    "use_cache": true,
+    "batch_size": 1,
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "inputs.jsonl",
+    "prompts_sha256": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+    "source_id": "Salesforce/wikitext",
+    "source_version": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "license": "CC-BY-SA-3.0 / GFDL",
+    "preprocessing": "Filter non-empty natural text with length >=200 characters and exclude heading lines; select floor((i+0.5)*N/96) from ordered candidates.; fixed chat template, non-thinking, no truncation",
+    "environment_notes": "AC connected verified before launch; Windows Balanced plan; torch intra-op threads=1; RSS sampling=10ms; desktop background apps not terminated; sequential GPU runs.",
+    "code_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+    "warmup_runs": 2,
+    "repeat_runs": 5,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": [],
+    "capture_events": true,
+    "inference_source_commit": "fac81a0834cce73d6cb91674772ee87e8fa2c7b4",
+    "event_mode": "auto",
+    "expected_samples": 96,
+    "accepted_metrics": [
+      "call_wall_ms",
+      "batch_tokens_per_s",
+      "peak_rss_mib",
+      "peak_cuda_allocated_mib",
+      "peak_cuda_reserved_mib"
+    ],
+    "token_metrics_status": "raw CUDA diagnostics only; C formal contract pending"
+  },
+  "config_sha256": "d1fe45a40d2bbc9dd9f7fe93ded9f7c116130261d18793da4b5f66d9f6ff584b",
+  "requests": {
+    "wikitext2-train-00186": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3680.823500000406,
+          "median": 3657.59380000236,
+          "stdev": 89.61604622450012
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.3956101881936,
+          "median": 17.497842433995462,
+          "stdev": 0.4208823413920622
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.74462890625,
+          "median": 2087.74462890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-00693": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3695.5944199988153,
+          "median": 3683.6884999938775,
+          "stdev": 33.69483347293091
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.319057469358313,
+          "median": 17.37389032761765,
+          "stdev": 0.1562624372750405
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2085.66845703125,
+          "median": 2085.66845703125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-01051": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3753.3126800030004,
+          "median": 3684.9566000018967,
+          "stdev": 150.54861619717116
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.072623265836054,
+          "median": 17.367911470101728,
+          "stdev": 0.6551693649660063
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2079.2978515625,
+          "median": 2079.2978515625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-01415": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3708.1307199958246,
+          "median": 3693.7625999999,
+          "stdev": 38.04522466745378
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.260807129436174,
+          "median": 17.326506040209985,
+          "stdev": 0.17509582406879706
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.890625,
+          "median": 2078.890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-01760": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3710.273899999447,
+          "median": 3691.218799998751,
+          "stdev": 34.98335087263998
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.250616894811053,
+          "median": 17.338446585724384,
+          "stdev": 0.16128002236890426
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2090.24658203125,
+          "median": 2090.24658203125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-02068": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3679.5377800037386,
+          "median": 3624.1752000059932,
+          "stdev": 137.1439586688768
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.41212244165747,
+          "median": 17.659190427630033,
+          "stdev": 0.6250458173927841
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.45556640625,
+          "median": 2082.45556640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-02482": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3786.530919998768,
+          "median": 3770.027599995956,
+          "stdev": 93.8425083680536
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.91018203271083,
+          "median": 16.976003040420355,
+          "stdev": 0.41203562835449914
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2086.69970703125,
+          "median": 2086.69970703125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-02944": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3640.5955399997765,
+          "median": 3667.056300007971,
+          "stdev": 62.47691966510784
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.58370446732435,
+          "median": 17.45269086811154,
+          "stdev": 0.30324317830444225
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.890625,
+          "median": 2078.890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-03349": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3742.093520000344,
+          "median": 3738.8785000075586,
+          "stdev": 29.78875172936275
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.10359149359374,
+          "median": 17.117432406501205,
+          "stdev": 0.13591390132476192
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.5458984375,
+          "median": 2083.5458984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-03798": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3700.7148600008804,
+          "median": 3698.782699997537,
+          "stdev": 74.23372434275038
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.299451970557904,
+          "median": 17.30298998101257,
+          "stdev": 0.342523670138422
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.703125,
+          "median": 2081.703125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-04225": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3707.5027999962913,
+          "median": 3715.060300004552,
+          "stdev": 225.03230701218666
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.31340330191485,
+          "median": 17.22717663557751,
+          "stdev": 1.0547101991614969
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.5458984375,
+          "median": 2083.5458984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-04600": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3757.0555200014496,
+          "median": 3710.411899999599,
+          "stdev": 150.50990483546602
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.055466418871134,
+          "median": 17.24875882378636,
+          "stdev": 0.6506394620014969
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2094.85400390625,
+          "median": 2094.85400390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-05060": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3800.5799199978355,
+          "median": 3781.170700007351,
+          "stdev": 158.8795191384405
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.862435921253915,
+          "median": 16.92597480454283,
+          "stdev": 0.6851970771477525
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.2109375,
+          "stdev": 0.02510354533290567
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.025390625,
+          "median": 2082.025390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-05471": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3712.967639998533,
+          "median": 3743.4916000056546,
+          "stdev": 88.20490747412791
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.244769129007476,
+          "median": 17.096338616040523,
+          "stdev": 0.41487788930930114
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.6875,
+          "median": 2078.6875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-05924": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3715.3433600004064,
+          "median": 3732.4119999975665,
+          "stdev": 73.29098290181777
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.23131797266958,
+          "median": 17.147088799425607,
+          "stdev": 0.34562068962932585
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.10791015625,
+          "median": 2083.10791015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-06276": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3682.8179399948567,
+          "median": 3611.941499999375,
+          "stdev": 105.52560228999958
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.38930174906714,
+          "median": 17.719002370334923,
+          "stdev": 0.4931577700728312
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2079.50341796875,
+          "median": 2079.50341796875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-06598": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3845.450999995228,
+          "median": 3767.1612999984063,
+          "stdev": 229.53227083716013
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.689969603240378,
+          "median": 16.988919481633843,
+          "stdev": 0.983394964001323
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2096.318359375,
+          "median": 2096.318359375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-06997": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3779.346259997692,
+          "median": 3791.0618000023533,
+          "stdev": 149.68865005932918
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.955265220061143,
+          "median": 16.88181395511945,
+          "stdev": 0.6670789027537666
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2094.4716796875,
+          "median": 2094.4716796875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-07354": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3703.5364600014873,
+          "median": 3684.7205000085523,
+          "stdev": 72.36558950315614
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.286021865745813,
+          "median": 17.369024326228125,
+          "stdev": 0.33533737279440895
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2089.28466796875,
+          "median": 2089.28466796875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-07643": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 2617.1954799996456,
+          "median": 2618.6336999962805,
+          "stdev": 21.896418203178133
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.194937759411456,
+          "median": 17.18453405684954,
+          "stdev": 0.14348442234766873
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2075.9287109375,
+          "median": 2075.9287109375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-07972": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3832.0895599987125,
+          "median": 3750.3542999911588,
+          "stdev": 216.10944375427158
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.741386601783848,
+          "median": 17.065054360370933,
+          "stdev": 0.894150398728426
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.8291015625,
+          "median": 2092.8291015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-08359": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3843.916900001932,
+          "median": 3774.3498999916483,
+          "stdev": 260.3536982400577
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.70697240417664,
+          "median": 16.956562506338276,
+          "stdev": 1.0581012191667056
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.20751953125,
+          "median": 2092.20751953125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-08737": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3827.7600200031884,
+          "median": 3797.7601000020513,
+          "stdev": 77.8734113283539
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.725440899241363,
+          "median": 16.85203865298533,
+          "stdev": 0.3366909475862787
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2084.431640625,
+          "median": 2084.431640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-09200": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3835.8473400003277,
+          "median": 3731.64209999959,
+          "stdev": 228.03177029299746
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.730349133578713,
+          "median": 17.150626529807624,
+          "stdev": 0.9601964747809172
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2088.80810546875,
+          "median": 2088.80810546875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-09580": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3712.553340004524,
+          "median": 3700.2362000057474,
+          "stdev": 126.89406702987459
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.254667547818997,
+          "median": 17.296193145697185,
+          "stdev": 0.5802892853583902
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.43408203125,
+          "median": 2080.43408203125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-10029": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3764.0425599965965,
+          "median": 3808.587899999111,
+          "stdev": 106.55343112107123
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.014068700851176,
+          "median": 16.80412837524767,
+          "stdev": 0.4890577053229991
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.8896484375,
+          "median": 2082.8896484375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-10379": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3780.1637600001413,
+          "median": 3716.825900002732,
+          "stdev": 101.08935176827745
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.940059863522492,
+          "median": 17.218993227515167,
+          "stdev": 0.4476465902313144
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.06494140625,
+          "median": 2081.06494140625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-10754": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3844.8078599991277,
+          "median": 3876.171500000055,
+          "stdev": 91.32736617713626
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.653344910379428,
+          "median": 16.511137342607025,
+          "stdev": 0.39577020690854103
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.01806640625,
+          "median": 2080.01806640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-11112": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3723.4992199984845,
+          "median": 3688.5117999918293,
+          "stdev": 154.210011056115
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.210755319213433,
+          "median": 17.351171277299905,
+          "stdev": 0.6829838475751072
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.580078125,
+          "median": 2092.580078125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-11535": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3686.0052999982145,
+          "median": 3711.926299991319,
+          "stdev": 70.16296982321668
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.36801999970804,
+          "median": 17.24172163659329,
+          "stdev": 0.3316304580668725
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21171875,
+          "median": 1860.2109375,
+          "stdev": 0.030433673719972586
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2109.015625,
+          "median": 2109.015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-11991": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3690.78659999941,
+          "median": 3699.6944999991683,
+          "stdev": 182.82027398628927
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.375088555804876,
+          "median": 17.298725610996904,
+          "stdev": 0.8740098441669453
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21171875,
+          "median": 1860.2109375,
+          "stdev": 0.030433673719972586
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2088.5712890625,
+          "median": 2088.5712890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-12353": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3693.64356000151,
+          "median": 3732.957100000931,
+          "stdev": 69.59493353038408
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.332061261627963,
+          "median": 17.14458491901341,
+          "stdev": 0.33151696908911343
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21171875,
+          "median": 1860.2109375,
+          "stdev": 0.030433673719972586
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2089.64306640625,
+          "median": 2089.64306640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-12746": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3793.6263599985978,
+          "median": 3738.113200000953,
+          "stdev": 154.9971574419181
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.892341261027514,
+          "median": 17.12093684053861,
+          "stdev": 0.671495445159982
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21171875,
+          "median": 1860.2109375,
+          "stdev": 0.030433673719972586
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.853515625,
+          "median": 2080.853515625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-13176": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3729.7710799990455,
+          "median": 3713.071799997124,
+          "stdev": 82.08717251524435
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.165734971760646,
+          "median": 17.236402484877768,
+          "stdev": 0.36948777077448186
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21171875,
+          "median": 1860.2109375,
+          "stdev": 0.030433673719972586
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2088.21435546875,
+          "median": 2088.21435546875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-13633": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3844.3069399974775,
+          "median": 3839.7672999999486,
+          "stdev": 128.73314993010567
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.662923878749,
+          "median": 16.667676710513383,
+          "stdev": 0.5576660840856419
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21015625,
+          "median": 1860.21484375,
+          "stdev": 0.0266942961926092
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2084.208984375,
+          "median": 2084.208984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-13991": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3685.8029600029113,
+          "median": 3677.4585000093793,
+          "stdev": 99.6462963198746
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.374068505871513,
+          "median": 17.40332351808641,
+          "stdev": 0.4691091245490682
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2109375,
+          "median": 1860.21484375,
+          "stdev": 0.026921970218926214
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2089.88330078125,
+          "median": 2089.88330078125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-14419": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3790.5146199977025,
+          "median": 3877.2609000006923,
+          "stdev": 166.48689574715013
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.911215546820575,
+          "median": 16.506498182773456,
+          "stdev": 0.7676758751460816
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.21875,
+          "stdev": 0.0282495073933821
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2106.673828125,
+          "median": 2106.673828125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-14786": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3660.440340000787,
+          "median": 3687.416000000667,
+          "stdev": 76.17334300194423
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.4903246928006,
+          "median": 17.35632757464534,
+          "stdev": 0.3657890299095145
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.21875,
+          "stdev": 0.0282495073933821
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.04541015625,
+          "median": 2087.04541015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-15223": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3735.1596799999243,
+          "median": 3746.722800002317,
+          "stdev": 112.49578947227003
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.14691270661225,
+          "median": 17.08159461382102,
+          "stdev": 0.5164389729845886
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.21875,
+          "stdev": 0.0282495073933821
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.45556640625,
+          "median": 2082.45556640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-15591": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3788.365339997108,
+          "median": 3756.8193999904906,
+          "stdev": 71.77106369700937
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.898638877745356,
+          "median": 17.03568715604535,
+          "stdev": 0.3173076450916342
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.21875,
+          "stdev": 0.0282495073933821
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2094.1181640625,
+          "median": 2094.1181640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-15908": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3802.5858999986667,
+          "median": 3710.989100000006,
+          "stdev": 197.36332337357183
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.865502146669126,
+          "median": 17.246075985510142,
+          "stdev": 0.8397566112095052
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2125,
+          "median": 1860.21875,
+          "stdev": 0.0282495073933821
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2094.1025390625,
+          "median": 2094.1025390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-16187": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3745.1815000007628,
+          "median": 3774.4244000059552,
+          "stdev": 151.73374462772614
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.11128389023641,
+          "median": 16.956227815795973,
+          "stdev": 0.6992622579351647
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.21875,
+          "stdev": 0.02337230515883061
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.64404296875,
+          "median": 2080.64404296875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-16536": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3633.5116199974436,
+          "median": 3642.48690000386,
+          "stdev": 63.85168125224429
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.618165067866375,
+          "median": 17.570413225077676,
+          "stdev": 0.3095075879886221
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.20859375,
+          "median": 1860.21875,
+          "stdev": 0.02337230515883061
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2088.3330078125,
+          "median": 2088.3330078125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-16903": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 4278.764059999958,
+          "median": 3622.8792000038084,
+          "stdev": 1437.7233545657218
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 15.95233212000556,
+          "median": 17.665507588531444,
+          "stdev": 3.702315301847684
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21640625,
+          "median": 1860.21875,
+          "stdev": 0.030583717392286536
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.59765625,
+          "median": 2081.59765625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-17387": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 4305.830539998715,
+          "median": 3661.0873000026913,
+          "stdev": 1332.4849513142449
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 15.721939507968857,
+          "median": 17.48114556021457,
+          "stdev": 3.4746053736110376
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.21640625,
+          "median": 1860.21875,
+          "stdev": 0.030583717392286536
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2095.11083984375,
+          "median": 2095.11083984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-17718": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 4282.59221999906,
+          "median": 3845.341499996721,
+          "stdev": 1084.963328075616
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 15.54798594272955,
+          "median": 16.64351527687582,
+          "stdev": 2.9873228595009933
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2171875,
+          "median": 1860.22265625,
+          "stdev": 0.030708193760989915
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2079.91552734375,
+          "median": 2079.91552734375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-18092": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3809.0814599971054,
+          "median": 3807.0803999871714,
+          "stdev": 114.2402695695613
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.81416913754111,
+          "median": 16.810782351803145,
+          "stdev": 0.509473451372771
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2171875,
+          "median": 1860.22265625,
+          "stdev": 0.030708193760989915
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.4853515625,
+          "median": 2078.4853515625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-18438": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3783.9409199979855,
+          "median": 3751.4309999969555,
+          "stdev": 117.59457306802283
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.926374721912953,
+          "median": 17.060156510955938,
+          "stdev": 0.5146604726467616
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2203125,
+          "median": 1860.22265625,
+          "stdev": 0.033896708046744745
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2104.04296875,
+          "median": 2104.04296875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-18901": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3684.971599999699,
+          "median": 3689.653699999326,
+          "stdev": 108.94208300630356
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.380090678545688,
+          "median": 17.34580131463603,
+          "stdev": 0.518186079503075
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22421875,
+          "median": 1860.22265625,
+          "stdev": 0.026722861525761046
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.91748046875,
+          "median": 2081.91748046875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-19432": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3677.7266399993096,
+          "median": 3684.7839999973075,
+          "stdev": 65.05390606818592
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.406415951323794,
+          "median": 17.368725005331864,
+          "stdev": 0.30821083863335014
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2090.73193359375,
+          "median": 2090.73193359375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-19751": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3825.483059999533,
+          "median": 3780.742699993425,
+          "stdev": 145.7560805444049
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.749309500603026,
+          "median": 16.927890914161203,
+          "stdev": 0.6364832131465483
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.01806640625,
+          "median": 2080.01806640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-20102": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3764.6060200000647,
+          "median": 3789.900999996462,
+          "stdev": 114.72767475538076
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.013131636804776,
+          "median": 16.88698464684427,
+          "stdev": 0.5203342678432422
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2099.76416015625,
+          "median": 2099.76416015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-20473": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3706.5178599994397,
+          "median": 3647.1461999899475,
+          "stdev": 182.7233817022541
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.29999551649746,
+          "median": 17.54796668150468,
+          "stdev": 0.8399093439187907
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.162109375,
+          "median": 2087.162109375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-20852": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3690.7260000007227,
+          "median": 3708.557399993879,
+          "stdev": 86.55596072798839
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.348543992898882,
+          "median": 17.257384232506592,
+          "stdev": 0.4148771063773845
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.7666015625,
+          "median": 2083.7666015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-21222": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3672.587779996684,
+          "median": 3611.0419999895385,
+          "stdev": 100.38660533807337
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.436712668102075,
+          "median": 17.72341612204605,
+          "stdev": 0.4714196485059625
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.45556640625,
+          "median": 2082.45556640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-21536": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3723.1258799991338,
+          "median": 3710.211799989338,
+          "stdev": 53.68565178258026
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.192696531137706,
+          "median": 17.249689087880082,
+          "stdev": 0.24620686577918105
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2090.85302734375,
+          "median": 2090.85302734375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-21935": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3648.2104799943045,
+          "median": 3680.3427999984706,
+          "stdev": 92.58818282607945
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.55214376395214,
+          "median": 17.38968446092212,
+          "stdev": 0.4579177407132787
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.78759765625,
+          "median": 2078.78759765625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-22371": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3799.10345999524,
+          "median": 3732.4688999942737,
+          "stdev": 249.05584383393358
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.90065220822064,
+          "median": 17.146827398909657,
+          "stdev": 1.0416060738230681
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.225,
+          "median": 1860.22265625,
+          "stdev": 0.025405644596107967
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2080.74951171875,
+          "median": 2080.74951171875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-22703": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3659.2230600013863,
+          "median": 3635.4054999974323,
+          "stdev": 81.51086599590091
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.4969338837988,
+          "median": 17.604638602226135,
+          "stdev": 0.38623879428848107
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22578125,
+          "median": 1860.22265625,
+          "stdev": 0.024143026781816318
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.27783203125,
+          "median": 2087.27783203125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-23118": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3797.0131399983075,
+          "median": 3842.38170000026,
+          "stdev": 217.15013244827526
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.89944526417465,
+          "median": 16.656335834619362,
+          "stdev": 0.9649373822518317
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2265625,
+          "median": 1860.22265625,
+          "stdev": 0.022944023680606895
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2094.85400390625,
+          "median": 2094.85400390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-23546": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3764.5147999952314,
+          "median": 3750.224100003834,
+          "stdev": 64.69028307034313
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.00484564963002,
+          "median": 17.065646823595042,
+          "stdev": 0.2897503406272197
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22734375,
+          "median": 1860.22265625,
+          "stdev": 0.02181912506838897
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2089.88330078125,
+          "median": 2089.88330078125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-23989": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3703.9787999994587,
+          "median": 3677.0699999906356,
+          "stdev": 89.91064154520645
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.286848554224406,
+          "median": 17.405162262389073,
+          "stdev": 0.4188215218512127
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22734375,
+          "median": 1860.22265625,
+          "stdev": 0.02181912506838897
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.326171875,
+          "median": 2083.326171875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-24366": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3678.4633600036614,
+          "median": 3660.5590999970445,
+          "stdev": 77.52663294254438
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.404793848523056,
+          "median": 17.483668000347727,
+          "stdev": 0.36921993490715577
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22734375,
+          "median": 1860.22265625,
+          "stdev": 0.02181912506838897
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.7666015625,
+          "median": 2083.7666015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-24831": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3756.0013600013917,
+          "median": 3745.1307000010274,
+          "stdev": 46.307019975663664
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.04144834363503,
+          "median": 17.08885620466662,
+          "stdev": 0.2079445631287285
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2111.64599609375,
+          "median": 2111.64599609375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-25188": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3649.3436599965207,
+          "median": 3645.3873999998905,
+          "stdev": 72.03578632328846
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.542842183085032,
+          "median": 17.556433096795672,
+          "stdev": 0.34465491439998386
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22421875,
+          "median": 1860.22265625,
+          "stdev": 0.019648088031186395
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.703125,
+          "median": 2081.703125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-25620": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3715.041000000201,
+          "median": 3717.656299995724,
+          "stdev": 55.53890729776485
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.230384057569086,
+          "median": 17.215147080722232,
+          "stdev": 0.26071714056591977
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2107.10546875,
+          "median": 2107.10546875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-26011": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3780.9811599960085,
+          "median": 3629.106699998374,
+          "stdev": 271.78697792225523
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.995560849141647,
+          "median": 17.635193806792365,
+          "stdev": 1.1955354719066043
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.4560546875,
+          "median": 2092.4560546875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-26337": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3814.4003199995495,
+          "median": 3860.757799993735,
+          "stdev": 103.0984340179684
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.788403767534422,
+          "median": 16.57705645251921,
+          "stdev": 0.4570311992465993
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2084.431640625,
+          "median": 2084.431640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-26714": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3655.6203999964055,
+          "median": 3686.611699988134,
+          "stdev": 112.25253830474597
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.520598769700058,
+          "median": 17.360114166676677,
+          "stdev": 0.5419679682841119
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2090.4892578125,
+          "median": 2090.4892578125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-27033": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 2665.119900001446,
+          "median": 2693.978099996457,
+          "stdev": 97.0085258702367
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.9028979053403,
+          "median": 16.703921980679496,
+          "stdev": 0.6218203832118491
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2075.64111328125,
+          "median": 2075.64111328125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-27374": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3756.461840000702,
+          "median": 3696.631899991189,
+          "stdev": 157.31452485902713
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.06010579679819,
+          "median": 17.31305732663091,
+          "stdev": 0.6805661749922276
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.45556640625,
+          "median": 2082.45556640625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-27675": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3689.854879997438,
+          "median": 3694.7083999984898,
+          "stdev": 92.23071788130859
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.3536061327546,
+          "median": 17.3220706673431,
+          "stdev": 0.43767018547127967
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.04541015625,
+          "median": 2087.04541015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-28040": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3698.092699999688,
+          "median": 3699.188200000208,
+          "stdev": 24.67483511912208
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.306832645504304,
+          "median": 17.301093250674946,
+          "stdev": 0.11507209383981643
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2095.11083984375,
+          "median": 2095.11083984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-28424": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3008.229619998019,
+          "median": 3010.43049999862,
+          "stdev": 92.24077978460483
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.298990930957256,
+          "median": 17.27327702799445,
+          "stdev": 0.5332718385998269
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.22265625,
+          "stdev": 0.02287742260054113
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2076.31396484375,
+          "median": 2076.31396484375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-28879": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3708.981799997855,
+          "median": 3689.2960000113817,
+          "stdev": 87.73763715827354
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.263150878971675,
+          "median": 17.34748309699264,
+          "stdev": 0.40913947761344815
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22265625,
+          "median": 1860.2109375,
+          "stdev": 0.03000447557761175
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2079.708984375,
+          "median": 2079.708984375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-29291": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3779.486799996812,
+          "median": 3738.0926000041654,
+          "stdev": 97.2483967448173
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.942341875091397,
+          "median": 17.12103119112905,
+          "stdev": 0.4288354952589941
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22265625,
+          "median": 1860.2109375,
+          "stdev": 0.03000447557761175
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2096.1435546875,
+          "median": 2096.1435546875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-29718": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3752.372199995443,
+          "median": 3655.6220000056783,
+          "stdev": 187.5048756682448
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.088552992549992,
+          "median": 17.507280566727246,
+          "stdev": 0.8177493417395131
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23203125,
+          "median": 1860.22265625,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2144.9130859375,
+          "median": 2144.9130859375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-30125": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3782.5742200016975,
+          "median": 3738.484800007427,
+          "stdev": 137.44861412315754
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.93692475832912,
+          "median": 17.119235044067278,
+          "stdev": 0.5928485742877563
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23359375,
+          "median": 1860.2265625,
+          "stdev": 0.03190237029546159
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.11767578125,
+          "median": 2092.11767578125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-30492": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3667.4440399976447,
+          "median": 3654.930399992736,
+          "stdev": 48.735187936950574
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.453278941253714,
+          "median": 17.510593361812635,
+          "stdev": 0.22889479963892895
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2296875,
+          "median": 1860.2265625,
+          "stdev": 0.025822646689122514
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2084.54296875,
+          "median": 2084.54296875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-30779": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3683.23526000313,
+          "median": 3705.8537999982946,
+          "stdev": 77.77911747432604
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.3822245932406,
+          "median": 17.26997433088954,
+          "stdev": 0.3668199005384706
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2296875,
+          "median": 1860.2265625,
+          "stdev": 0.025822646689122514
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.20751953125,
+          "median": 2092.20751953125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-31154": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3677.218699999503,
+          "median": 3643.4658000071067,
+          "stdev": 118.56877079519917
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.41894286487234,
+          "median": 17.56569253370655,
+          "stdev": 0.5616415056882597
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.2296875,
+          "median": 1860.2265625,
+          "stdev": 0.025822646689122514
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.978515625,
+          "median": 2087.978515625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-31570": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3763.853639998706,
+          "median": 3700.7736999948975,
+          "stdev": 170.4450004076044
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.031479467117425,
+          "median": 17.29368104839489,
+          "stdev": 0.7627736124334913
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23046875,
+          "median": 1860.2265625,
+          "stdev": 0.026921970218926214
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2088.5712890625,
+          "median": 2088.5712890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-31876": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3730.7694000017364,
+          "median": 3729.1873000067426,
+          "stdev": 60.210482063615096
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.15822066376625,
+          "median": 17.161916216942036,
+          "stdev": 0.2774697150298264
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23203125,
+          "median": 1860.2265625,
+          "stdev": 0.029309892941100108
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.8291015625,
+          "median": 2092.8291015625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-32201": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3712.579499994172,
+          "median": 3708.893099988927,
+          "stdev": 110.35346087722594
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.250947924802837,
+          "median": 17.255822229061028,
+          "stdev": 0.5156757175172889
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23203125,
+          "median": 1860.2265625,
+          "stdev": 0.029309892941100108
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2081.59765625,
+          "median": 2081.59765625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-32569": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3792.753819996142,
+          "median": 3800.3089999983786,
+          "stdev": 68.17900244050941
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.878630076397442,
+          "median": 16.84073584543449,
+          "stdev": 0.3023352485927713
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.23203125,
+          "median": 1860.2265625,
+          "stdev": 0.029309892941100108
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2092.13720703125,
+          "median": 2092.13720703125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-32894": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3687.8477200021734,
+          "median": 3673.264500001096,
+          "stdev": 80.21274598005023
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.360747840989053,
+          "median": 17.42319400086242,
+          "stdev": 0.37085702520883007
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2086.12451171875,
+          "median": 2086.12451171875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-33246": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3723.7347199959913,
+          "median": 3707.0342999941204,
+          "stdev": 65.79980667728572
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.191253680402117,
+          "median": 17.26447473121614,
+          "stdev": 0.29766005556038694
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.025390625,
+          "median": 2082.025390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-33607": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3819.291760001215,
+          "median": 3741.12380000588,
+          "stdev": 189.8218300883359
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.788962785716382,
+          "median": 17.107159084096445,
+          "stdev": 0.8034859041706498
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.51025390625,
+          "median": 2087.51025390625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-33992": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3699.9655200052075,
+          "median": 3609.7784000012325,
+          "stdev": 168.43046255290815
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.32583395148334,
+          "median": 17.72962018942164,
+          "stdev": 0.7792931479767683
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.3837890625,
+          "median": 2078.3837890625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-34372": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3768.8353199977428,
+          "median": 3724.614000006113,
+          "stdev": 100.83513919409465
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.990898559988832,
+          "median": 17.18298862644423,
+          "stdev": 0.44508375979647186
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.2841796875,
+          "median": 2078.2841796875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-34881": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3779.089739997289,
+          "median": 3772.630299994489,
+          "stdev": 49.60055402530678
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.937606016621764,
+          "median": 16.9642914653189,
+          "stdev": 0.22009732844915197
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2087.162109375,
+          "median": 2087.162109375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-35151": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3822.7395800000522,
+          "median": 3863.8502999965567,
+          "stdev": 152.31089962804333
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 16.763582371367065,
+          "median": 16.563788716156274,
+          "stdev": 0.6798218274753093
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2090.60986328125,
+          "median": 2090.60986328125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-35510": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3725.996160003706,
+          "median": 3697.544700000435,
+          "stdev": 115.56623781439482
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.189790956158873,
+          "median": 17.30878331234034,
+          "stdev": 0.5310870489079654
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2086.12451171875,
+          "median": 2086.12451171875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-35826": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3723.679560003802,
+          "median": 3723.9874000079,
+          "stdev": 39.58654361886881
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.188842618192595,
+          "median": 17.185879844777197,
+          "stdev": 0.18131529711255343
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2083.326171875,
+          "median": 2083.326171875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-36169": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3717.8839799948037,
+          "median": 3772.6430999900913,
+          "stdev": 117.04730075623368
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.22796171270855,
+          "median": 16.964233908096976,
+          "stdev": 0.5507288735428794
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.228125,
+          "median": 1860.2109375,
+          "stdev": 0.03144470593359079
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2082.56298828125,
+          "median": 2082.56298828125,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    },
+    "wikitext2-train-36546": {
+      "failures": 0,
+      "metrics": {
+        "call_wall_ms": {
+          "n": 5,
+          "mean": 3658.105019998038,
+          "median": 3672.325199993793,
+          "stdev": 94.48602451289456
+        },
+        "batch_tokens_per_s": {
+          "n": 5,
+          "mean": 17.50473963127537,
+          "median": 17.42765047063593,
+          "stdev": 0.45219528426280714
+        },
+        "peak_rss_mib": {
+          "n": 5,
+          "mean": 1860.22890625,
+          "median": 1860.2109375,
+          "stdev": 0.030832167594798617
+        },
+        "peak_cuda_allocated_mib": {
+          "n": 5,
+          "mean": 2078.4853515625,
+          "median": 2078.4853515625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "n": 5,
+          "mean": 2180.0,
+          "median": 2180.0,
+          "stdev": 0.0
+        },
+        "score": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "stdev": null
+        }
+      }
+    }
+  },
+  "rounds": [
+    {
+      "repeat": 1,
+      "successes": 96,
+      "failures": 0,
+      "generated_tokens": 6094,
+      "batch_tokens_per_s": 17.03343992936059,
+      "quality": null
+    },
+    {
+      "repeat": 2,
+      "successes": 96,
+      "failures": 0,
+      "generated_tokens": 6094,
+      "batch_tokens_per_s": 17.081078780194378,
+      "quality": null
+    },
+    {
+      "repeat": 3,
+      "successes": 96,
+      "failures": 0,
+      "generated_tokens": 6094,
+      "batch_tokens_per_s": 16.989243084833667,
+      "quality": null
+    },
+    {
+      "repeat": 4,
+      "successes": 96,
+      "failures": 0,
+      "generated_tokens": 6094,
+      "batch_tokens_per_s": 16.84036186377513,
+      "quality": null
+    },
+    {
+      "repeat": 5,
+      "successes": 96,
+      "failures": 0,
+      "generated_tokens": 6094,
+      "batch_tokens_per_s": 17.295940012065845,
+      "quality": null
+    }
+  ],
+  "quality": null
+}

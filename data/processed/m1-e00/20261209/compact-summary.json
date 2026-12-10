@@ -1,0 +1,533 @@
+{
+  "performance": {
+    "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+    "code_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+    "records_sha256": "2f386bcc3b94a2fd8d4c30ea76e3bf244b57a40134624e747f824ebcfb1f2b90",
+    "warmup_requests": 192,
+    "measured_requests": 480,
+    "failures": 0,
+    "event_sources": {
+      "cuda_event": 672
+    },
+    "event_count_mismatches": [],
+    "official_token_metrics_present": 0,
+    "sync_wait_ms_all": 59.513,
+    "sync_wait_ms_measured": 43.178,
+    "rounds": [
+      {
+        "repeat": 1,
+        "requests": 96,
+        "failures": 0,
+        "generated_tokens": 6094,
+        "summed_call_ms": 357766.84129996283,
+        "weighted_tokens_per_s": 17.03343992936059,
+        "mean_call_ms": 3726.737930207946
+      },
+      {
+        "repeat": 2,
+        "requests": 96,
+        "failures": 0,
+        "generated_tokens": 6094,
+        "summed_call_ms": 356769.03539992054,
+        "weighted_tokens_per_s": 17.081078780194378,
+        "mean_call_ms": 3716.344118749172
+      },
+      {
+        "repeat": 3,
+        "requests": 96,
+        "failures": 0,
+        "generated_tokens": 6094,
+        "summed_call_ms": 358697.5575998513,
+        "weighted_tokens_per_s": 16.989243084833667,
+        "mean_call_ms": 3736.4328916651175
+      },
+      {
+        "repeat": 4,
+        "requests": 96,
+        "failures": 0,
+        "generated_tokens": 6094,
+        "summed_call_ms": 361868.7085999409,
+        "weighted_tokens_per_s": 16.84036186377513,
+        "mean_call_ms": 3769.4657145827173
+      },
+      {
+        "repeat": 5,
+        "requests": 96,
+        "failures": 0,
+        "generated_tokens": 6094,
+        "summed_call_ms": 352337.02219993575,
+        "weighted_tokens_per_s": 17.295940012065845,
+        "mean_call_ms": 3670.177314582664
+      }
+    ],
+    "round_throughput": {
+      "n": 5,
+      "mean": 17.048012734045923,
+      "median": 17.03343992936059,
+      "stdev": 0.16533785170326692,
+      "minimum": 16.84036186377513,
+      "maximum": 17.295940012065845
+    },
+    "round_mean_call_ms": {
+      "n": 5,
+      "mean": 3723.8315939575236,
+      "median": 3726.737930207946,
+      "stdev": 36.00193203073206,
+      "minimum": 3670.177314582664,
+      "maximum": 3769.4657145827173
+    },
+    "pooled_call_ms": {
+      "n": 480,
+      "mean": 3723.8315939575236,
+      "median": 3713.1211000087205,
+      "stdev": 311.56695496511617,
+      "minimum": 2541.042800003197,
+      "maximum": 6848.936700000195
+    },
+    "peak_memory_mib": {
+      "peak_rss_mib": 1860.27734375,
+      "peak_cuda_allocated_mib": 2144.9130859375,
+      "peak_cuda_reserved_mib": 2180.0
+    },
+    "stop_reasons": {
+      "max_new_tokens": 465,
+      "eos": 15
+    },
+    "limits": "call wall time includes B tokenization/generation/decode; token timings diagnostic only; pooled request variation includes different prompts",
+    "requests_with_different_outputs_across_rounds": []
+  },
+  "quality": {
+    "run_id": "8b359a907c1b4d028957fa47010c110b",
+    "code_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+    "records_sha256": "18c01bee970c5bdaa96f83856388a66bdfedbe14dc3461f4ac851209569fbd05",
+    "warmup_requests": 0,
+    "measured_requests": 520,
+    "failures": 0,
+    "event_sources": {
+      "cuda_event": 520
+    },
+    "event_count_mismatches": [],
+    "official_token_metrics_present": 0,
+    "sync_wait_ms_all": 46.098,
+    "sync_wait_ms_measured": 46.098,
+    "rounds": [
+      {
+        "repeat": 1,
+        "requests": 520,
+        "failures": 0,
+        "generated_tokens": 4160,
+        "summed_call_ms": 275080.11539967265,
+        "weighted_tokens_per_s": 15.122867001694411,
+        "mean_call_ms": 529.0002219224474
+      }
+    ],
+    "round_throughput": {
+      "n": 1,
+      "mean": 15.122867001694411,
+      "median": 15.122867001694411,
+      "stdev": null,
+      "minimum": 15.122867001694411,
+      "maximum": 15.122867001694411
+    },
+    "round_mean_call_ms": {
+      "n": 1,
+      "mean": 529.0002219224474,
+      "median": 529.0002219224474,
+      "stdev": null,
+      "minimum": 529.0002219224474,
+      "maximum": 529.0002219224474
+    },
+    "pooled_call_ms": {
+      "n": 520,
+      "mean": 529.0002219224474,
+      "median": 482.52114999922924,
+      "stdev": 111.66686323831135,
+      "minimum": 365.2789999905508,
+      "maximum": 1158.6005999997724
+    },
+    "peak_memory_mib": {
+      "peak_rss_mib": 1835.55078125,
+      "peak_cuda_allocated_mib": 2108.458984375,
+      "peak_cuda_reserved_mib": 2118.0
+    },
+    "stop_reasons": {
+      "max_new_tokens": 520
+    },
+    "limits": "call wall time includes B tokenization/generation/decode; token timings diagnostic only; pooled request variation includes different prompts",
+    "quality": {
+      "denominator": 520,
+      "correct": 0,
+      "accuracy": 0.0,
+      "valid_outputs": 0,
+      "valid_answer_rate": 0.0,
+      "invalid_outputs": 520,
+      "subject_macro_accuracy": 0.0,
+      "subjects": {
+        "accountant": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "advanced_mathematics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "art_studies": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "basic_medicine": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "business_administration": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "chinese_language_and_literature": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "civil_servant": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "clinical_medicine": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "college_chemistry": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "college_economics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "college_physics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "college_programming": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "computer_architecture": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "computer_network": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "discrete_mathematics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "education_science": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "electrical_engineer": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "environmental_impact_assessment_engineer": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "fire_engineer": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_biology": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_chemistry": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_chinese": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_geography": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_history": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_mathematics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_physics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "high_school_politics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "ideological_and_moral_cultivation": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "law": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "legal_professional": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "logic": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "mao_zedong_thought": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "marxism": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "metrology_engineer": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_biology": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_chemistry": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_geography": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_history": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_mathematics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_physics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "middle_school_politics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "modern_chinese_history": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "operating_system": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "physician": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "plant_protection": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "probability_and_statistics": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "professional_tour_guide": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "sports_science": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "tax_accountant": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "teacher_qualification": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "urban_and_rural_planner": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        },
+        "veterinary_medicine": {
+          "n": 10,
+          "correct": 0,
+          "accuracy": 0.0,
+          "invalid_outputs": 10,
+          "failures": 0
+        }
+      }
+    }
+  }
+}

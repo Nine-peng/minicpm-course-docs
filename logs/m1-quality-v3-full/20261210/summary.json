@@ -1,0 +1,767 @@
+{
+  "code_commit": "b4c0e81ec22e24a9ec5a0adc5d809d603440c38f",
+  "run_id": "3112b529a7104fe28505e4b22574ca70",
+  "record_sha256": "b3f2ac4aae85e76855a5174a3b1b11254eb5c150413aa7f9c578a18689653b9f",
+  "config_sha256": "a9f1f0a4456bbf7d7c1fc589a6a6b0a64a86f474ce5773b3905dd2f5ad609d98",
+  "protocol": "ceval_constrained_option_v3",
+  "machine_id": "local-laptop-01",
+  "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "quality": {
+    "denominator": 520,
+    "correct": 133,
+    "accuracy": 0.25576923076923075,
+    "valid_wrong": 387,
+    "invalid_outputs": 0,
+    "inference_failures": 0,
+    "option_distribution": {
+      "A": 487,
+      "B": 14,
+      "C": 14,
+      "D": 5
+    }
+  },
+  "review_passed": true,
+  "finish_reasons": {
+    "max_new_tokens": 520
+  },
+  "generated_tokens": {
+    "1": 520
+  },
+  "reference_distribution": {
+    "B": 139,
+    "A": 125,
+    "C": 138,
+    "D": 118
+  },
+  "subjects": {
+    "accountant": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "advanced_mathematics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      }
+    },
+    "art_studies": {
+      "denominator": 10,
+      "correct": 6,
+      "accuracy": 0.6,
+      "valid_wrong": 4,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "basic_medicine": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 8,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      }
+    },
+    "business_administration": {
+      "denominator": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "valid_wrong": 5,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 7,
+        "B": 2,
+        "C": 1,
+        "D": 0
+      }
+    },
+    "chinese_language_and_literature": {
+      "denominator": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "valid_wrong": 5,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "civil_servant": {
+      "denominator": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "valid_wrong": 5,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "clinical_medicine": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "college_chemistry": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "college_economics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "college_physics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "college_programming": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "computer_architecture": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 8,
+        "B": 0,
+        "C": 2,
+        "D": 0
+      }
+    },
+    "computer_network": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 6,
+        "B": 0,
+        "C": 1,
+        "D": 3
+      }
+    },
+    "discrete_mathematics": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "education_science": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "electrical_engineer": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "environmental_impact_assessment_engineer": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "fire_engineer": {
+      "denominator": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "valid_wrong": 6,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 0,
+        "C": 0,
+        "D": 1
+      }
+    },
+    "high_school_biology": {
+      "denominator": 10,
+      "correct": 0,
+      "accuracy": 0.0,
+      "valid_wrong": 10,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_chemistry": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_chinese": {
+      "denominator": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "valid_wrong": 5,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_geography": {
+      "denominator": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "valid_wrong": 6,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_history": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_mathematics": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_physics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "high_school_politics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "ideological_and_moral_cultivation": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "law": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "legal_professional": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "logic": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "mao_zedong_thought": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "marxism": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "metrology_engineer": {
+      "denominator": 10,
+      "correct": 6,
+      "accuracy": 0.6,
+      "valid_wrong": 4,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 8,
+        "B": 0,
+        "C": 2,
+        "D": 0
+      }
+    },
+    "middle_school_biology": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_chemistry": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_geography": {
+      "denominator": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "valid_wrong": 6,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_history": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_mathematics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_physics": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "middle_school_politics": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "modern_chinese_history": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "operating_system": {
+      "denominator": 10,
+      "correct": 5,
+      "accuracy": 0.5,
+      "valid_wrong": 5,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 4,
+        "B": 2,
+        "C": 4,
+        "D": 0
+      }
+    },
+    "physician": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "plant_protection": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "probability_and_statistics": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "professional_tour_guide": {
+      "denominator": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "valid_wrong": 6,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "sports_science": {
+      "denominator": 10,
+      "correct": 2,
+      "accuracy": 0.2,
+      "valid_wrong": 8,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "tax_accountant": {
+      "denominator": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "valid_wrong": 7,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 10,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    "teacher_qualification": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      }
+    },
+    "urban_and_rural_planner": {
+      "denominator": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "valid_wrong": 6,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 8,
+        "B": 1,
+        "C": 1,
+        "D": 0
+      }
+    },
+    "veterinary_medicine": {
+      "denominator": 10,
+      "correct": 1,
+      "accuracy": 0.1,
+      "valid_wrong": 9,
+      "invalid_outputs": 0,
+      "inference_failures": 0,
+      "option_distribution": {
+        "A": 9,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      }
+    }
+  },
+  "limitation": "Accuracy applies to this fixed 520-question subset and constrained one-token protocol; not general unconstrained model quality. Quality timing does not replace performance E00."
+}

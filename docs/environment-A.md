@@ -66,3 +66,9 @@ A 已执行三条短生成，参数设备均为 cuda:0、浮点参数均为 FP16
 ## 2026-12-08 M1 validation 执行补充
 
 复用既有 .venv-m0、模型 revision 与缓存，无依赖升级。C 的统一驱动运行于 local-laptop-01，FP16/cuda:0/cache on/batch=1，torch intra-op线程1、RSS采样间隔10 ms；1轮预热+1轮验证，仅用于接口联调。加载和Cache probe排除在请求计时外。原始环境快照及结果见 [M1 validation](../logs/m1-validation/20261208/README.md)。当次电源方案为平衡，沙箱无法读取 CIM 电池状态，接电状态未核实、后台负载未控制；不作为正式性能环境证明。正式 E00 前需登记当次接电、电源和负载。
+
+## 2026-12-09 E00 执行条件
+
+用户接电后恢复执行。通过 Win32 GetSystemPowerStatus 核实启动前 ACLineStatus=1；运行中快照再次确认接电、电量100%。Windows 电源方案保持平衡，未修改系统设置。性能运行前 GPU 利用率0%、显存128MiB、温度42°C；驱动591.44，GPU 为 NVIDIA GeForce RTX 5060 Laptop GPU。性能和质量串行执行，原始前后快照随 [E00 结果](../logs/m1-e00/20261209/README.md) 归档。
+
+复用 .venv-m0 与固定revision缓存，HF_HUB_OFFLINE=1，无安装或升级；Python3.12.10、torch2.10.0+cu128、transformers5.24.1、accelerate1.16.0、bitsandbytes0.50.2、psutil7.2.2。torch线程1，RSS间隔10ms。后台桌面应用未关闭，GPU时钟和温度未锁定，快照不等于全程恒定负载；后续优化须保持相同条件并记录偏离。

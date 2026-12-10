@@ -1,0 +1,25 @@
+{
+  "phase": "M1",
+  "preparation_only": true,
+  "model_executed": false,
+  "prepared_utc": "2026-12-10T07:46:09.538367+00:00",
+  "code_commit": "b4c0e81ec22e24a9ec5a0adc5d809d603440c38f",
+  "template_path": "D:\\Homework\\COA project\\MiniCPM\\course\\configs\\m1-quality-v3.smoke4.json",
+  "template_sha256": "024d53f63bc997bd85be48aa3f800df002f41b4560a67b20b37736257ea905b6",
+  "config_sha256": "9497ba221a51b06322320a1ede7735de76effcb5f7eb7427dfeb46b3d9f02e72",
+  "prompts_sha256": "740077881320c85e5c8c79646128cfe0a889f7e07aeeaffe176c51dd4f220c44",
+  "request_count": 4,
+  "machine_id": "local-laptop-01",
+  "environment_notes": "A executes C v3 four-question protocol pilot only; existing GPU environment; not a performance measurement; full 520 paused pending confirmation.",
+  "python_executable": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "psutil": "7.2.2"
+  },
+  "runtime_worktree_clean": true,
+  "note": "Package metadata is not an installation/GPU validation. If code, inputs or execution conditions change, prepare a new directory; do not edit this snapshot."
+}

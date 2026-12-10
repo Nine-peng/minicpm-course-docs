@@ -1,0 +1,27 @@
+{
+  "code_commit": "b4c0e81ec22e24a9ec5a0adc5d809d603440c38f",
+  "python_executable": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "psutil": "7.2.2"
+  },
+  "machine_id": "local-laptop-01",
+  "smoke_path": "D:\\Homework\\COA project\\MiniCPM\\course\\results\\m1-quality-v3-smoke4-20261210\\smoke4.jsonl",
+  "smoke_sha256": "c895b916deda88bf38d0eb0b1b8957edbc5139d34457692022adca76150f5272",
+  "runtime_worktree_clean": true,
+  "approved_by": "C confirmation forwarded by A in current chat",
+  "scope": "Exactly one full 520-question quality run; preserve old results",
+  "changes_from_template": [
+    "status=frozen",
+    "pending_agreement=[]",
+    "actual execution commit and machine",
+    "snapshot input path",
+    "execution environment notes"
+  ],
+  "config_sha256": "a9f1f0a4456bbf7d7c1fc589a6a6b0a64a86f474ce5773b3905dd2f5ad609d98",
+  "prompts_sha256": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5"
+}

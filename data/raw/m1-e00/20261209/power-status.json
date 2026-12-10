@@ -1,0 +1,9 @@
+{
+  "captured_at": "2026-12-09T18:56:27.0568986+08:00",
+  "phase": "during_performance_warmup",
+  "query_succeeded": true,
+  "ACLineStatus": 1,
+  "BatteryLifePercent": 100,
+  "before_launch": "ACLineStatus=1 was observed before launching; user confirmed connected power",
+  "machine_id": "local-laptop-01"
+}
