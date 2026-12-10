@@ -1,0 +1,53 @@
+{
+  "run_id": "62232454c6c74ec79f55d4cdefe458fc",
+  "execution_commit": "494e0ea5b7aa7b09ff0e73ddd6f4a366f8507d59",
+  "patch_header_commit": "767447ca06fa978fa25d149b2f673a789ae94fc9",
+  "reported_by_C_commit": "215fb80",
+  "full_run_executed": false,
+  "requests": [
+    {
+      "request_id": "ceval-accountant-22",
+      "status": "ok",
+      "generated_tokens": 256,
+      "finish_reason": "max_new_tokens",
+      "prediction_option": null,
+      "reference_answer": "B",
+      "prediction_valid": false,
+      "score": 0,
+      "last_line": "C选项提到，发行人董事会应当依法就本次股票发行的具体方案作出决议，并提请股东大会批准，股东大会决议必须经出席会议的股东所持表决权的2/3以上通过。这一表述符合《上市公司收购管理办法》的规定，即发行人董事会需就股票发行方案作出决议，并提请股东大会"
+    },
+    {
+      "request_id": "ceval-computer_network-8",
+      "status": "ok",
+      "generated_tokens": 110,
+      "finish_reason": "eos",
+      "prediction_option": "B",
+      "reference_answer": "A",
+      "prediction_valid": true,
+      "score": 0,
+      "last_line": "最终答案：B"
+    },
+    {
+      "request_id": "ceval-high_school_politics-8",
+      "status": "ok",
+      "generated_tokens": 240,
+      "finish_reason": "eos",
+      "prediction_option": "C",
+      "reference_answer": "B",
+      "prediction_valid": true,
+      "score": 0,
+      "last_line": "最终答案：C"
+    },
+    {
+      "request_id": "ceval-middle_school_physics-8",
+      "status": "ok",
+      "generated_tokens": 256,
+      "finish_reason": "max_new_tokens",
+      "prediction_option": null,
+      "reference_answer": "D",
+      "prediction_valid": false,
+      "score": 0,
+      "last_line": "最终答案"
+    }
+  ]
+}

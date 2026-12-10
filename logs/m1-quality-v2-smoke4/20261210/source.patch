@@ -1,0 +1,377 @@
+From 767447ca06fa978fa25d149b2f673a789ae94fc9 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Thu, 10 Dec 2026 14:57:31 +0800
+Subject: [PATCH] Validate a revised C-Eval answer protocol and review M1
+ records offline
+
+---
+ course/.gitattributes                        |  2 +
+ course/benchmarks/ceval_quality.smoke4.jsonl |  4 ++
+ course/configs/m1-quality-v2.full.json       | 40 +++++++++++
+ course/configs/m1-quality-v2.smoke4.json     | 40 +++++++++++
+ course/scripts/review_m1_records.py          | 74 ++++++++++++++++++++
+ course/src/measurement/contract.py           | 20 +++++-
+ course/src/measurement/records.py            | 11 ++-
+ course/src/measurement/runner.py             | 19 ++---
+ course/src/measurement/scoring.py            | 17 +++++
+ 9 files changed, 215 insertions(+), 12 deletions(-)
+ create mode 100644 course/benchmarks/ceval_quality.smoke4.jsonl
+ create mode 100644 course/configs/m1-quality-v2.full.json
+ create mode 100644 course/configs/m1-quality-v2.smoke4.json
+ create mode 100644 course/scripts/review_m1_records.py
+
+diff --git a/course/.gitattributes b/course/.gitattributes
+index 8dfadc1..5702875 100644
+--- a/course/.gitattributes
++++ b/course/.gitattributes
+@@ -1,3 +1,5 @@
+ # M1 validation binds these exact bytes; preserve hashes on all platforms.
+ /configs/m1-e00.validation.json -text
+ /benchmarks/prompts.smoke.jsonl -text
++/benchmarks/ceval_quality.jsonl -text
++/benchmarks/ceval_quality.smoke4.jsonl -text
+diff --git a/course/benchmarks/ceval_quality.smoke4.jsonl b/course/benchmarks/ceval_quality.smoke4.jsonl
+new file mode 100644
+index 0000000..5f8daca
+--- /dev/null
++++ b/course/benchmarks/ceval_quality.smoke4.jsonl
+@@ -0,0 +1,4 @@
++{"request_id": "ceval-accountant-22", "prompt": "请回答下面的单项选择题。只输出一个选项字母（A、B、C 或 D），不要输出解释。\n\n题目：关于非上市公众公司向特定对象发行股票，下列表述错误的是____。\nA. 特定对象中核心员工的认定，应当由公司董事会提名，并向全体员工公示和征求意见，由监事会发表明确意见后，经股东大会审议批准\nB. 发行人应当与发行对象签订包含风险揭示条款的认购协议，发行过程中可以采取公开路演、询价等方式\nC. 发行人董事会应当依法就本次股票发行的具体方案作出决议，并提请股东大会批准，股东大会决议必须经出席会议的股东所持表决权的2/3以上通过\nD. 公司申请定向发行股票，可申请一次核准，分期发行\n答案：", "reference_answer": "B", "subject": "accountant", "source_id": 22}
++{"request_id": "ceval-computer_network-8", "prompt": "请回答下面的单项选择题。只输出一个选项字母（A、B、C 或 D），不要输出解释。\n\n题目：主机甲和主机乙之间已建立了一个TCP连接，TCP最大段长度为1000字节。若主机甲的当前拥塞窗口为4000字节，在主机甲向主机乙连续发送两个最大段后，成功收到主机乙发送的第一个段的确认段，确认段中通告的接收窗口大小为2000字节，则此时主机甲还可以向主机乙发送的最大字节数是____。\nA. 1000\nB. 2000\nC. 3000\nD. 4000\n答案：", "reference_answer": "A", "subject": "computer_network", "source_id": 8}
++{"request_id": "ceval-high_school_politics-8", "prompt": "请回答下面的单项选择题。只输出一个选项字母（A、B、C 或 D），不要输出解释。\n\n题目：抽象的可能性是指____\nA. 现实的可能性\nB. 非现实的可能性\nC. 抽象思维中的可能性\nD. 坏的可能性\n答案：", "reference_answer": "B", "subject": "high_school_politics", "source_id": 8}
++{"request_id": "ceval-middle_school_physics-8", "prompt": "请回答下面的单项选择题。只输出一个选项字母（A、B、C 或 D），不要输出解释。\n\n题目：下列说法正确的是____\nA. 两物体温度相同，内能一定相同\nB. 两物体相比，分子动能越大的物体，其内能越大\nC. 甲物体传递了热量给乙物体，说明甲物体内能大\nD. 扩散现象中，分子可以从低温物体运动到在高温物体\n答案：", "reference_answer": "D", "subject": "middle_school_physics", "source_id": 8}
+diff --git a/course/configs/m1-quality-v2.full.json b/course/configs/m1-quality-v2.full.json
+new file mode 100644
+index 0000000..a05c9e1
+--- /dev/null
++++ b/course/configs/m1-quality-v2.full.json
+@@ -0,0 +1,40 @@
++{
++  "phase": "M1",
++  "experiment_id": "E00",
++  "purpose": "quality",
++  "status": "frozen",
++  "machine_id": "local-laptop-01",
++  "model_id": "openbmb/MiniCPM5-1B",
++  "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
++  "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
++  "precision": "fp16",
++  "device": "cuda:0",
++  "use_cache": true,
++  "batch_size": 1,
++  "max_new_tokens": 256,
++  "do_sample": false,
++  "enable_thinking": false,
++  "seed": 42,
++  "prompts_path": "../benchmarks/ceval_quality.jsonl",
++  "prompts_sha256": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5",
++  "source_id": "ceval/ceval-exam",
++  "source_version": "85ae5586dbc20cac29d0bef4df66c6569b04c1a0",
++  "license": "CC-BY-NC-SA-4.0",
++  "preprocessing": "Frozen JSONL plus quality protocol v2 runtime instruction; no truncation",
++  "environment_notes": "GPU operator records actual machine and runtime commit",
++  "code_commit": "ac80548e6b61e135b2757a53b769c5ccbaf1044c",
++  "warmup_runs": 0,
++  "repeat_runs": 1,
++  "repeat_unit": "full_dataset",
++  "timing_boundary": "synchronized_b_call",
++  "truncation": "none",
++  "torch_threads": 1,
++  "rss_sampling_interval_ms": 10,
++  "pending_agreement": [],
++  "capture_events": false,
++  "inference_source_commit": "3ed7508f5da4b19f350f751237f18d5c26d62f53",
++  "scoring": "ceval_option_accuracy",
++  "quality_protocol": "ceval_final_line_v2",
++  "quality_smoke": false,
++  "expected_samples": 520
++}
+diff --git a/course/configs/m1-quality-v2.smoke4.json b/course/configs/m1-quality-v2.smoke4.json
+new file mode 100644
+index 0000000..0f92ddd
+--- /dev/null
++++ b/course/configs/m1-quality-v2.smoke4.json
+@@ -0,0 +1,40 @@
++{
++  "phase": "M1",
++  "experiment_id": "E00",
++  "purpose": "quality",
++  "status": "frozen",
++  "machine_id": "local-laptop-01",
++  "model_id": "openbmb/MiniCPM5-1B",
++  "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
++  "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
++  "precision": "fp16",
++  "device": "cuda:0",
++  "use_cache": true,
++  "batch_size": 1,
++  "max_new_tokens": 256,
++  "do_sample": false,
++  "enable_thinking": false,
++  "seed": 42,
++  "prompts_path": "../benchmarks/ceval_quality.smoke4.jsonl",
++  "prompts_sha256": "740077881320c85e5c8c79646128cfe0a889f7e07aeeaffe176c51dd4f220c44",
++  "source_id": "ceval/ceval-exam",
++  "source_version": "85ae5586dbc20cac29d0bef4df66c6569b04c1a0",
++  "license": "CC-BY-NC-SA-4.0",
++  "preprocessing": "Frozen JSONL plus quality protocol v2 runtime instruction; no truncation",
++  "environment_notes": "GPU operator records actual machine and runtime commit",
++  "code_commit": "ac80548e6b61e135b2757a53b769c5ccbaf1044c",
++  "warmup_runs": 0,
++  "repeat_runs": 1,
++  "repeat_unit": "full_dataset",
++  "timing_boundary": "synchronized_b_call",
++  "truncation": "none",
++  "torch_threads": 1,
++  "rss_sampling_interval_ms": 10,
++  "pending_agreement": [],
++  "capture_events": false,
++  "inference_source_commit": "3ed7508f5da4b19f350f751237f18d5c26d62f53",
++  "scoring": "ceval_option_accuracy",
++  "quality_protocol": "ceval_final_line_v2",
++  "quality_smoke": true,
++  "expected_samples": 4
++}
+diff --git a/course/scripts/review_m1_records.py b/course/scripts/review_m1_records.py
+new file mode 100644
+index 0000000..2cf2631
+--- /dev/null
++++ b/course/scripts/review_m1_records.py
+@@ -0,0 +1,74 @@
++"""Review existing M1 JSONL without loading a model or executing CUDA."""
++import argparse
++import hashlib
++import json
++from collections import Counter
++from pathlib import Path
++
++from course.src.measurement.records import summarize, validate
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("records", type=Path, nargs="+")
++    parser.add_argument("--require-quality-smoke", action="store_true")
++    args = parser.parse_args()
++    failed = False
++    for path in args.records:
++        try:
++            header, rows = validate(path)
++            report = summarize(path)
++            cfg = header["config"]
++            official = [row for row in rows if row["purpose"] != "warmup"]
++            callbacks = [row.get("b_token_diagnostics") or {} for row in official]
++            invalid = sum(row.get("prediction_valid") is False for row in official)
++            capped = sum(row.get("finish_reason") == "max_new_tokens"
++                         or row.get("generated_tokens") == cfg.get("max_new_tokens")
++                         for row in official)
++            quality = report["quality"]
++            if quality is not None:
++                quality["valid_wrong"] = (
++                    quality["incorrect"] - quality["invalid_outputs"] - quality["failures"]
++                )
++            summary = dict(
++                path=str(path),
++                sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
++                synthetic=header["synthetic"],
++                quality_protocol=cfg.get("quality_protocol"),
++                quality_smoke=cfg.get("quality_smoke", False),
++                finish_reasons=Counter(str(r.get("finish_reason")) for r in official),
++                capped_requests=capped,
++                rounds=report["rounds"],
++                quality=quality,
++                callbacks=sum(bool(d.get("token_events")) for d in callbacks),
++                ttft_ms=None,
++                decode_tokens_per_s=None,
++                request_latency_ms=None,
++                cuda_event_elapsed_ms=None,
++                limits={
++                    "call_wall_ms": "Steady clock around synchronized B call, including encoding inside B.",
++                    "batch_tokens_per_s": "Generated tokens divided by summed synchronized B call times; round requires all calls to succeed.",
++                    "peak_rss_mib": "Process RSS sampled periodically; short peaks can be missed.",
++                    "peak_cuda_memory": "PyTorch allocator high-water marks, including baseline allocations.",
++                    "token_events": "Host callback before token selection; device completion and token emission are unverified.",
++                    "cuda_event_elapsed_ms": "Requires matched start/end events, stream and synchronization evidence. No inference from host callbacks.",
++                },
++            )
++            if args.require_quality_smoke:
++                summary["smoke_passed"] = (
++                    not header["synthetic"]
++                    and cfg.get("quality_smoke") is True
++                    and len(official) == 4 and invalid == 0 and capped == 0
++                    and all(row["status"] == "ok" and row.get("prediction_valid") is True
++                            for row in official)
++                )
++                failed |= not summary["smoke_passed"]
++        except (ValueError, OSError, KeyError, TypeError) as exc:
++            summary = {"path": str(path), "error": str(exc)}
++            failed = True
++        print(json.dumps(summary, ensure_ascii=True, allow_nan=False))
++    return int(failed)
++
++
++if __name__ == "__main__":
++    raise SystemExit(main())
+diff --git a/course/src/measurement/contract.py b/course/src/measurement/contract.py
+index 8ea5f87..424b562 100644
+--- a/course/src/measurement/contract.py
++++ b/course/src/measurement/contract.py
+@@ -5,6 +5,8 @@ import json
+ import re
+ from pathlib import Path
+ 
++from .scoring import QUALITY_PROTOCOL
++
+ OPTIONS = {"A", "B", "C", "D"}
+ PURPOSES = {"validation", "performance", "quality"}
+ 
+@@ -121,6 +123,22 @@ def read_config(path):
+             "Scoring is only supported for quality runs",
+         )
+ 
++    protocol = cfg.get("quality_protocol")
++    smoke = cfg.get("quality_smoke", False)
++    require(type(smoke) is bool, "Invalid quality_smoke")
++    if protocol is not None or smoke:
++        require(
++            purpose == "quality" and protocol == QUALITY_PROTOCOL,
++            "Invalid quality protocol",
++        )
++        require(cfg["max_new_tokens"] == 256, "Quality v2 requires 256 output tokens")
++    if smoke:
++        require(
++            cfg.get("expected_samples") == 4
++            and cfg["repeat_runs"] == 1 and cfg["warmup_runs"] == 0,
++            "Quality smoke requires four questions, one repeat and no warmup",
++        )
++
+     # Read and verify the exact input bytes.
+     input_path = (path.parent / cfg["prompts_path"]).resolve()
+     require(input_path.is_file(), f"Input file does not exist: {input_path}")
+@@ -139,7 +157,7 @@ def read_config(path):
+     # Fixed sample counts for the approved M1 proposal.
+     expected_counts = {
+         "performance": 96,
+-        "quality": 520,
++        "quality": 4 if smoke else 520,
+     }
+ 
+     if purpose in expected_counts:
+diff --git a/course/src/measurement/records.py b/course/src/measurement/records.py
+index ef141ae..6d53488 100644
+--- a/course/src/measurement/records.py
++++ b/course/src/measurement/records.py
+@@ -6,7 +6,7 @@ from collections import defaultdict
+ from statistics import mean, median, stdev
+ 
+ from .contract import read_jsonl, require
+-from .scoring import parse_ceval_answer
++from .scoring import QUALITY_PROTOCOL, parse_quality_answer
+ 
+ METRICS = (
+     "call_wall_ms",
+@@ -98,7 +98,12 @@ def validate(path):
+         require(len(ids) == 96, "Performance run must contain 96 requests")
+ 
+     if purpose == "quality":
+-        require(len(ids) == 520, "Quality run must contain 520 questions")
++        protocol = cfg.get("quality_protocol")
++        smoke = cfg.get("quality_smoke", False)
++        require(type(smoke) is bool, "Invalid quality_smoke")
++        require(protocol in (None, QUALITY_PROTOCOL), "Unknown quality protocol")
++        require(not smoke or protocol == QUALITY_PROTOCOL, "Invalid quality smoke protocol")
++        require(len(ids) == (4 if smoke else 520), "Invalid quality question count")
+         require(
+             cfg.get("scoring") == "ceval_option_accuracy",
+             "Invalid quality scoring contract",
+@@ -240,7 +245,7 @@ def validate(path):
+         )
+ 
+         if is_scored_quality:
+-            predicted = parse_ceval_answer(row["text"])
++            predicted = parse_quality_answer(row["text"], cfg.get("quality_protocol"))
+ 
+             require(
+                 row.get("prediction_option") == predicted,
+diff --git a/course/src/measurement/runner.py b/course/src/measurement/runner.py
+index eef187c..aba344e 100644
+--- a/course/src/measurement/runner.py
++++ b/course/src/measurement/runner.py
+@@ -10,7 +10,7 @@ from importlib.metadata import version
+ from uuid import uuid4
+ 
+ from .contract import read_config
+-from .scoring import parse_ceval_answer, score_ceval_option
++from .scoring import QUALITY_INSTRUCTION, QUALITY_PROTOCOL, parse_quality_answer
+ 
+ MIB = 1024 ** 2
+ 
+@@ -154,7 +154,11 @@ def run(config_path, output_path):
+ 
+                     request = Request(
+                         item["request_id"],
+-                        item["prompt"],
++                        (
++                            item["prompt"].partition("\n\n")[2].removesuffix("\n答案：")
++                            + QUALITY_INSTRUCTION
++                            if cfg.get("quality_protocol") == QUALITY_PROTOCOL else item["prompt"]
++                        ),
+                     )
+ 
+                     response = None
+@@ -246,14 +250,13 @@ def run(config_path, output_path):
+                             prediction_valid = False
+                             score = 0
+                         else:
+-                            prediction_option = parse_ceval_answer(result.text)
++                            prediction_option = parse_quality_answer(
++                                result.text, cfg.get("quality_protocol")
++                            )
+                             prediction_valid = prediction_option is not None
+ 
+                             # Invalid or ambiguous output receives zero.
+-                            score = score_ceval_option(
+-                                result.text,
+-                                reference_answer,
+-                            )
++                            score = int(prediction_option == reference_answer)
+ 
+                     call_wall_ms = metrics["call_wall_ms"]
+ 
+@@ -271,7 +274,7 @@ def run(config_path, output_path):
+                         "B event timing is diagnostic only; official TTFT, "
+                         "decode throughput and request latency are not accepted. "
+                         "call_wall_ms measures the synchronized B call and "
+-                        "does not include tokenization performed before that call."
++                        "includes tokenization performed inside the B call."
+                         if diagnostics and diagnostics["token_events"]
+                         else
+                         "No token events captured; official TTFT, decode "
+diff --git a/course/src/measurement/scoring.py b/course/src/measurement/scoring.py
+index 237464b..1e4f11d 100644
+--- a/course/src/measurement/scoring.py
++++ b/course/src/measurement/scoring.py
+@@ -37,3 +37,20 @@ def score_ceval_option(prediction, reference_answer):
+ 
+     predicted = parse_ceval_answer(prediction)
+     return int(predicted is not None and predicted == reference)
++
++
++QUALITY_PROTOCOL = "ceval_final_line_v2"
++QUALITY_INSTRUCTION = (
++    "\n\n请用最后一行提交答案，格式为“最终答案：X”，X 只能是 A、B、C 或 D。"
++    "建议直接提交答案；若需要推理，请保持简短，并在最后一行之前完成。"
++)
++FINAL_LINE = re.compile(r"最终答案\s*[:：]\s*([ABCD])", re.IGNORECASE)
++
++
++def parse_quality_answer(text, protocol=None):
++    if protocol != QUALITY_PROTOCOL:
++        return parse_ceval_answer(text)
++    if not isinstance(text, str) or not text.strip():
++        return None
++    match = FINAL_LINE.fullmatch(text.strip().splitlines()[-1].strip())
++    return match.group(1).upper() if match else None
+-- 
+2.56.1.windows.1
+

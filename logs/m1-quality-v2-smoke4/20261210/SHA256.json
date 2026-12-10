@@ -1,0 +1,14 @@
+{
+  "config.json": "d3889a0b534d6871d84413c3c29215f1052d96730843cbe07bc8180cb3ce5113",
+  "console.log": "7d2c2cb5118a574a373083db40b9c89a6fcd7b88b9ca220b60f95ab0a622d49e",
+  "environment-before.txt": "0b9d9254e61f5d6069bdf21676c7234dcc2764e0098bbe2bd5aff4b034030264",
+  "exit-code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+  "inputs.jsonl": "740077881320c85e5c8c79646128cfe0a889f7e07aeeaffe176c51dd4f220c44",
+  "preparation.json": "0c42596f84a35b0659542d3da5f4ce1fe5964dd48c49c3b44f681b3c39b5de16",
+  "records.jsonl": "77577cb4fb1f731ffd78692c86363e73be0f2c920e26ed15ee3a65d0826e38a5",
+  "result-summary.json": "7790edabaaec334ccf1aae5f955e70d467b92c2e88a4f6fafa15b7b4d0796a45",
+  "review-exit.txt": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+  "review.jsonl": "3156b2e8f2b8958c3a0e0e2d23c60fcddbf94050bbca86607f14d4272bed8792",
+  "source.patch": "6dfe5e300ebe156606cd7115be73b889db77e67ee8f066fa700ed80bc729d972",
+  "template.source.json": "4e4ad23d52a3190e85a53106bb2772c793dbc697ae4493374147ab734f2abbeb"
+}
