@@ -2,9 +2,9 @@
 
 更新时间：2026-12-10。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
 
-当前阶段：**M0 已通过；M1 性能E00完成，质量协议待修复，尚未整体验收**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)、[E00结果](../logs/m1-e00/20261209/README.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
+当前阶段：**M0 已通过；M1 性能与v3质量全量已执行，尚未整体验收；M2可开始开发准备**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)、[E00结果](../logs/m1-e00/20261209/README.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
 
-当前执行 [M1任务清单](m1-tasks.md)：B本次交付已核验；C修质量协议并整理指标口径，A只补质量小样本及修复后的全量并收尾PR。独立安装/另一成员独立复现暂缓，不作为M1阻塞项。给B/C的文字见 [交接消息](m1-handoff-messages.md)。
+当前按 [M1任务清单](m1-tasks.md) 收尾：B本次交付已核验，v3质量520题已执行；C整理结果与指标限制，A收尾PR/验收。下一阶段分工、开发前置与测量条件见 [M2任务清单](m2-tasks.md)。独立安装/另一成员独立复现暂缓，不作为M1阻塞项。给B/C的文字见 [交接消息](m1-handoff-messages.md)。
 
 ## 1. 全项目职责
 
