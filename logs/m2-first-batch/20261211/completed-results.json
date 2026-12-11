@@ -102,5 +102,48 @@
     "baseline_mean_tokens_per_s": 17.04801273404592,
     "observed_throughput_change_percent": -65.93878299012867,
     "outputs_need_review": false
+  },
+  {
+    "name": "e01-int8-quality",
+    "run_id": "abab885ea0e44765af2febd52ef2a362",
+    "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+    "status": "ok",
+    "failures": 0,
+    "records_sha256": "7ec9a7df1724946c631bc94f4e7869c44f3cb53e119d02fac26d404a64e1e68a",
+    "changed_outputs": 14,
+    "compared_outputs": 520,
+    "changed_request_ids": [
+      "ceval-advanced_mathematics-164",
+      "ceval-business_administration-225",
+      "ceval-business_administration-255",
+      "ceval-computer_network-25",
+      "ceval-electrical_engineer-254",
+      "ceval-environmental_impact_assessment_engineer-126",
+      "ceval-ideological_and_moral_cultivation-163",
+      "ceval-operating_system-116",
+      "ceval-operating_system-170",
+      "ceval-operating_system-8",
+      "ceval-operating_system-98",
+      "ceval-sports_science-9",
+      "ceval-urban_and_rural_planner-146",
+      "ceval-urban_and_rural_planner-229"
+    ],
+    "generated_tokens": 520,
+    "quality": {
+      "denominator": 520,
+      "correct": 133,
+      "accuracy": 0.25576923076923075,
+      "failures": 0,
+      "invalid_outputs": 0,
+      "valid_wrong": 387,
+      "option_distribution": {
+        "A": 495,
+        "B": 10,
+        "C": 8,
+        "D": 7
+      }
+    },
+    "accuracy_delta_pp": 0.0,
+    "quality_candidate_threshold_passed": true
   }
 ]
