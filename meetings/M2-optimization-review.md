@@ -36,4 +36,7 @@ M3候选：FP16/cache on/batch=2原顺序作吞吐参考，NF4+batch=2作显存�
 
 - 核心任务分支：`test/m2-abc-integration`，实现头`9c832a0412c2271a5b7bded02180be7409e3ef3d`。
 - 资料任务分支：`docs/m2-start`，包括全部原始记录、配置、统计脚本、图表、限制与本评审。
-- PR/main：待本次提交发布后登记；未登记前不声称main已包含M2。
+- 核心PR：[MiniCPM #8](https://github.com/Nine-peng/MiniCPM/pull/8)，head为9c832a0，已发布，尚未合并。
+- 资料PR：[minicpm-course-docs #10](https://github.com/Nine-peng/minicpm-course-docs/pull/10)，包含本次完整证据/统计/图表/评审，已发布，尚未合并。
+- main状态：两个main尚未合入本次M2；本地仍在任务分支。没有待运行实验，剩余交付操作是PR合并及本地main同步。
+- 合并审批：2026-12-11自动审批拒绝直接合并核心PR #8，理由是尚无用户明确授权此时改变默认main分支。操作未执行，未绕过审批。待用户明确批准两个PR合入main并同步本地后，再处理该步骤。

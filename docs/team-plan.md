@@ -2,7 +2,7 @@
 
 更新时间：2026-12-10。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
 
-当前阶段：**M0 已通过；M1技术验收通过（保留质量与指标限制），代码与证据已合入main；M2单项实验与技术验收已完成，Git交付状态见M2评审**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)、[E00结果](../logs/m1-e00/20261209/README.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
+当前阶段：**M0 已通过；M1技术验收通过（保留质量与指标限制），代码与证据已合入main；M2单项实验与技术验收已完成，两个PR已发布、main合并待授权**。结论见 [M0 评审记录](../meetings/M0-selection-review.md)、[E00结果](../logs/m1-e00/20261209/README.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
 
 当前按 [M1任务清单](m1-tasks.md) 收尾：B本次交付已核验，v3质量520题已执行；C的结果与指标说明已获A确认，M1收尾完成，A已完成M2全部冻结单项并整理统计图表，结果见[M2结果](m2-results-and-metrics.md)。下一阶段分工、开发前置与测量条件见 [M2任务清单](m2-tasks.md)。独立安装/另一成员独立复现暂缓，不作为M1阻塞项。给B/C的文字见 [交接消息](m1-handoff-messages.md)。
 
@@ -56,7 +56,7 @@ M0 后还有四个阶段；M0 的短输入输出记录不替代 M1 基线或 M2/
 | --- | --- | --- | --- |
 | M0 | 已通过；B/C 结论由 A 转述补记 | 2026-12-08（登记日期） | [评审记录](../meetings/M0-selection-review.md)；C 校验器接入 21/21 通过 |
 | M1 | 技术验收通过，代码与证据已合入main | 待填 | [E00证据](../logs/m1-e00/20261209/README.md)、[B审阅](../logs/m1-b-selftest-review/20261209/README.md)、[M1评审](../meetings/M1-baseline-review.md) |
-| M2 | E01/E02/E04/E05技术验收完成；Git状态见评审 | 2026-12-11 | [M2评审](../meetings/M2-optimization-review.md)、[结果](m2-results-and-metrics.md) |
+| M2 | E01/E02/E04/E05技术完成；PR已发布，main合并待授权 | 2026-12-11 | [M2评审](../meetings/M2-optimization-review.md)、[结果](m2-results-and-metrics.md) |
 | M3 | 未开始 | 待填 | 待填 |
 | M4 | 未开始最终交付 | 待填 | 待填 |
 
