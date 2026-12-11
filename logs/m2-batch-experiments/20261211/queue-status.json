@@ -1,7 +1,16 @@
 {
-  "status": "running",
-  "updated_utc": "2026-12-11T13:53:04.968930+00:00",
+  "status": "completed",
+  "updated_utc": "2026-12-11T14:31:54.833799+00:00",
   "code_commit": "9c832a0412c2271a5b7bded02180be7409e3ef3d",
-  "completed": [],
-  "current_job": "e04-fp16-batch2-original"
+  "completed": [
+    {
+      "name": "e04-fp16-batch2-original",
+      "run_id": "0f417212a633468f92191afb9ef38674"
+    },
+    {
+      "name": "e05-fp16-batch2-length",
+      "run_id": "1ad1a65b17be4a4fb0e3b0aadbe28b2c"
+    }
+  ],
+  "final_A_review": "accepted_with_limitations"
 }

@@ -1,0 +1,32 @@
+{
+  "reviewer": "A",
+  "status": "accepted_with_limitations",
+  "scope": [
+    "E04",
+    "E05"
+  ],
+  "execution_commit": "9c832a0412c2271a5b7bded02180be7409e3ef3d",
+  "runs": [
+    {
+      "name": "e04-fp16-batch2-original",
+      "run_id": "0f417212a633468f92191afb9ef38674"
+    },
+    {
+      "name": "e05-fp16-batch2-length",
+      "run_id": "1ad1a65b17be4a4fb0e3b0aadbe28b2c"
+    }
+  ],
+  "requests_per_run": 672,
+  "physical_batches_per_run": 336,
+  "failures": 0,
+  "archive_hashes_verified": true,
+  "source_bytes_equal": true,
+  "statistics_rebuilt_offline": true,
+  "E04_changed_outputs": 15,
+  "E04_changed_unique_inputs": 3,
+  "E05_changed_outputs": 10,
+  "E05_changed_unique_inputs": 2,
+  "strict_output_equivalence_claimed": false,
+  "independent_quality_measured": false,
+  "review_document": "meetings/M2-optimization-review.md"
+}

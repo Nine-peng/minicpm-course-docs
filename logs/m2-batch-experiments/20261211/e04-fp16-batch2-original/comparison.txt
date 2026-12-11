@@ -1,0 +1,6 @@
+run_id 87b8c48aa1c64bd38db2787d44bfaa70 0f417212a633468f92191afb9ef38674
+changed outputs 15
+run       generated tokens    mean tok/s    sample SD    batch_tokens_per_s
+baseline             30470       17.048        0.165    ##############
+candidate            30470       38.033        1.085    ################################
+Output differences require review before interpreting speedup.
