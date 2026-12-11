@@ -1,0 +1,13 @@
+{
+  "analysis.json": "62700aba70818648ac7f9cbb0198e7c2d33fa829b8b8b5e79f12bd3a9ca22ffa",
+  "comparison-exit.json": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "comparison.txt": "3364a50f041c4ec5f41f4c43c530b55d653dda38ecf93dffa0a2f35796065876",
+  "config.json": "313ce854568283e6beadebf7faa339e32ca91b2deabbb341aedd175db064da00",
+  "console.log": "36ea2a0897de86202935e731e60690df55f86fe1c00074d0ba3889bc93628861",
+  "environment-before.json": "bde8474b90e0ddb8eaf350b19894131beafd42d3730a32acff045cb56ba34f82",
+  "exit-code.json": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "inputs.jsonl": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+  "records.jsonl": "00db4f655746a7b6529a02989d14ad384fb84728956c097da26ab91f0cdf0e6b",
+  "summary.json": "15dd7a73bfee9c03092f957cce5d9a52c6f4050e24cb3d8b0bc16f41c092a8f0",
+  "template.source.json": "cf9bdfd415c8e4358d7e2779243292bd26f14314b72b3d2068092b373a9a6bd8"
+}

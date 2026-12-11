@@ -1,0 +1,38 @@
+{
+  "execution_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+  "passed": true,
+  "requests": 12,
+  "configurations": [
+    {
+      "precision": "int8",
+      "status": "passed"
+    },
+    {
+      "precision": "nf4",
+      "status": "passed"
+    },
+    {
+      "precision": "fp16",
+      "status": "passed"
+    }
+  ],
+  "cache_comparisons": [
+    {
+      "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+      "purpose": "integration_validation_only",
+      "formal_benchmark": false,
+      "kind": "cache_comparison",
+      "request_id": "smoke-001",
+      "passed": true
+    },
+    {
+      "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+      "purpose": "integration_validation_only",
+      "formal_benchmark": false,
+      "kind": "cache_comparison",
+      "request_id": "smoke-002",
+      "passed": true
+    }
+  ],
+  "formal_benchmark": false
+}

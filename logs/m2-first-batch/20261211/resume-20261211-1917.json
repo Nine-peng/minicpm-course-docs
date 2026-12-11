@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-11T11:18:06.311809+00:00",
+  "reason": "User explicitly said continue after the INT8 performance pause",
+  "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+  "completed_preserved": "e01-int8-performance",
+  "jobs": [
+    "e01-int8-quality",
+    "e01-nf4-performance",
+    "e01-nf4-quality",
+    "e02-fp16-cache-off"
+  ],
+  "pause_control": "Create pause-after-current.flag to stop before the next job"
+}

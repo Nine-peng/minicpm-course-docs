@@ -1,0 +1,4 @@
+run_id 3112b529a7104fe28505e4b22574ca70 abab885ea0e44765af2febd52ef2a362
+changed outputs 14
+accuracy 25.58% -> 25.58%, +0.00 pp
+{'denominator': 520, 'correct': 133, 'accuracy': 0.25576923076923075, 'failures': 0, 'invalid_outputs': 0, 'valid_wrong': 387, 'option_distribution': {'A': 495, 'B': 10, 'C': 8, 'D': 7}}

@@ -2,9 +2,9 @@
 
 计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
 
-**当前阶段（2026-12-10）：M0已通过；M1技术验收通过（保留质量与指标限制），PR合并待完成；M2可开始开发准备。** 已有M0、旧validation和5轮性能不重跑；结果见[E00记录](logs/m1-e00/20261209/README.md)和[v3质量结果](logs/m1-quality-v3-full/20261210/README.md)。
+**当前阶段（2026-12-10）：M0已通过；M1技术验收通过（保留质量与指标限制），代码与证据已合入main；M2单项实验与技术验收已完成，两个PR已发布、main合并待授权。** 已有M0、旧validation和5轮性能不重跑；结果见[E00记录](logs/m1-e00/20261209/README.md)和[v3质量结果](logs/m1-quality-v3-full/20261210/README.md)。
 
-当前按[M1任务清单](docs/m1-tasks.md)收尾：C的质量与指标说明已获A确认，A收尾PR合并；并行准备[M2单项优化任务](docs/m2-tasks.md)，正式测量前按清单冻结条件。独立环境复跑暂缓、不作为M1阻塞项，如实记录未执行。可转发给B/C的文字见[交接消息](docs/m1-handoff-messages.md)。
+当前按[M1任务清单](docs/m1-tasks.md)收尾：C的质量与指标说明已获A确认，M1收尾完成，A已完成M2全部冻结单项并整理统计图表，结果见[M2结果](docs/m2-results-and-metrics.md)；并行准备[M2单项优化任务](docs/m2-tasks.md)，正式测量前按清单冻结条件。独立环境复跑暂缓、不作为M1阻塞项，如实记录未执行。可转发给B/C的文字见[交接消息](docs/m1-handoff-messages.md)。
 
 统一交付位于核心 `run/m1-e00` / [PR #7](https://github.com/Nine-peng/MiniCPM/pull/7) 与资料 `docs/m1-e00-results` / [PR #9](https://github.com/Nine-peng/minicpm-course-docs/pull/9)。实际运行SHA、后续集成SHA与main状态分别记录，不能混用；最终结论见[M1评审记录](meetings/M1-baseline-review.md)。
 

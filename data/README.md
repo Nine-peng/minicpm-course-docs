@@ -1,6 +1,6 @@
 # 数据约定
 
-`raw/` 保存小型、可追溯的原始测量数据，`processed/` 保存由脚本产生的汇总。当前两个目录只有占位文件，没有实验结果。
+`raw/` 保存小型、可追溯的原始测量数据，`processed/` 保存由脚本产生的汇总。已有M1参考记录及M2派生统计；M2原始运行归档于`logs/m2-first-batch/20261211`和`logs/m2-batch-experiments/20261211`，完整索引见[结果说明](../docs/m2-results-and-metrics.md)。离线重建见[统计入口](processed/m2/README.md)。
 
 - 从 `../templates/results.csv` 复制表头开始记录；每行是一轮配置测量，不能用汇总值覆盖原始重复样本。
 - `run_id` 建议用 `YYYYMMDD-HHMM-machine-experiment`；`repeat_index` 标识正式测量轮次，预热另存。
