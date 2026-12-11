@@ -1,0 +1,104 @@
+{
+  "name": "e01-int8-performance",
+  "run_id": "67adff1e308440eeb2cda5133093bf08",
+  "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+  "status": "ok",
+  "failures": 0,
+  "records_sha256": "3a86df1bf598a97ea389661200fa8e74baa5571efd908ba181ac2402b8af69e0",
+  "changed_outputs": 180,
+  "compared_outputs": 480,
+  "changed_request_ids": [
+    "wikitext2-train-00186",
+    "wikitext2-train-01051",
+    "wikitext2-train-02482",
+    "wikitext2-train-03798",
+    "wikitext2-train-04225",
+    "wikitext2-train-05060",
+    "wikitext2-train-06997",
+    "wikitext2-train-07972",
+    "wikitext2-train-09200",
+    "wikitext2-train-10029",
+    "wikitext2-train-10754",
+    "wikitext2-train-11535",
+    "wikitext2-train-12353",
+    "wikitext2-train-12746",
+    "wikitext2-train-13176",
+    "wikitext2-train-15591",
+    "wikitext2-train-15908",
+    "wikitext2-train-16536",
+    "wikitext2-train-16903",
+    "wikitext2-train-18438",
+    "wikitext2-train-19432",
+    "wikitext2-train-20102",
+    "wikitext2-train-20473",
+    "wikitext2-train-23989",
+    "wikitext2-train-24366",
+    "wikitext2-train-25188",
+    "wikitext2-train-28040",
+    "wikitext2-train-29718",
+    "wikitext2-train-30125",
+    "wikitext2-train-31154",
+    "wikitext2-train-31876",
+    "wikitext2-train-32569",
+    "wikitext2-train-32894",
+    "wikitext2-train-34372",
+    "wikitext2-train-35151",
+    "wikitext2-train-35826"
+  ],
+  "generated_tokens": 30470,
+  "statistics": {
+    "call_wall_ms": {
+      "n": 5,
+      "mean": 1071357.2515800132,
+      "stdev": 167592.92857710653
+    },
+    "prepare_ms": {
+      "n": 5,
+      "mean": 0.2841799985617399,
+      "stdev": 0.30260329162244987
+    },
+    "batch_tokens_per_s": {
+      "n": 5,
+      "mean": 5.806760613213878,
+      "stdev": 0.9527753923298067
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 5,
+      "mean": 5.806759142912449,
+      "stdev": 0.9527754606207047
+    },
+    "generated_tokens": {
+      "n": 5,
+      "mean": 6094,
+      "stdev": 0.0
+    },
+    "padding_ratio": {
+      "n": 5,
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "peak_rss_mib": {
+      "n": 5,
+      "mean": 310.58984375,
+      "stdev": 90.19232553960828
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 5,
+      "mean": 1502.9248046875,
+      "stdev": 0.0
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 5,
+      "mean": 1585.2,
+      "stdev": 1.0954451150103321
+    }
+  },
+  "max_peaks_mib": {
+    "peak_rss_mib": 469.13671875,
+    "peak_cuda_allocated_mib": 1502.9248046875,
+    "peak_cuda_reserved_mib": 1586.0
+  },
+  "baseline_mean_tokens_per_s": 17.04801273404592,
+  "observed_throughput_change_percent": -65.93878299012867,
+  "outputs_need_review": false
+}

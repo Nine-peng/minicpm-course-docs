@@ -1,0 +1,15 @@
+{
+  "status": "paused_by_user",
+  "pause_after": "e01-int8-performance",
+  "paused_utc": "2026-12-11T10:59:55.735337+00:00",
+  "current_run_exit": 0,
+  "bookkeeping_error": null,
+  "resume_requires_explicit_user_instruction": true,
+  "remaining_jobs": [
+    "e01-int8-quality",
+    "e01-nf4-performance",
+    "e01-nf4-quality",
+    "e02-fp16-cache-off"
+  ],
+  "note": "Controller was stopped intentionally after current GPU process exited; controller exit is not experiment failure."
+}

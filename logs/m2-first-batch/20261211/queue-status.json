@@ -1,0 +1,36 @@
+{
+  "updated_utc": "2026-12-11T11:00:07.841028+00:00",
+  "all_jobs_completed": false,
+  "archive_exit": 0,
+  "jobs": {
+    "e01-int8-performance": {
+      "run_exit": 0,
+      "comparison_exit": 0,
+      "status": "completed"
+    },
+    "e01-int8-quality": {
+      "run_exit": null,
+      "comparison_exit": null,
+      "status": "not_started"
+    },
+    "e01-nf4-performance": {
+      "run_exit": null,
+      "comparison_exit": null,
+      "status": "not_started"
+    },
+    "e01-nf4-quality": {
+      "run_exit": null,
+      "comparison_exit": null,
+      "status": "not_started"
+    },
+    "e02-fp16-cache-off": {
+      "run_exit": null,
+      "comparison_exit": null,
+      "status": "not_started"
+    }
+  },
+  "final_A_review": "pending",
+  "gpu_jobs_started_by_this_watcher": 0,
+  "queue_status": "paused_by_user",
+  "resume_requires_explicit_user_instruction": true
+}
