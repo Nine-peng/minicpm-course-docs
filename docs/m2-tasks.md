@@ -1,5 +1,7 @@
 # M2 单项优化：任务清单
 
+2026-12-11集成进展：C的edbcd9e测量补丁已与A配置及B批次接口在独立分支接通，8项M2离线测试通过，旧M1记录可读；详见[C集成记录](../logs/m2-c-integration/20261211/README.md)。正式GPU与配置冻结尚未执行。
+
 B交付进展：2102248已由A完成差异审阅，准备成本漏测长和失败批次归属需补齐；C可并行对接M2入口，正式批耗时按同步边界单独定义。见[B接收记录](../logs/m2-b-review/20261210/README.md)。尚未启动E02/E04/E05正式实验。
 
 启动记录：A已提交E01四份草案及加载证据校验，新增CPU测试5/5通过，无新GPU运行；见[A启动日志](../logs/M2-A-quantization.md)。C/B继续按本页分工实现各自模块。
@@ -65,7 +67,7 @@ E03自定义缓存改进先根据证据定位热点，是否实施和范围由A�
 
 ## 5. C：正式测量入口、批次记录与分析
 
-当前实现存在明确前置工作：`measurement/contract.py`固定M1/E00/FP16/cache on/batch=1；`runner.py`逐题传入单元素请求列表，记录头也固定E00；`records.py`校验限制E00。**只改配置的precision或batch_size不能得到M2实验。**
+M1原实现的限制（C首次M2集成已解决，尚未验收GPU）：`measurement/contract.py`固定M1/E00/FP16/cache on/batch=1；`runner.py`逐题传入单元素请求列表，记录头也固定E00；`records.py`校验限制E00。**只改配置的precision或batch_size不能得到M2实验。**
 
 1. M1指标说明与质量结果限制已提交并获A接受，不再要求A执行旧实验。将可报告与留空的字段写清楚，避免各模块自行解释。
 2. 扩展 `course/src/measurement/`、`run_experiment.py`及记录校验/统计，按phase与experiment_id检查合法组合，支持E01/E02/E04/E05；保留旧E00规则，不通过删除全部限制来接受任意配置。
