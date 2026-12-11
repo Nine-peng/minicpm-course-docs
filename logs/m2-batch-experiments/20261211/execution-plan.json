@@ -1,0 +1,10 @@
+{
+  "code_commit": "9c832a0412c2271a5b7bded02180be7409e3ef3d",
+  "smoke_sha256": "4ab0d390ef580b6d4724f7702d5e0e6a31ca454404fe3b05989cda49533439d4",
+  "jobs": [
+    "e04-fp16-batch2-original",
+    "e05-fp16-batch2-length"
+  ],
+  "stop_control": "Create pause-after-current.flag to stop before the next GPU experiment",
+  "no_repeats": "Reuse M1 E00 for E04 and this E04 for E05; no batch4 or extra quality experiment"
+}

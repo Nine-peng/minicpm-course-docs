@@ -1,0 +1,24 @@
+{
+  "reviewer": "A",
+  "status": "accepted_with_limitations",
+  "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+  "completed_runs": 5,
+  "all_run_and_comparison_exit_codes": 0,
+  "reference": {
+    "rate_mean": 17.048012734045923,
+    "rate_stdev": 0.16533785170326692,
+    "peaks": {
+      "peak_rss_mib": 1860.27734375,
+      "peak_cuda_allocated_mib": 2144.9130859375,
+      "peak_cuda_reserved_mib": 2180.0
+    },
+    "generated_tokens": 30470
+  },
+  "limitations": [
+    "INT8 round variability and low RSS; do not infer CPU memory reduction from this alone",
+    "E02 two distinct prompts differ across all five rounds; no bitwise output equivalence or general cache speed conclusion",
+    "Strong A-option bias restricts quality interpretation",
+    "No formal TTFT/decode throughput/independent request latency",
+    "Observed system standby was between the paused runs, 19:01-19:12; continuous background load was not recorded"
+  ]
+}

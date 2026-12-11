@@ -10,3 +10,5 @@ logs/m1-quality-v3-full/** -text
 logs/m2-c-integration/**/source.patch -text
 logs/m2-path-validation/** -text
 logs/m2-first-batch/** -text
+logs/m2-batch-validation/** -text
+logs/m2-batch-experiments/** -text

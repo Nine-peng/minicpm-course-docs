@@ -1,0 +1,137 @@
+{
+  "run_id": "7e6994bf4f004a3fa66099c748d1f390",
+  "config": {
+    "phase": "M2",
+    "experiment_id": "E01",
+    "purpose": "quality",
+    "status": "frozen",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "nf4",
+    "device": "cuda:0",
+    "use_cache": true,
+    "batch_size": 1,
+    "max_new_tokens": 1,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "inputs.jsonl",
+    "prompts_sha256": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5",
+    "source_id": "ceval/ceval-exam",
+    "source_version": "85ae5586dbc20cac29d0bef4df66c6569b04c1a0",
+    "license": "CC-BY-NC-SA-4.0",
+    "preprocessing": "Frozen JSONL; constrained one-token A/B/C/D selection; no truncation",
+    "environment_notes": "A execution after user resumed formal work; AC connected; GPU <=10% across three pre-run samples; Windows Balanced plan; same .venv-m0; thread=1; RSS=10ms; see environment-before.json. Diagnostic event boundary unchanged; no formal TTFT claimed.",
+    "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+    "warmup_runs": 0,
+    "repeat_runs": 1,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": [],
+    "capture_events": false,
+    "inference_source_commit": "1a9fd3e8a0722fe99996ca3e0ca66f4e4a88f7b2",
+    "scoring": "ceval_option_accuracy",
+    "quality_protocol": "ceval_constrained_option_v3",
+    "quality_smoke": false,
+    "expected_samples": 520,
+    "expected_quantization": {
+      "load_in_8bit": false,
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": false,
+      "bnb_4bit_quant_storage": "uint8"
+    },
+    "experiment_variable": "weight_quantization",
+    "baseline_run_id": "3112b529a7104fe28505e4b22574ca70",
+    "baseline_code_commit": "b4c0e81ec22e24a9ec5a0adc5d809d603440c38f",
+    "baseline_records_sha256": "b3f2ac4aae85e76855a5174a3b1b11254eb5c150413aa7f9c578a18689653b9f"
+  },
+  "config_sha256": "7f66b8b83705f0421e9392087d2cd049d247a3ad89c0e069a9bfc4e4d7e541a0",
+  "synthetic": false,
+  "status": "ok",
+  "failures": 0,
+  "rounds": [
+    {
+      "repeat": 1,
+      "failures": 0,
+      "successes": 520,
+      "generated_tokens": 520,
+      "prepare_ms": 2.4670999991940334,
+      "call_wall_ms": 49166.39000005671,
+      "batch_tokens_per_s": 10.57633070069615,
+      "including_preparation_tokens_per_s": 10.575800021990114,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1890.0390625,
+      "peak_cuda_allocated_mib": 1177.22802734375,
+      "peak_cuda_reserved_mib": 1236.0
+    }
+  ],
+  "statistics": {
+    "call_wall_ms": {
+      "n": 1,
+      "mean": 49166.39000005671,
+      "stdev": null
+    },
+    "prepare_ms": {
+      "n": 1,
+      "mean": 2.4670999991940334,
+      "stdev": null
+    },
+    "batch_tokens_per_s": {
+      "n": 1,
+      "mean": 10.57633070069615,
+      "stdev": null
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 1,
+      "mean": 10.575800021990114,
+      "stdev": null
+    },
+    "generated_tokens": {
+      "n": 1,
+      "mean": 520,
+      "stdev": null
+    },
+    "padding_ratio": {
+      "n": 1,
+      "mean": 0.0,
+      "stdev": null
+    },
+    "peak_rss_mib": {
+      "n": 1,
+      "mean": 1890.0390625,
+      "stdev": null
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 1,
+      "mean": 1177.22802734375,
+      "stdev": null
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 1,
+      "mean": 1236.0,
+      "stdev": null
+    }
+  },
+  "quality": {
+    "denominator": 520,
+    "correct": 127,
+    "accuracy": 0.24423076923076922,
+    "failures": 0,
+    "invalid_outputs": 0,
+    "valid_wrong": 393,
+    "option_distribution": {
+      "A": 498,
+      "B": 20,
+      "C": 0,
+      "D": 2
+    }
+  }
+}

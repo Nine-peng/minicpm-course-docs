@@ -1,0 +1,182 @@
+{
+  "run_id": "dd9b16b9d8e94c569453506f77de3734",
+  "config": {
+    "phase": "M2",
+    "experiment_id": "E02",
+    "purpose": "performance",
+    "status": "frozen",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "fp16",
+    "device": "cuda:0",
+    "use_cache": false,
+    "batch_size": 1,
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "inputs.jsonl",
+    "prompts_sha256": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+    "source_id": "Salesforce/wikitext",
+    "source_version": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "license": "CC-BY-SA-3.0 / GFDL",
+    "preprocessing": "Filter non-empty natural text with length >=200 characters and exclude heading lines; select floor((i+0.5)*N/96) from ordered candidates.; fixed chat template, non-thinking, no truncation",
+    "environment_notes": "A execution after user resumed formal work; AC connected; GPU <=10% across three pre-run samples; Windows Balanced plan; same .venv-m0; thread=1; RSS=10ms; see environment-before.json. Diagnostic event boundary unchanged; no formal TTFT claimed.",
+    "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+    "warmup_runs": 2,
+    "repeat_runs": 5,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": [],
+    "capture_events": true,
+    "event_mode": "auto",
+    "expected_samples": 96,
+    "accepted_metrics": [
+      "call_wall_ms",
+      "batch_tokens_per_s",
+      "peak_rss_mib",
+      "peak_cuda_allocated_mib",
+      "peak_cuda_reserved_mib"
+    ],
+    "token_metrics_status": "diagnostic events only; formal token metrics left null under accepted M1 limits",
+    "experiment_variable": "use_cache",
+    "baseline_run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+    "baseline_code_commit": "9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c",
+    "baseline_records_sha256": "2f386bcc3b94a2fd8d4c30ea76e3bf244b57a40134624e747f824ebcfb1f2b90",
+    "order": "original"
+  },
+  "config_sha256": "313ce854568283e6beadebf7faa339e32ca91b2deabbb341aedd175db064da00",
+  "synthetic": false,
+  "status": "ok",
+  "failures": 0,
+  "rounds": [
+    {
+      "repeat": 1,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6094,
+      "prepare_ms": 0.10749998909886926,
+      "call_wall_ms": 377731.88580012356,
+      "batch_tokens_per_s": 16.133136304052005,
+      "including_preparation_tokens_per_s": 16.133131712669737,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1831.8671875,
+      "peak_cuda_allocated_mib": 2146.4384765625,
+      "peak_cuda_reserved_mib": 2198.0
+    },
+    {
+      "repeat": 2,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6094,
+      "prepare_ms": 0.14230000670067966,
+      "call_wall_ms": 374061.18920000154,
+      "batch_tokens_per_s": 16.291452243503628,
+      "including_preparation_tokens_per_s": 16.291446045927007,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1831.88671875,
+      "peak_cuda_allocated_mib": 2146.4384765625,
+      "peak_cuda_reserved_mib": 2198.0
+    },
+    {
+      "repeat": 3,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6094,
+      "prepare_ms": 0.09839999256655574,
+      "call_wall_ms": 325542.8980999568,
+      "batch_tokens_per_s": 18.719499136881367,
+      "including_preparation_tokens_per_s": 18.719493478646985,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1831.890625,
+      "peak_cuda_allocated_mib": 2146.4384765625,
+      "peak_cuda_reserved_mib": 2198.0
+    },
+    {
+      "repeat": 4,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6094,
+      "prepare_ms": 0.7070999999996275,
+      "call_wall_ms": 315592.19700004905,
+      "batch_tokens_per_s": 19.30972963821109,
+      "including_preparation_tokens_per_s": 19.30968637389922,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1831.89453125,
+      "peak_cuda_allocated_mib": 2146.4384765625,
+      "peak_cuda_reserved_mib": 2198.0
+    },
+    {
+      "repeat": 5,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6094,
+      "prepare_ms": 0.11749999248422682,
+      "call_wall_ms": 314218.10159993765,
+      "batch_tokens_per_s": 19.394172292972726,
+      "including_preparation_tokens_per_s": 19.39416504063992,
+      "padding_tokens": 0,
+      "padding_ratio": 0.0,
+      "peak_rss_mib": 1831.8984375,
+      "peak_cuda_allocated_mib": 2146.4384765625,
+      "peak_cuda_reserved_mib": 2198.0
+    }
+  ],
+  "statistics": {
+    "call_wall_ms": {
+      "n": 5,
+      "mean": 341429.2543400137,
+      "stdev": 31792.69139147161
+    },
+    "prepare_ms": {
+      "n": 5,
+      "mean": 0.2345599961699918,
+      "stdev": 0.26466620360243504
+    },
+    "batch_tokens_per_s": {
+      "n": 5,
+      "mean": 17.969597923124162,
+      "stdev": 1.6260751197100323
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 5,
+      "mean": 17.969584530356574,
+      "stdev": 1.6260668602939632
+    },
+    "generated_tokens": {
+      "n": 5,
+      "mean": 6094,
+      "stdev": 0.0
+    },
+    "padding_ratio": {
+      "n": 5,
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "peak_rss_mib": {
+      "n": 5,
+      "mean": 1831.8875,
+      "stdev": 0.012165946486247997
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 5,
+      "mean": 2146.4384765625,
+      "stdev": 0.0
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 5,
+      "mean": 2198.0,
+      "stdev": 0.0
+    }
+  },
+  "quality": null
+}

@@ -1,0 +1,70 @@
+{
+  "name": "e02-fp16-cache-off",
+  "run_id": "dd9b16b9d8e94c569453506f77de3734",
+  "code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+  "status": "ok",
+  "failures": 0,
+  "records_sha256": "00db4f655746a7b6529a02989d14ad384fb84728956c097da26ab91f0cdf0e6b",
+  "changed_outputs": 10,
+  "compared_outputs": 480,
+  "changed_request_ids": [
+    "wikitext2-train-15591",
+    "wikitext2-train-20473"
+  ],
+  "generated_tokens": 30470,
+  "statistics": {
+    "call_wall_ms": {
+      "n": 5,
+      "mean": 341429.2543400137,
+      "stdev": 31792.69139147161
+    },
+    "prepare_ms": {
+      "n": 5,
+      "mean": 0.2345599961699918,
+      "stdev": 0.26466620360243504
+    },
+    "batch_tokens_per_s": {
+      "n": 5,
+      "mean": 17.969597923124162,
+      "stdev": 1.6260751197100323
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 5,
+      "mean": 17.969584530356574,
+      "stdev": 1.6260668602939632
+    },
+    "generated_tokens": {
+      "n": 5,
+      "mean": 6094,
+      "stdev": 0.0
+    },
+    "padding_ratio": {
+      "n": 5,
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "peak_rss_mib": {
+      "n": 5,
+      "mean": 1831.8875,
+      "stdev": 0.012165946486247997
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 5,
+      "mean": 2146.4384765625,
+      "stdev": 0.0
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 5,
+      "mean": 2198.0,
+      "stdev": 0.0
+    }
+  },
+  "max_peaks_mib": {
+    "peak_rss_mib": 1831.8984375,
+    "peak_cuda_allocated_mib": 2146.4384765625,
+    "peak_cuda_reserved_mib": 2198.0
+  },
+  "baseline_mean_tokens_per_s": 17.04801273404592,
+  "observed_throughput_change_percent": 5.40582180137501,
+  "outputs_need_review": true
+}
