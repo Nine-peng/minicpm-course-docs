@@ -1,0 +1,23 @@
+{
+  "config_path": "course\\configs\\m2-e01-nf4.performance.json",
+  "reference_path": "..\\minicpm-course-docs\\data\\raw\\m1-e00\\20261209\\performance\\records.jsonl",
+  "config_sha256": "ca8b6317286108330523e1cf176b5898da03792c6352e879de8935c75c1bd915",
+  "baseline_run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+  "baseline_records_sha256": "2f386bcc3b94a2fd8d4c30ea76e3bf244b57a40134624e747f824ebcfb1f2b90",
+  "configuration_matches_reference": true,
+  "issues": [],
+  "candidate_status": "draft_not_runnable",
+  "pending_agreement": [
+    "C M2 contract/runner integration and loader evidence validation",
+    "A confirms comparable baseline, quality interpretation and final configuration",
+    "Bind actual execution commit and conditions in a new immutable snapshot"
+  ],
+  "execution_authorized_by_this_check": false,
+  "remaining_checks": [
+    "C M2 runtime contract and actual loading evidence",
+    "A review of changes to execution/timing/observation path",
+    "Same runtime environment and comparable live machine conditions",
+    "Freeze configuration and bind actual execution commit"
+  ],
+  "model_executed": false
+}

@@ -1,0 +1,23 @@
+{
+  "config_path": "course\\configs\\m2-e01-int8.quality.json",
+  "reference_path": "..\\minicpm-course-docs\\logs\\m1-quality-v3-full\\20261210\\full520.jsonl",
+  "config_sha256": "90724251c5d71c6c6032de3260cee8d12a111f37b6fcedc2bd42d8a22b4c49f8",
+  "baseline_run_id": "3112b529a7104fe28505e4b22574ca70",
+  "baseline_records_sha256": "b3f2ac4aae85e76855a5174a3b1b11254eb5c150413aa7f9c578a18689653b9f",
+  "configuration_matches_reference": true,
+  "issues": [],
+  "candidate_status": "draft_not_runnable",
+  "pending_agreement": [
+    "C M2 contract/runner integration and loader evidence validation",
+    "A confirms comparable baseline, quality interpretation and final configuration",
+    "Bind actual execution commit and conditions in a new immutable snapshot"
+  ],
+  "execution_authorized_by_this_check": false,
+  "remaining_checks": [
+    "C M2 runtime contract and actual loading evidence",
+    "A review of changes to execution/timing/observation path",
+    "Same runtime environment and comparable live machine conditions",
+    "Freeze configuration and bind actual execution commit"
+  ],
+  "model_executed": false
+}
