@@ -34,6 +34,8 @@ M3候选：FP16/cache on/batch=2原顺序作吞吐参考，NF4+batch=2作显存�
 
 ## 交付状态
 
+2026-12-12更新：下方“待合并/待授权”为12月11日历史快照。两个PR均已实际合并，核心main=`dd75d6b4d8153a79ecd44e93fd0bc6e8631efe4c`，资料main合并点=`1916450b65277f27cfa9c3b9f47f6a6f8e538ab6`，本地均已同步。M2收尾完成；无需重复合并或实验，后续进入[M3任务](../docs/m3-tasks.md)。
+
 - 核心任务分支：`test/m2-abc-integration`，实现头`9c832a0412c2271a5b7bded02180be7409e3ef3d`。
 - 资料任务分支：`docs/m2-start`，包括全部原始记录、配置、统计脚本、图表、限制与本评审。
 - 核心PR：[MiniCPM #8](https://github.com/Nine-peng/MiniCPM/pull/8)，head为9c832a0，已发布，尚未合并。

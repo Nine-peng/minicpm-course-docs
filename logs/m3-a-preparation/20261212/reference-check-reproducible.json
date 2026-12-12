@@ -1,0 +1,49 @@
+{
+  "model_executed": false,
+  "runtime_contract_integrated": false,
+  "current_environment_verified": false,
+  "historical_loading_evidence_checked": true,
+  "comparisons": [
+    {
+      "role": "performance_e00",
+      "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+      "records_sha256": "2f386bcc3b94a2fd8d4c30ea76e3bf244b57a40134624e747f824ebcfb1f2b90",
+      "capture_events": true,
+      "configuration_matches": true
+    },
+    {
+      "role": "performance_without_batching",
+      "run_id": "8a074bd84e7545779cf122c4df72bed4",
+      "records_sha256": "bb6cef32411c6604a1ea8f8745955019b8e28e51eedc8ee80d22eef0912ec60b",
+      "capture_events": true,
+      "configuration_matches": true
+    },
+    {
+      "role": "performance_primary_without_quantization",
+      "run_id": "0f417212a633468f92191afb9ef38674",
+      "records_sha256": "6e744e4257351ecc5f9f11197e66b064f233b1639496f05f776ab6242608ee74",
+      "capture_events": true,
+      "configuration_matches": true
+    },
+    {
+      "role": "quality_fp16_project_reference",
+      "run_id": "3112b529a7104fe28505e4b22574ca70",
+      "records_sha256": "b3f2ac4aae85e76855a5174a3b1b11254eb5c150413aa7f9c578a18689653b9f",
+      "capture_events": false,
+      "configuration_matches": true
+    },
+    {
+      "role": "quality_primary_without_batching",
+      "run_id": "7e6994bf4f004a3fa66099c748d1f390",
+      "records_sha256": "20e93b81f99a98ff0c5c405e9d26390be4a5c70651a180696374e5389f3ad631",
+      "capture_events": false,
+      "configuration_matches": true
+    }
+  ],
+  "remaining": [
+    "C M3/E06 contract and runtime loader-gate integration",
+    "B combination-path handoff and A integration review",
+    "Actual environment and execution snapshot freeze",
+    "One new GPU combination validation, then formal runs"
+  ]
+}

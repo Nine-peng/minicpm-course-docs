@@ -2,9 +2,9 @@
 
 计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
 
-**当前阶段（2026-12-10）：M0已通过；M1技术验收通过（保留质量与指标限制），代码与证据已合入main；M2单项实验与技术验收已完成，两个PR已发布、main合并待授权。** 已有M0、旧validation和5轮性能不重跑；结果见[E00记录](logs/m1-e00/20261209/README.md)和[v3质量结果](logs/m1-quality-v3-full/20261210/README.md)。
+**当前阶段（2026-12-12）：M0/M1/M2已完成并合入main；M3进入开发准备，A配置草案、参考索引与量化门禁已完成，尚未运行M3 GPU。** 当前任务见[M3清单](docs/m3-tasks.md)，交付见[M3 A日志](logs/M3-A-integration.md)。已有M0、旧validation和正式参考不重跑。
 
-当前按[M1任务清单](docs/m1-tasks.md)收尾：C的质量与指标说明已获A确认，M1收尾完成，A已完成M2全部冻结单项并整理统计图表，结果见[M2结果](docs/m2-results-and-metrics.md)；并行准备[M2单项优化任务](docs/m2-tasks.md)，正式测量前按清单冻结条件。独立环境复跑暂缓、不作为M1阻塞项，如实记录未执行。可转发给B/C的文字见[交接消息](docs/m1-handoff-messages.md)。
+M3最小组合为NF4/cache on/batch=2/original，复用[M2结果](docs/m2-results-and-metrics.md)和M1参考。B负责组合路径，C接入E06测量，A统一审阅与GPU执行；独立环境复跑仍暂缓。可转发给B/C的文字见[M3交接消息](docs/m3-handoff-messages.md)。
 
 统一交付位于核心 `run/m1-e00` / [PR #7](https://github.com/Nine-peng/MiniCPM/pull/7) 与资料 `docs/m1-e00-results` / [PR #9](https://github.com/Nine-peng/minicpm-course-docs/pull/9)。实际运行SHA、后续集成SHA与main状态分别记录，不能混用；最终结论见[M1评审记录](meetings/M1-baseline-review.md)。
 
@@ -34,7 +34,7 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
-阅读顺序：**全项目分工 → M1收尾 / M2任务 → 技术选型**；提交时查协作指南，进入正式测量后查实验方案。
+阅读顺序：**全项目分工 → M3任务 → M2实测结论**；提交时查协作指南，进入正式测量后查实验方案。
 
 | 文件 | 唯一主要作用 | 什么时候看/更新 |
 | --- | --- | --- |
@@ -42,6 +42,7 @@ templates/          日志、会议、结果表等可复制模板
 | **[docs/m0-tasks.md](docs/m0-tasks.md)** | **M0 每人要做、交什么、不必做什么及验收条件** | 已验收，保留要求与证据索引 |
 | [docs/m1-tasks.md](docs/m1-tasks.md) | M1 三人任务、交付、依赖和基线验收条件 | 当前执行；正式测量须冻结输入与测法 |
 | [docs/m2-tasks.md](docs/m2-tasks.md) | M2单项优化分工、公共入口改造、执行顺序与验收 | 现在可开发；正式测量须满足进入条件 |
+| [docs/m3-tasks.md](docs/m3-tasks.md) | M3联合验证分工、参考复用、最小运行范围与验收 | 当前执行；A准备完成，等待B/C接入 |
 | [docs/selection-and-assignments.md](docs/selection-and-assignments.md) | 技术选型理由、候选参数与模块接口；保留历史文件名 | 选型或接口变化时；不再列个人工作清单 |
 | [docs/member-guide.md](docs/member-guide.md) | 日常协作、Git 分支/PR、冲突和借机交接 | 各阶段通用操作手册 |
 | [docs/experiment-plan.md](docs/experiment-plan.md) | E00–E06 正式对照、指标、同机配对和质量口径 | M1–M3；不是 M0 待办表 |

@@ -1,0 +1,58 @@
+{
+  "model_executed": false,
+  "runtime_contract_integrated": false,
+  "current_environment_verified": false,
+  "historical_nf4_loading_gate": "passed; 168 modules; not new E06 model evidence",
+  "comparisons": [
+    {
+      "reference": "performance_e00",
+      "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+      "configuration_matches": true,
+      "allowed_differences": [
+        "precision",
+        "batch_size"
+      ],
+      "capture_events": true
+    },
+    {
+      "reference": "performance_without_batching",
+      "run_id": "8a074bd84e7545779cf122c4df72bed4",
+      "configuration_matches": true,
+      "allowed_differences": [
+        "precision",
+        "batch_size"
+      ],
+      "capture_events": true
+    },
+    {
+      "reference": "performance_primary_without_quantization",
+      "run_id": "0f417212a633468f92191afb9ef38674",
+      "configuration_matches": true,
+      "allowed_differences": [
+        "precision",
+        "batch_size"
+      ],
+      "capture_events": true
+    },
+    {
+      "reference": "quality_fp16_project_reference",
+      "run_id": "3112b529a7104fe28505e4b22574ca70",
+      "configuration_matches": true,
+      "allowed_differences": [
+        "precision",
+        "batch_size"
+      ],
+      "capture_events": false
+    },
+    {
+      "reference": "quality_primary_without_batching",
+      "run_id": "7e6994bf4f004a3fa66099c748d1f390",
+      "configuration_matches": true,
+      "allowed_differences": [
+        "precision",
+        "batch_size"
+      ],
+      "capture_events": false
+    }
+  ]
+}
