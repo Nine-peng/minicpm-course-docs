@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-13T03:16:36.705235+00:00",
+  "ac": 1,
+  "gpu_samples": [
+    "0, 49, 136",
+    "0, 48, 135",
+    "0, 48, 135"
+  ],
+  "python": "D:\\Homework\\COA project\\.venv-m0\\Scripts\\python.exe",
+  "power_plan": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "psutil": "7.2.2"
+  }
+}
