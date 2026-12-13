@@ -1,5 +1,7 @@
 # 全项目分工与阶段总览
 
+2026-12-13最新进度：M3 E06两项正式运行、C联合报告/统计/图表及A最终技术审阅均完成，进入PR/main交付。见[M3评审](../meetings/M3-combination-review.md)；此前“等待C/尚未GPU”为历史。M4最终交付尚未开始，不要求重跑M1–M3。
+
 更新时间：2026-12-12。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
 
 当前阶段：**M0/M1/M2已完成并合入main；M3开发准备已启动，A配置草案、参考索引和量化门禁完成，尚未GPU运行**。M3分工与精简范围见[M3任务](m3-tasks.md)，A交付见[M3日志](../logs/M3-A-integration.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
@@ -57,7 +59,7 @@ M0 后还有四个阶段；M0 的短输入输出记录不替代 M1 基线或 M2/
 | M0 | 已通过；B/C 结论由 A 转述补记 | 2026-12-08（登记日期） | [评审记录](../meetings/M0-selection-review.md)；C 校验器接入 21/21 通过 |
 | M1 | 技术验收通过，代码与证据已合入main | 待填 | [E00证据](../logs/m1-e00/20261209/README.md)、[B审阅](../logs/m1-b-selftest-review/20261209/README.md)、[M1评审](../meetings/M1-baseline-review.md) |
 | M2 | E01/E02/E04/E05完成，核心PR #8与资料PR #10已合并、本地main已同步 | 2026-12-12（同步登记） | [M2评审](../meetings/M2-optimization-review.md)、[结果](m2-results-and-metrics.md) |
-| M3 | A开发准备完成，待B/C接入、冻结与实机实验 | 待填 | [M3任务](m3-tasks.md)、[A交付](../logs/M3-A-integration.md) |
+| M3 | 技术完成；最终报告、统计、图表经A通过，待PR/main交付 | 2026-12-13（技术验收） | [M3评审](../meetings/M3-combination-review.md)、[最终报告](m3-results-and-metrics.md) |
 | M4 | 未开始最终交付 | 待填 | 待填 |
 
 | 成员 | 实际任务 | 核心 commit/PR | 资料 commit/PR | 实验/报告位置 |

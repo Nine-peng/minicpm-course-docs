@@ -15,3 +15,6 @@ logs/m2-batch-experiments/** -text
 logs/m3-c-integration/**/source.patch -text
 logs/m3-c-integration/**/C-handoff.source.md -text
 logs/m3-e06/** -text
+logs/m3-c-report/** -text
+data/processed/m3/m3-e06-statistics.json -text
+figures/m3/*.svg -text
