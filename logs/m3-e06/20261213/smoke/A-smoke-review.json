@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "code_commit": "f5fa6eaf2ee9d145c706b4a795582ace7067e5f9",
+  "performance_batches": [
+    2,
+    1
+  ],
+  "quality_batches": [
+    2,
+    2
+  ],
+  "legal_quality_answers": 4,
+  "quality": {
+    "denominator": 4,
+    "correct": 1,
+    "accuracy": 0.25,
+    "failures": 0,
+    "invalid_outputs": 0,
+    "valid_wrong": 3,
+    "option_distribution": {
+      "A": 4,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    }
+  },
+  "performance_numbers_are_diagnostic_only": true
+}
