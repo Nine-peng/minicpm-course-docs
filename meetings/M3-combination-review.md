@@ -26,6 +26,6 @@
 
 ## Git交付与下一阶段
 
-核心分支 `test/m3-abc-integration`，实际执行头f5fa6ea；资料分支 `docs/m3-tasks`。本评审写入时M3尚未合入两个main；待发布PR后登记链接，不能把技术验收与Git合并混为一谈。合并不改写原始执行SHA。
+核心分支 `test/m3-abc-integration`，实际执行头f5fa6ea，收尾[核心PR #9](https://github.com/Nine-peng/MiniCPM/pull/9)已创建；资料分支 `docs/m3-tasks`，收尾[资料PR #11](https://github.com/Nine-peng/minicpm-course-docs/pull/11)已创建，包含C最终交付与A评审。两个PR尚未合并，两个main仍为M2完成版本；不能把技术验收与Git合并混为一谈。合并不改写原始执行SHA。
 
 B/C本阶段无需再修改或互相验收。后续进入M4：汇总报告PDF、PPT、方法章节、来源许可、实际贡献、复现说明及适合上游的PR材料；不默认增加模型实验。M3技术验收不等于M4最终课程交付完成。
