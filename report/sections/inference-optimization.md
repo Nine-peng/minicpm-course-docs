@@ -107,4 +107,4 @@ E06 = NF4 + cache on + batch=2 + 原顺序，是唯一新增的正式运行（�
 - 建议图 3：E05 padding 比例下降但吞吐持平的柱线组合图。
 - 答辩口径：先说测量边界（同步批调用、无 TTFT），再给对照数字，最后给适用场景；不把 cache off 说成更快，不把分桶说成加速。
 
-数据入口：[M2 结果](../docs/m2-results-and-metrics.md)、[M3 结果](../docs/m3-results-and-metrics.md)、[M2 归档](../logs/m2-first-batch/20261211/README.md)、[M3 归档](../logs/m3-e06/20261213)。
+数据入口：[M2 结果](../../docs/m2-results-and-metrics.md)、[M3 结果](../../docs/m3-results-and-metrics.md)、[M2 归档](../../logs/m2-first-batch/20261211/README.md)、[M3 归档](../../logs/m3-e06/20261213)。
