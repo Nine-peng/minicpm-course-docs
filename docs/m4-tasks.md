@@ -4,7 +4,7 @@
 
 本页说明谁做什么、交什么、按什么顺序完成。课程要求以[要求摘录](requirements.md)及教师最新通知为准；整体职责见[team-plan.md](team-plan.md)，历史结果直接引用[M2报告](m2-results-and-metrics.md)、[M3报告](m3-results-and-metrics.md)及[M3评审](../meetings/M3-combination-review.md)。不在此重复实验协议。
 
-当前进度（2026-12-13）：A三份章节已完成：[背景](../report/sections/system-background.md)、[量化](../report/sections/model-quantization.md)、[取舍](../report/sections/configuration-selection.md)；[贡献记录](contributions.md)、[上游状态](upstream-contribution.md)和核心README已整理。详见[M4 A日志](../logs/M4-A-writing.md)。B[推理章节](../report/sections/inference-optimization.md)已接收，[上游候选范围](upstream-contribution.md)已确定为1B批量推理文档小节。C最终整合及上游实际提交未完成，下面清单不要求A/B重复写已交章节。
+当前进度（2026-12-13）：A三份章节已完成：[背景](../report/sections/system-background.md)、[量化](../report/sections/model-quantization.md)、[取舍](../report/sections/configuration-selection.md)；[贡献记录](contributions.md)、[上游状态](upstream-contribution.md)和核心README已整理。详见[M4 A日志](../logs/M4-A-writing.md)。B[推理章节](../report/sections/inference-optimization.md)已接收，[上游候选范围](upstream-contribution.md)已确定为1B批量推理文档小节。B上游片段已接收，A已完成[补丁与一次短功能验证](../logs/upstream-batching/20261213/README.md)。C最终整合及上游实际提交未完成，下面清单不要求A/B重复写已交章节。
 
 ## 1. 起点与交付目标
 
@@ -95,7 +95,7 @@ M3核心[PR #9](https://github.com/Nine-peng/MiniCPM/pull/9)与资料[PR #11](ht
 
 - [x] M0–M3实现、实验与技术评审已完成，两个M3收尾PR已合并。
 - [x] A背景/量化/方案章节完成并提供C整合入口。
-- [x] B推理章节已接收；上游候选范围已审阅，具体小节及实际上游提交仍待完成。
+- [x] B推理章节已接收；上游小节及一次功能验证已完成，实际上游提交仍待完成。
 - [ ] C测量/结果章节完成，三方章节整合。
 - [ ] 最终报告PDF及可编辑来源齐全，PPT及制作来源齐全，导出可读。
 - [ ] 关键图表与结论可追溯；负结果、质量偏向、未测指标和未实施项如实说明。
