@@ -4,6 +4,8 @@
 
 本页说明谁做什么、交什么、按什么顺序完成。课程要求以[要求摘录](requirements.md)及教师最新通知为准；整体职责见[team-plan.md](team-plan.md)，历史结果直接引用[M2报告](m2-results-and-metrics.md)、[M3报告](m3-results-and-metrics.md)及[M3评审](../meetings/M3-combination-review.md)。不在此重复实验协议。
 
+当前进度（2026-12-13）：A三份章节已完成：[背景](../report/sections/system-background.md)、[量化](../report/sections/model-quantization.md)、[取舍](../report/sections/configuration-selection.md)；[贡献记录](contributions.md)、[上游状态](upstream-contribution.md)和核心README已整理。详见[M4 A日志](../logs/M4-A-writing.md)。B/C交付及最终整合未完成，下面总清单保持待办，不代表需要A重复写章节。
+
 ## 1. 起点与交付目标
 
 M3核心[PR #9](https://github.com/Nine-peng/MiniCPM/pull/9)与资料[PR #11](https://github.com/Nine-peng/minicpm-course-docs/pull/11)已确认合并：核心合并提交`d4bd4ade5e90e181946f18fa31cede8e7390aba4`，资料合并提交`e8ff838f443acf58868bc93d8e295a67178c85b4`。M3原始实际执行SHA仍是`f5fa6eaf2ee9d145c706b4a795582ace7067e5f9`，不得改写为合并提交。本页不另行声称所有成员本地已同步。
@@ -92,7 +94,8 @@ M3核心[PR #9](https://github.com/Nine-peng/MiniCPM/pull/9)与资料[PR #11](ht
 ## 8. M4完成清单
 
 - [x] M0–M3实现、实验与技术评审已完成，两个M3收尾PR已合并。
-- [ ] A量化/方案章节、B推理章节、C测量/结果章节完成并整合。
+- [x] A背景/量化/方案章节完成并提供C整合入口。
+- [ ] B推理章节、C测量/结果章节完成，三方章节整合。
 - [ ] 最终报告PDF及可编辑来源齐全，PPT及制作来源齐全，导出可读。
 - [ ] 关键图表与结论可追溯；负结果、质量偏向、未测指标和未实施项如实说明。
 - [ ] 复现文档更新到M3，旧任务不再被误当待办；命令、实际版本及新运行目录规则清楚。

@@ -1,12 +1,10 @@
 # 全项目分工与阶段总览
 
-2026-12-13最新进度：M3 E06两项正式运行、C联合报告/统计/图表及A最终技术审阅均完成，进入PR/main交付。见[M3评审](../meetings/M3-combination-review.md)；此前“等待C/尚未GPU”为历史。M4最终交付尚未开始，不要求重跑M1–M3。
+更新时间：2026-12-13。**M0–M3已完成并合入main，当前按[M4任务](m4-tasks.md)制作最终交付。** 本页维护整个项目职责和阶段；具体个人待办以对应阶段清单为准。
 
-更新时间：2026-12-12。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
+A背景/量化/取舍章节及贡献证据已整理，见[M4 A日志](../logs/M4-A-writing.md)。B交推理章节和上游候选，C整合报告/PPT及来源、复现、交付索引，A统一审阅。正式结果直接复用[M2](m2-results-and-metrics.md)与[M3](m3-results-and-metrics.md)，不重复GPU、旧测试或互审；独立环境复现仍暂缓。
 
-当前阶段：**M0/M1/M2已完成并合入main；M3开发准备已启动，A配置草案、参考索引和量化门禁完成，尚未GPU运行**。M3分工与精简范围见[M3任务](m3-tasks.md)，A交付见[M3日志](../logs/M3-A-integration.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
-
-当前按[M3任务清单](m3-tasks.md)执行。M1/M2实测作为历史同机参考复用，结果见[M2结果](m2-results-and-metrics.md)，不重复旧测试和正式实验。独立安装/另一成员独立复现仍暂缓。给B/C的文字见[M3交接消息](m3-handoff-messages.md)。
+技术选型见[技术选型](selection-and-assignments.md)，协作见[成员指南](member-guide.md)，实际贡献见[贡献记录](contributions.md)。历史阶段日志保留当时的等待状态，不作为当前新任务。上游PR及课程最终提交仍未完成。
 
 ## 1. 全项目职责
 
