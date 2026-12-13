@@ -1,0 +1,639 @@
+{
+  "performance": {
+    "run_id": "f67886454c034407b6219e54612c9929",
+    "candidate_metrics": {
+      "batch_tokens_per_s": {
+        "rounds": [
+          21.793933133544364,
+          21.91263086174643,
+          22.502041110903136,
+          22.303754287857057,
+          23.227160949675298
+        ],
+        "mean": 22.347904068745258,
+        "stdev": 0.5690225512576098
+      },
+      "including_preparation_tokens_per_s": {
+        "rounds": [
+          21.786639691262213,
+          21.90517621906104,
+          22.494561712647833,
+          22.29602642175489,
+          23.217873058378224
+        ],
+        "mean": 22.34005542062084,
+        "stdev": 0.5682788579618839
+      },
+      "prepare_ms": {
+        "rounds": [
+          93.20780000416562,
+          94.23910000623437,
+          89.66289999807486,
+          94.29739999904996,
+          104.50670000136597
+        ],
+        "mean": 95.18278000177816,
+        "stdev": 5.544806919275621
+      },
+      "call_wall_ms": {
+        "rounds": [
+          278426.10890002106,
+          276917.91269998066,
+          269664.4259999957,
+          272061.82070000796,
+          261245.87559999782
+        ],
+        "mean": 271663.22878000065,
+        "stdev": 6819.52318651439
+      },
+      "generated_tokens": {
+        "rounds": [
+          6068,
+          6068,
+          6068,
+          6068,
+          6068
+        ],
+        "mean": 6068,
+        "stdev": 0.0
+      },
+      "peak_rss_mib": {
+        "rounds": [
+          1807.46875,
+          1808.75,
+          1809.48046875,
+          1809.92578125,
+          1810.60546875
+        ],
+        "mean": 1809.24609375,
+        "stdev": 1.2010273668155291
+      },
+      "peak_cuda_allocated_mib": {
+        "rounds": [
+          1209.95458984375,
+          1209.95458984375,
+          1209.95458984375,
+          1209.95458984375,
+          1209.95458984375
+        ],
+        "mean": 1209.95458984375,
+        "stdev": 0.0
+      },
+      "peak_cuda_reserved_mib": {
+        "rounds": [
+          1290.0,
+          1290.0,
+          1290.0,
+          1290.0,
+          1290.0
+        ],
+        "mean": 1290.0,
+        "stdev": 0.0
+      },
+      "padding_ratio": {
+        "rounds": [
+          0.1739799846035412,
+          0.1739799846035412,
+          0.1739799846035412,
+          0.1739799846035412,
+          0.1739799846035412
+        ],
+        "mean": 0.1739799846035412,
+        "stdev": 0.0
+      }
+    },
+    "comparisons": [
+      {
+        "reference": "performance_primary_without_quantization",
+        "run_id": "0f417212a633468f92191afb9ef38674",
+        "changed_outputs": 375,
+        "batch_tokens_per_s_change_pct": -41.241291107935155,
+        "including_preparation_tokens_per_s_change_pct": -41.23575980510107,
+        "reference_metrics": {
+          "batch_tokens_per_s": {
+            "rounds": [
+              36.40668036298496,
+              37.54274699787955,
+              38.336201699866095,
+              39.14176813718024,
+              38.73934140246083
+            ],
+            "mean": 38.03334772007433,
+            "stdev": 1.0846058262037843
+          },
+          "including_preparation_tokens_per_s": {
+            "rounds": [
+              36.3920673663216,
+              37.525546705922544,
+              38.32055659593861,
+              39.12623211132372,
+              38.717655173827545
+            ],
+            "mean": 38.016411590666806,
+            "stdev": 1.0834425261020684
+          },
+          "prepare_ms": {
+            "rounds": [
+              67.21310000284575,
+              74.4020999991335,
+              64.89929999224842,
+              61.82069999340456,
+              88.11000001151115
+            ],
+            "mean": 71.28903999982867,
+            "stdev": 10.484838636986991
+          },
+          "call_wall_ms": {
+            "rounds": [
+              167386.86249998864,
+              162321.6329999559,
+              158962.01839999412,
+              155690.4628999473,
+              157307.78529995587
+            ],
+            "mean": 160333.75241996837,
+            "stdev": 4644.7900867763665
+          },
+          "generated_tokens": {
+            "rounds": [
+              6094,
+              6094,
+              6094,
+              6094,
+              6094
+            ],
+            "mean": 6094,
+            "stdev": 0.0
+          },
+          "peak_rss_mib": {
+            "rounds": [
+              1792.6875,
+              1793.796875,
+              1793.8671875,
+              1794.33984375,
+              1794.5546875
+            ],
+            "mean": 1793.84921875,
+            "stdev": 0.7230235553033093
+          },
+          "peak_cuda_allocated_mib": {
+            "rounds": [
+              2134.69091796875,
+              2134.69091796875,
+              2134.69091796875,
+              2134.69091796875,
+              2134.69091796875
+            ],
+            "mean": 2134.69091796875,
+            "stdev": 0.0
+          },
+          "peak_cuda_reserved_mib": {
+            "rounds": [
+              2188.0,
+              2188.0,
+              2188.0,
+              2188.0,
+              2188.0
+            ],
+            "mean": 2188.0,
+            "stdev": 0.0
+          },
+          "padding_ratio": {
+            "rounds": [
+              0.1739799846035412,
+              0.1739799846035412,
+              0.1739799846035412,
+              0.1739799846035412,
+              0.1739799846035412
+            ],
+            "mean": 0.1739799846035412,
+            "stdev": 0.0
+          }
+        }
+      },
+      {
+        "reference": "performance_without_batching",
+        "run_id": "8a074bd84e7545779cf122c4df72bed4",
+        "changed_outputs": 30,
+        "batch_tokens_per_s_change_pct": 56.3712953320674,
+        "including_preparation_tokens_per_s_change_pct": 56.31641670788756,
+        "reference_metrics": {
+          "batch_tokens_per_s": {
+            "rounds": [
+              14.14974866917745,
+              14.146864805303528,
+              14.270276639606116,
+              14.311551103706343,
+              14.579379801363677
+            ],
+            "mean": 14.291564203831422,
+            "stdev": 0.17659276354343623
+          },
+          "including_preparation_tokens_per_s": {
+            "rounds": [
+              14.149745216164485,
+              14.14686141639439,
+              14.270273352478343,
+              14.311546666211871,
+              14.579376345758785
+            ],
+            "mean": 14.291560599401574,
+            "stdev": 0.1765927165010661
+          },
+          "prepare_ms": {
+            "rounds": [
+              0.10459999612066895,
+              0.10269999620504677,
+              0.09790000331122428,
+              0.13139999646227807,
+              0.09859999408945441
+            ],
+            "mean": 0.1070399972377345,
+            "stdev": 0.013901186269113838
+          },
+          "call_wall_ms": {
+            "rounds": [
+              428629.5214000129,
+              428716.89830005926,
+              425009.28000001295,
+              423783.55470004317,
+              415998.4912000655
+            ],
+            "mean": 424427.54912003875,
+            "stdev": 5192.717122994928
+          },
+          "generated_tokens": {
+            "rounds": [
+              6065,
+              6065,
+              6065,
+              6065,
+              6065
+            ],
+            "mean": 6065,
+            "stdev": 0.0
+          },
+          "peak_rss_mib": {
+            "rounds": [
+              1864.0625,
+              1864.04296875,
+              1864.05078125,
+              1864.0546875,
+              1864.0625
+            ],
+            "mean": 1864.0546875,
+            "stdev": 0.008286407592029853
+          },
+          "peak_cuda_allocated_mib": {
+            "rounds": [
+              1215.572265625,
+              1215.572265625,
+              1215.572265625,
+              1215.572265625,
+              1215.572265625
+            ],
+            "mean": 1215.572265625,
+            "stdev": 0.0
+          },
+          "peak_cuda_reserved_mib": {
+            "rounds": [
+              1278.0,
+              1278.0,
+              1278.0,
+              1278.0,
+              1278.0
+            ],
+            "mean": 1278.0,
+            "stdev": 0.0
+          },
+          "padding_ratio": {
+            "rounds": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "stdev": 0.0
+          }
+        }
+      },
+      {
+        "reference": "performance_e00",
+        "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+        "changed_outputs": 375,
+        "batch_tokens_per_s_change_pct": 31.088030126321577,
+        "including_preparation_tokens_per_s_change_pct": null,
+        "reference_metrics": {
+          "batch_tokens_per_s": {
+            "rounds": [
+              17.03343992936059,
+              17.081078780194378,
+              16.989243084833667,
+              16.84036186377513,
+              17.295940012065845
+            ],
+            "mean": 17.048012734045923,
+            "stdev": 0.16533785170326692
+          },
+          "including_preparation_tokens_per_s": {
+            "rounds": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "mean": null,
+            "stdev": null
+          },
+          "prepare_ms": {
+            "rounds": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "mean": null,
+            "stdev": null
+          },
+          "call_wall_ms": {
+            "rounds": [
+              357766.84129996283,
+              356769.03539992054,
+              358697.5575998513,
+              361868.7085999409,
+              352337.02219993575
+            ],
+            "mean": 357487.83301992225,
+            "stdev": 3456.185474950287
+          },
+          "generated_tokens": {
+            "rounds": [
+              6094,
+              6094,
+              6094,
+              6094,
+              6094
+            ],
+            "mean": 6094,
+            "stdev": 0.0
+          },
+          "peak_rss_mib": {
+            "rounds": [
+              1860.2265625,
+              1860.2109375,
+              1860.22265625,
+              1860.25390625,
+              1860.27734375
+            ],
+            "mean": 1860.23828125,
+            "stdev": 0.026921970218926214
+          },
+          "peak_cuda_allocated_mib": {
+            "rounds": [
+              2144.9130859375,
+              2144.9130859375,
+              2144.9130859375,
+              2144.9130859375,
+              2144.9130859375
+            ],
+            "mean": 2144.9130859375,
+            "stdev": 0.0
+          },
+          "peak_cuda_reserved_mib": {
+            "rounds": [
+              2180.0,
+              2180.0,
+              2180.0,
+              2180.0,
+              2180.0
+            ],
+            "mean": 2180.0,
+            "stdev": 0.0
+          },
+          "padding_ratio": {
+            "rounds": [
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "mean": null,
+            "stdev": null
+          }
+        }
+      }
+    ],
+    "rounds": [
+      {
+        "repeat": 1,
+        "failures": 0,
+        "successes": 96,
+        "generated_tokens": 6068,
+        "prepare_ms": 93.20780000416562,
+        "call_wall_ms": 278426.10890002106,
+        "batch_tokens_per_s": 21.793933133544364,
+        "including_preparation_tokens_per_s": 21.786639691262213,
+        "padding_tokens": 3616,
+        "padding_ratio": 0.1739799846035412,
+        "peak_rss_mib": 1807.46875,
+        "peak_cuda_allocated_mib": 1209.95458984375,
+        "peak_cuda_reserved_mib": 1290.0
+      },
+      {
+        "repeat": 2,
+        "failures": 0,
+        "successes": 96,
+        "generated_tokens": 6068,
+        "prepare_ms": 94.23910000623437,
+        "call_wall_ms": 276917.91269998066,
+        "batch_tokens_per_s": 21.91263086174643,
+        "including_preparation_tokens_per_s": 21.90517621906104,
+        "padding_tokens": 3616,
+        "padding_ratio": 0.1739799846035412,
+        "peak_rss_mib": 1808.75,
+        "peak_cuda_allocated_mib": 1209.95458984375,
+        "peak_cuda_reserved_mib": 1290.0
+      },
+      {
+        "repeat": 3,
+        "failures": 0,
+        "successes": 96,
+        "generated_tokens": 6068,
+        "prepare_ms": 89.66289999807486,
+        "call_wall_ms": 269664.4259999957,
+        "batch_tokens_per_s": 22.502041110903136,
+        "including_preparation_tokens_per_s": 22.494561712647833,
+        "padding_tokens": 3616,
+        "padding_ratio": 0.1739799846035412,
+        "peak_rss_mib": 1809.48046875,
+        "peak_cuda_allocated_mib": 1209.95458984375,
+        "peak_cuda_reserved_mib": 1290.0
+      },
+      {
+        "repeat": 4,
+        "failures": 0,
+        "successes": 96,
+        "generated_tokens": 6068,
+        "prepare_ms": 94.29739999904996,
+        "call_wall_ms": 272061.82070000796,
+        "batch_tokens_per_s": 22.303754287857057,
+        "including_preparation_tokens_per_s": 22.29602642175489,
+        "padding_tokens": 3616,
+        "padding_ratio": 0.1739799846035412,
+        "peak_rss_mib": 1809.92578125,
+        "peak_cuda_allocated_mib": 1209.95458984375,
+        "peak_cuda_reserved_mib": 1290.0
+      },
+      {
+        "repeat": 5,
+        "failures": 0,
+        "successes": 96,
+        "generated_tokens": 6068,
+        "prepare_ms": 104.50670000136597,
+        "call_wall_ms": 261245.87559999782,
+        "batch_tokens_per_s": 23.227160949675298,
+        "including_preparation_tokens_per_s": 23.217873058378224,
+        "padding_tokens": 3616,
+        "padding_ratio": 0.1739799846035412,
+        "peak_rss_mib": 1810.60546875,
+        "peak_cuda_allocated_mib": 1209.95458984375,
+        "peak_cuda_reserved_mib": 1290.0
+      }
+    ],
+    "records_sha256": "f0cecb5d69d54c6de78e37d5d106cff9e8a8e4b8867e186fb2d2ef8e09b075d9"
+  },
+  "quality": {
+    "run_id": "5572c8a10088464693e19e41c0ea4740",
+    "candidate_metrics": {
+      "denominator": 520,
+      "correct": 127,
+      "accuracy": 0.24423076923076922,
+      "failures": 0,
+      "invalid_outputs": 0,
+      "valid_wrong": 393,
+      "option_distribution": {
+        "A": 497,
+        "B": 21,
+        "C": 0,
+        "D": 2
+      }
+    },
+    "comparisons": [
+      {
+        "reference": "quality_primary_without_batching",
+        "run_id": "7e6994bf4f004a3fa66099c748d1f390",
+        "changed_outputs": 1,
+        "accuracy_delta_pp": 0.0,
+        "changed_requests": [
+          "ceval-teacher_qualification-219"
+        ],
+        "reference_options": {
+          "A": 498,
+          "B": 20,
+          "C": 0,
+          "D": 2
+        },
+        "reference_metrics": {
+          "denominator": 520,
+          "correct": 127,
+          "accuracy": 0.24423076923076922,
+          "failures": 0,
+          "invalid_outputs": 0,
+          "valid_wrong": 393,
+          "option_distribution": {
+            "A": 498,
+            "B": 20,
+            "C": 0,
+            "D": 2
+          }
+        }
+      },
+      {
+        "reference": "quality_fp16_project_reference",
+        "run_id": "3112b529a7104fe28505e4b22574ca70",
+        "changed_outputs": 41,
+        "accuracy_delta_pp": -1.1538461538461524,
+        "changed_requests": [
+          "ceval-accountant-420",
+          "ceval-advanced_mathematics-77",
+          "ceval-advanced_mathematics-129",
+          "ceval-basic_medicine-43",
+          "ceval-business_administration-225",
+          "ceval-business_administration-285",
+          "ceval-chinese_language_and_literature-52",
+          "ceval-chinese_language_and_literature-156",
+          "ceval-chinese_language_and_literature-177",
+          "ceval-college_economics-323",
+          "ceval-college_physics-26",
+          "ceval-college_programming-119",
+          "ceval-computer_architecture-86",
+          "ceval-computer_architecture-144",
+          "ceval-computer_architecture-164",
+          "ceval-computer_network-25",
+          "ceval-computer_network-76",
+          "ceval-computer_network-111",
+          "ceval-computer_network-145",
+          "ceval-discrete_mathematics-38",
+          "ceval-electrical_engineer-84",
+          "ceval-environmental_impact_assessment_engineer-126",
+          "ceval-fire_engineer-98",
+          "ceval-metrology_engineer-10",
+          "ceval-metrology_engineer-54",
+          "ceval-metrology_engineer-142",
+          "ceval-middle_school_mathematics-44",
+          "ceval-modern_chinese_history-116",
+          "ceval-operating_system-8",
+          "ceval-operating_system-44",
+          "ceval-operating_system-98",
+          "ceval-operating_system-116",
+          "ceval-operating_system-170",
+          "ceval-professional_tour_guide-146",
+          "ceval-sports_science-9",
+          "ceval-tax_accountant-376",
+          "ceval-teacher_qualification-59",
+          "ceval-teacher_qualification-219",
+          "ceval-urban_and_rural_planner-146",
+          "ceval-urban_and_rural_planner-229",
+          "ceval-veterinary_medicine-115"
+        ],
+        "reference_options": {
+          "A": 487,
+          "B": 14,
+          "C": 14,
+          "D": 5
+        },
+        "reference_metrics": {
+          "denominator": 520,
+          "correct": 133,
+          "incorrect": 387,
+          "invalid_outputs": 0,
+          "failures": 0,
+          "accuracy": 0.25576923076923075
+        }
+      }
+    ],
+    "rounds": [
+      {
+        "repeat": 1,
+        "failures": 0,
+        "successes": 520,
+        "generated_tokens": 520,
+        "prepare_ms": 328.70269999693846,
+        "call_wall_ms": 28975.486800074577,
+        "batch_tokens_per_s": 17.946204099620566,
+        "including_preparation_tokens_per_s": 17.744902994117307,
+        "padding_tokens": 7709,
+        "padding_ratio": 0.12643923240938165,
+        "peak_rss_mib": 1902.60546875,
+        "peak_cuda_allocated_mib": 1188.505859375,
+        "peak_cuda_reserved_mib": 1246.0
+      }
+    ],
+    "records_sha256": "7ed665a8c48962a480d8e9983aeff0ea656567d5fd76ed7fd9f694d00598c035"
+  }
+}

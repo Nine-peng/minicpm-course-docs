@@ -1,0 +1,12 @@
+{
+  "compare_e06.json": "6b8b6b5439674700e48cbec3d0473bf550316f6300d7776073c220252ad0fd8b",
+  "compare_e06.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "comparison-exit.json": "81868a6e94ffc0178bf833deb1c9013d9fab4ee95ddb876a5e8ec4f1d26376d2",
+  "config.json": "1c77b5e4d4bb7ebdc9c201853cd83c80b847587a377a91c1b5081be0857b17c8",
+  "console.log": "db595ffebf65605a04d7ece9147d57292cc262cdeb184dd89087bde95f83ba1f",
+  "environment-before.json": "4289b914b719b679be879cd3c97f38297d04ad623144e2d6cfa7542a30c29207",
+  "exit-code.json": "07126f8a8e02f514cfb77a374545aa8a7a4aa6a246af099cb8acfb01c2ed44e3",
+  "inputs.jsonl": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5",
+  "records.jsonl": "7ed665a8c48962a480d8e9983aeff0ea656567d5fd76ed7fd9f694d00598c035",
+  "summary.json": "3c99edb5f7e6b67b420385c99c95881e5c1c51842da8e87eadb670a43d1a6dba"
+}

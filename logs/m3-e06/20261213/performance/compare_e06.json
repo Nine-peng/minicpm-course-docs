@@ -1,0 +1,618 @@
+{
+  "run_id": "f67886454c034407b6219e54612c9929",
+  "config": {
+    "phase": "M3",
+    "experiment_id": "E06",
+    "purpose": "performance",
+    "status": "frozen",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "nf4",
+    "device": "cuda:0",
+    "use_cache": true,
+    "batch_size": 2,
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "inputs.jsonl",
+    "prompts_sha256": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+    "source_id": "Salesforce/wikitext",
+    "source_version": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "license": "CC-BY-SA-3.0 / GFDL",
+    "preprocessing": "Filter non-empty natural text with length >=200 characters and exclude heading lines; select floor((i+0.5)*N/96) from ordered candidates.; fixed chat template, non-thinking, no truncation",
+    "environment_notes": "local-laptop-01; unchanged .venv-m0; AC connected at preparation; background GPU load observed. Formal run requires new idle and power check saved in environment-before.json. No claim that preparation snapshot establishes formal conditions.",
+    "code_commit": "f5fa6eaf2ee9d145c706b4a795582ace7067e5f9",
+    "warmup_runs": 2,
+    "repeat_runs": 5,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": [],
+    "capture_events": true,
+    "event_mode": "auto",
+    "expected_samples": 96,
+    "accepted_metrics": [
+      "call_wall_ms",
+      "batch_tokens_per_s",
+      "peak_rss_mib",
+      "peak_cuda_allocated_mib",
+      "peak_cuda_reserved_mib"
+    ],
+    "token_metrics_status": "diagnostic events only; formal token metrics left null under accepted M1 limits",
+    "experiment_variable": "quantization_and_batching",
+    "baseline_run_id": "0f417212a633468f92191afb9ef38674",
+    "baseline_code_commit": "9c832a0412c2271a5b7bded02180be7409e3ef3d",
+    "baseline_records_sha256": "6e744e4257351ecc5f9f11197e66b064f233b1639496f05f776ab6242608ee74",
+    "order": "original",
+    "expected_quantization": {
+      "load_in_8bit": false,
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": false,
+      "bnb_4bit_quant_storage": "uint8"
+    },
+    "run_scope": "formal"
+  },
+  "config_sha256": "ccad8deb1f96d20fcfc20b5223cf8f3982c7b7f398368cce5579c21bccf52a76",
+  "synthetic": false,
+  "status": "ok",
+  "failures": 0,
+  "rounds": [
+    {
+      "repeat": 1,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6068,
+      "prepare_ms": 93.20780000416562,
+      "call_wall_ms": 278426.10890002106,
+      "batch_tokens_per_s": 21.793933133544364,
+      "including_preparation_tokens_per_s": 21.786639691262213,
+      "padding_tokens": 3616,
+      "padding_ratio": 0.1739799846035412,
+      "peak_rss_mib": 1807.46875,
+      "peak_cuda_allocated_mib": 1209.95458984375,
+      "peak_cuda_reserved_mib": 1290.0
+    },
+    {
+      "repeat": 2,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6068,
+      "prepare_ms": 94.23910000623437,
+      "call_wall_ms": 276917.91269998066,
+      "batch_tokens_per_s": 21.91263086174643,
+      "including_preparation_tokens_per_s": 21.90517621906104,
+      "padding_tokens": 3616,
+      "padding_ratio": 0.1739799846035412,
+      "peak_rss_mib": 1808.75,
+      "peak_cuda_allocated_mib": 1209.95458984375,
+      "peak_cuda_reserved_mib": 1290.0
+    },
+    {
+      "repeat": 3,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6068,
+      "prepare_ms": 89.66289999807486,
+      "call_wall_ms": 269664.4259999957,
+      "batch_tokens_per_s": 22.502041110903136,
+      "including_preparation_tokens_per_s": 22.494561712647833,
+      "padding_tokens": 3616,
+      "padding_ratio": 0.1739799846035412,
+      "peak_rss_mib": 1809.48046875,
+      "peak_cuda_allocated_mib": 1209.95458984375,
+      "peak_cuda_reserved_mib": 1290.0
+    },
+    {
+      "repeat": 4,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6068,
+      "prepare_ms": 94.29739999904996,
+      "call_wall_ms": 272061.82070000796,
+      "batch_tokens_per_s": 22.303754287857057,
+      "including_preparation_tokens_per_s": 22.29602642175489,
+      "padding_tokens": 3616,
+      "padding_ratio": 0.1739799846035412,
+      "peak_rss_mib": 1809.92578125,
+      "peak_cuda_allocated_mib": 1209.95458984375,
+      "peak_cuda_reserved_mib": 1290.0
+    },
+    {
+      "repeat": 5,
+      "failures": 0,
+      "successes": 96,
+      "generated_tokens": 6068,
+      "prepare_ms": 104.50670000136597,
+      "call_wall_ms": 261245.87559999782,
+      "batch_tokens_per_s": 23.227160949675298,
+      "including_preparation_tokens_per_s": 23.217873058378224,
+      "padding_tokens": 3616,
+      "padding_ratio": 0.1739799846035412,
+      "peak_rss_mib": 1810.60546875,
+      "peak_cuda_allocated_mib": 1209.95458984375,
+      "peak_cuda_reserved_mib": 1290.0
+    }
+  ],
+  "statistics": {
+    "call_wall_ms": {
+      "n": 5,
+      "mean": 271663.22878000065,
+      "stdev": 6819.52318651439
+    },
+    "prepare_ms": {
+      "n": 5,
+      "mean": 95.18278000177816,
+      "stdev": 5.544806919275621
+    },
+    "batch_tokens_per_s": {
+      "n": 5,
+      "mean": 22.347904068745258,
+      "stdev": 0.5690225512576098
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 5,
+      "mean": 22.34005542062084,
+      "stdev": 0.5682788579618839
+    },
+    "generated_tokens": {
+      "n": 5,
+      "mean": 6068,
+      "stdev": 0.0
+    },
+    "padding_ratio": {
+      "n": 5,
+      "mean": 0.1739799846035412,
+      "stdev": 0.0
+    },
+    "peak_rss_mib": {
+      "n": 5,
+      "mean": 1809.24609375,
+      "stdev": 1.2010273668155291
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 5,
+      "mean": 1209.95458984375,
+      "stdev": 0.0
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 5,
+      "mean": 1290.0,
+      "stdev": 0.0
+    }
+  },
+  "quality": null,
+  "comparisons": [
+    {
+      "reference": "performance_primary_without_quantization",
+      "run_id": "0f417212a633468f92191afb9ef38674",
+      "changed_outputs": 375,
+      "batch_tokens_per_s_change_pct": -41.241291107935155,
+      "including_preparation_tokens_per_s_change_pct": -41.23575980510107,
+      "reference_metrics": {
+        "batch_tokens_per_s": {
+          "rounds": [
+            36.40668036298496,
+            37.54274699787955,
+            38.336201699866095,
+            39.14176813718024,
+            38.73934140246083
+          ],
+          "mean": 38.03334772007433,
+          "stdev": 1.0846058262037843
+        },
+        "including_preparation_tokens_per_s": {
+          "rounds": [
+            36.3920673663216,
+            37.525546705922544,
+            38.32055659593861,
+            39.12623211132372,
+            38.717655173827545
+          ],
+          "mean": 38.016411590666806,
+          "stdev": 1.0834425261020684
+        },
+        "prepare_ms": {
+          "rounds": [
+            67.21310000284575,
+            74.4020999991335,
+            64.89929999224842,
+            61.82069999340456,
+            88.11000001151115
+          ],
+          "mean": 71.28903999982867,
+          "stdev": 10.484838636986991
+        },
+        "call_wall_ms": {
+          "rounds": [
+            167386.86249998864,
+            162321.6329999559,
+            158962.01839999412,
+            155690.4628999473,
+            157307.78529995587
+          ],
+          "mean": 160333.75241996837,
+          "stdev": 4644.7900867763665
+        },
+        "generated_tokens": {
+          "rounds": [
+            6094,
+            6094,
+            6094,
+            6094,
+            6094
+          ],
+          "mean": 6094,
+          "stdev": 0.0
+        },
+        "peak_rss_mib": {
+          "rounds": [
+            1792.6875,
+            1793.796875,
+            1793.8671875,
+            1794.33984375,
+            1794.5546875
+          ],
+          "mean": 1793.84921875,
+          "stdev": 0.7230235553033093
+        },
+        "peak_cuda_allocated_mib": {
+          "rounds": [
+            2134.69091796875,
+            2134.69091796875,
+            2134.69091796875,
+            2134.69091796875,
+            2134.69091796875
+          ],
+          "mean": 2134.69091796875,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "rounds": [
+            2188.0,
+            2188.0,
+            2188.0,
+            2188.0,
+            2188.0
+          ],
+          "mean": 2188.0,
+          "stdev": 0.0
+        },
+        "padding_ratio": {
+          "rounds": [
+            0.1739799846035412,
+            0.1739799846035412,
+            0.1739799846035412,
+            0.1739799846035412,
+            0.1739799846035412
+          ],
+          "mean": 0.1739799846035412,
+          "stdev": 0.0
+        }
+      }
+    },
+    {
+      "reference": "performance_without_batching",
+      "run_id": "8a074bd84e7545779cf122c4df72bed4",
+      "changed_outputs": 30,
+      "batch_tokens_per_s_change_pct": 56.3712953320674,
+      "including_preparation_tokens_per_s_change_pct": 56.31641670788756,
+      "reference_metrics": {
+        "batch_tokens_per_s": {
+          "rounds": [
+            14.14974866917745,
+            14.146864805303528,
+            14.270276639606116,
+            14.311551103706343,
+            14.579379801363677
+          ],
+          "mean": 14.291564203831422,
+          "stdev": 0.17659276354343623
+        },
+        "including_preparation_tokens_per_s": {
+          "rounds": [
+            14.149745216164485,
+            14.14686141639439,
+            14.270273352478343,
+            14.311546666211871,
+            14.579376345758785
+          ],
+          "mean": 14.291560599401574,
+          "stdev": 0.1765927165010661
+        },
+        "prepare_ms": {
+          "rounds": [
+            0.10459999612066895,
+            0.10269999620504677,
+            0.09790000331122428,
+            0.13139999646227807,
+            0.09859999408945441
+          ],
+          "mean": 0.1070399972377345,
+          "stdev": 0.013901186269113838
+        },
+        "call_wall_ms": {
+          "rounds": [
+            428629.5214000129,
+            428716.89830005926,
+            425009.28000001295,
+            423783.55470004317,
+            415998.4912000655
+          ],
+          "mean": 424427.54912003875,
+          "stdev": 5192.717122994928
+        },
+        "generated_tokens": {
+          "rounds": [
+            6065,
+            6065,
+            6065,
+            6065,
+            6065
+          ],
+          "mean": 6065,
+          "stdev": 0.0
+        },
+        "peak_rss_mib": {
+          "rounds": [
+            1864.0625,
+            1864.04296875,
+            1864.05078125,
+            1864.0546875,
+            1864.0625
+          ],
+          "mean": 1864.0546875,
+          "stdev": 0.008286407592029853
+        },
+        "peak_cuda_allocated_mib": {
+          "rounds": [
+            1215.572265625,
+            1215.572265625,
+            1215.572265625,
+            1215.572265625,
+            1215.572265625
+          ],
+          "mean": 1215.572265625,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "rounds": [
+            1278.0,
+            1278.0,
+            1278.0,
+            1278.0,
+            1278.0
+          ],
+          "mean": 1278.0,
+          "stdev": 0.0
+        },
+        "padding_ratio": {
+          "rounds": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "stdev": 0.0
+        }
+      }
+    },
+    {
+      "reference": "performance_e00",
+      "run_id": "87b8c48aa1c64bd38db2787d44bfaa70",
+      "changed_outputs": 375,
+      "batch_tokens_per_s_change_pct": 31.088030126321577,
+      "including_preparation_tokens_per_s_change_pct": null,
+      "reference_metrics": {
+        "batch_tokens_per_s": {
+          "rounds": [
+            17.03343992936059,
+            17.081078780194378,
+            16.989243084833667,
+            16.84036186377513,
+            17.295940012065845
+          ],
+          "mean": 17.048012734045923,
+          "stdev": 0.16533785170326692
+        },
+        "including_preparation_tokens_per_s": {
+          "rounds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "mean": null,
+          "stdev": null
+        },
+        "prepare_ms": {
+          "rounds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "mean": null,
+          "stdev": null
+        },
+        "call_wall_ms": {
+          "rounds": [
+            357766.84129996283,
+            356769.03539992054,
+            358697.5575998513,
+            361868.7085999409,
+            352337.02219993575
+          ],
+          "mean": 357487.83301992225,
+          "stdev": 3456.185474950287
+        },
+        "generated_tokens": {
+          "rounds": [
+            6094,
+            6094,
+            6094,
+            6094,
+            6094
+          ],
+          "mean": 6094,
+          "stdev": 0.0
+        },
+        "peak_rss_mib": {
+          "rounds": [
+            1860.2265625,
+            1860.2109375,
+            1860.22265625,
+            1860.25390625,
+            1860.27734375
+          ],
+          "mean": 1860.23828125,
+          "stdev": 0.026921970218926214
+        },
+        "peak_cuda_allocated_mib": {
+          "rounds": [
+            2144.9130859375,
+            2144.9130859375,
+            2144.9130859375,
+            2144.9130859375,
+            2144.9130859375
+          ],
+          "mean": 2144.9130859375,
+          "stdev": 0.0
+        },
+        "peak_cuda_reserved_mib": {
+          "rounds": [
+            2180.0,
+            2180.0,
+            2180.0,
+            2180.0,
+            2180.0
+          ],
+          "mean": 2180.0,
+          "stdev": 0.0
+        },
+        "padding_ratio": {
+          "rounds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "mean": null,
+          "stdev": null
+        }
+      }
+    }
+  ],
+  "candidate_metrics": {
+    "batch_tokens_per_s": {
+      "rounds": [
+        21.793933133544364,
+        21.91263086174643,
+        22.502041110903136,
+        22.303754287857057,
+        23.227160949675298
+      ],
+      "mean": 22.347904068745258,
+      "stdev": 0.5690225512576098
+    },
+    "including_preparation_tokens_per_s": {
+      "rounds": [
+        21.786639691262213,
+        21.90517621906104,
+        22.494561712647833,
+        22.29602642175489,
+        23.217873058378224
+      ],
+      "mean": 22.34005542062084,
+      "stdev": 0.5682788579618839
+    },
+    "prepare_ms": {
+      "rounds": [
+        93.20780000416562,
+        94.23910000623437,
+        89.66289999807486,
+        94.29739999904996,
+        104.50670000136597
+      ],
+      "mean": 95.18278000177816,
+      "stdev": 5.544806919275621
+    },
+    "call_wall_ms": {
+      "rounds": [
+        278426.10890002106,
+        276917.91269998066,
+        269664.4259999957,
+        272061.82070000796,
+        261245.87559999782
+      ],
+      "mean": 271663.22878000065,
+      "stdev": 6819.52318651439
+    },
+    "generated_tokens": {
+      "rounds": [
+        6068,
+        6068,
+        6068,
+        6068,
+        6068
+      ],
+      "mean": 6068,
+      "stdev": 0.0
+    },
+    "peak_rss_mib": {
+      "rounds": [
+        1807.46875,
+        1808.75,
+        1809.48046875,
+        1809.92578125,
+        1810.60546875
+      ],
+      "mean": 1809.24609375,
+      "stdev": 1.2010273668155291
+    },
+    "peak_cuda_allocated_mib": {
+      "rounds": [
+        1209.95458984375,
+        1209.95458984375,
+        1209.95458984375,
+        1209.95458984375,
+        1209.95458984375
+      ],
+      "mean": 1209.95458984375,
+      "stdev": 0.0
+    },
+    "peak_cuda_reserved_mib": {
+      "rounds": [
+        1290.0,
+        1290.0,
+        1290.0,
+        1290.0,
+        1290.0
+      ],
+      "mean": 1290.0,
+      "stdev": 0.0
+    },
+    "padding_ratio": {
+      "rounds": [
+        0.1739799846035412,
+        0.1739799846035412,
+        0.1739799846035412,
+        0.1739799846035412,
+        0.1739799846035412
+      ],
+      "mean": 0.1739799846035412,
+      "stdev": 0.0
+    }
+  }
+}

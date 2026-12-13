@@ -1,0 +1,21 @@
+{
+  "formal-readiness.json": "5bfb2276502cc99b0d2755ea914d6880884bf0dbb40ef8c13276e51f16218679",
+  "references.json": "d954b813a80b081835230228af6b9197a7b5fd06a73816a2eef8bf5b7bcd7fbf",
+  "performance/config.json": "ccad8deb1f96d20fcfc20b5223cf8f3982c7b7f398368cce5579c21bccf52a76",
+  "performance/inputs.jsonl": "4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f",
+  "quality/config.json": "1c77b5e4d4bb7ebdc9c201853cd83c80b847587a377a91c1b5081be0857b17c8",
+  "quality/inputs.jsonl": "57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5",
+  "smoke/A-smoke-review.json": "910fd8dea74e9ce9e219d44be7aa04ccff010ab59f9b4b42e22e3c4047492bf1",
+  "smoke/performance.console.log": "fdb5bc897fc94551927d462e743bab25c04916e19e9b83555cc4cada9ea0b32c",
+  "smoke/performance.exit.json": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce",
+  "smoke/performance.inputs.jsonl": "c367d1e8b2f3f1aad6067f0ee49ecbfb1fd5308a416de5822b1a2303f6e9c6e9",
+  "smoke/performance.json": "1ab3a95d6ed3f30783fe2a1649f2e83008c63ff70c16ba36235507470e65e2f3",
+  "smoke/performance.records.jsonl": "355390bf4710d23681f4e724216fd3b9f78e7255014587e185f69de049cc5519",
+  "smoke/performance.summary.json": "fa2825f2e3c3b616a0e20d93dd999b19aa997dd8d2ecc9bd627d0638138cd34f",
+  "smoke/quality.console.log": "355a136c91f2624543d7c3c0299da25159857af94969f8a1914e8757f1eb1dab",
+  "smoke/quality.exit.json": "302c5fcf0227d427ee240abdbd2a948557ea7ab09699f9c3bdeb0f98b67375ce",
+  "smoke/quality.inputs.jsonl": "740077881320c85e5c8c79646128cfe0a889f7e07aeeaffe176c51dd4f220c44",
+  "smoke/quality.json": "096124acc739080954a8d6608c5f51804c4c52e9ef3e30c93c0f6216c031f309",
+  "smoke/quality.records.jsonl": "3391e3c3401cf7e06293a64b100de25663222700a60fb8b491a2d0cb9821546d",
+  "smoke/quality.summary.json": "d3133d477d69f5125b72ab09fa3399a603fd0699c6c9395804b5500e6dbd6271"
+}

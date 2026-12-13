@@ -1,0 +1,131 @@
+{
+  "run_id": "870ead93b36e49e5ab98fa9a78d268c0",
+  "config": {
+    "phase": "M3",
+    "experiment_id": "E06",
+    "purpose": "performance",
+    "status": "frozen",
+    "machine_id": "local-laptop-01",
+    "model_id": "openbmb/MiniCPM5-1B",
+    "model_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "tokenizer_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+    "precision": "nf4",
+    "device": "cuda:0",
+    "use_cache": true,
+    "batch_size": 2,
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "enable_thinking": false,
+    "seed": 42,
+    "prompts_path": "performance.inputs.jsonl",
+    "prompts_sha256": "c367d1e8b2f3f1aad6067f0ee49ecbfb1fd5308a416de5822b1a2303f6e9c6e9",
+    "source_id": "Salesforce/wikitext",
+    "source_version": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "license": "CC-BY-SA-3.0 / GFDL",
+    "preprocessing": "Filter non-empty natural text with length >=200 characters and exclude heading lines; select floor((i+0.5)*N/96) from ordered candidates.; fixed chat template, non-thinking, no truncation",
+    "environment_notes": "local-laptop-01; unchanged .venv-m0; AC connected at preparation; background GPU load observed. Formal run requires new idle and power check saved in environment-before.json. No claim that preparation snapshot establishes formal conditions.",
+    "code_commit": "f5fa6eaf2ee9d145c706b4a795582ace7067e5f9",
+    "warmup_runs": 0,
+    "repeat_runs": 1,
+    "repeat_unit": "full_dataset",
+    "timing_boundary": "synchronized_b_call",
+    "truncation": "none",
+    "torch_threads": 1,
+    "rss_sampling_interval_ms": 10,
+    "pending_agreement": [],
+    "capture_events": true,
+    "event_mode": "auto",
+    "expected_samples": 3,
+    "accepted_metrics": [
+      "call_wall_ms",
+      "batch_tokens_per_s",
+      "peak_rss_mib",
+      "peak_cuda_allocated_mib",
+      "peak_cuda_reserved_mib"
+    ],
+    "token_metrics_status": "diagnostic events only; formal token metrics left null under accepted M1 limits",
+    "experiment_variable": "quantization_and_batching",
+    "baseline_run_id": "0f417212a633468f92191afb9ef38674",
+    "baseline_code_commit": "9c832a0412c2271a5b7bded02180be7409e3ef3d",
+    "baseline_records_sha256": "6e744e4257351ecc5f9f11197e66b064f233b1639496f05f776ab6242608ee74",
+    "order": "original",
+    "expected_quantization": {
+      "load_in_8bit": false,
+      "load_in_4bit": true,
+      "bnb_4bit_quant_type": "nf4",
+      "bnb_4bit_compute_dtype": "float16",
+      "bnb_4bit_use_double_quant": false,
+      "bnb_4bit_quant_storage": "uint8"
+    },
+    "run_scope": "smoke"
+  },
+  "config_sha256": "1ab3a95d6ed3f30783fe2a1649f2e83008c63ff70c16ba36235507470e65e2f3",
+  "synthetic": false,
+  "status": "ok",
+  "failures": 0,
+  "rounds": [
+    {
+      "repeat": 1,
+      "failures": 0,
+      "successes": 3,
+      "generated_tokens": 178,
+      "prepare_ms": 108.00250000465894,
+      "call_wall_ms": 18331.007300002966,
+      "batch_tokens_per_s": 9.710322901893733,
+      "including_preparation_tokens_per_s": 9.653446791916473,
+      "padding_tokens": 37,
+      "padding_ratio": 0.07822410147991543,
+      "peak_rss_mib": 1868.5703125,
+      "peak_cuda_allocated_mib": 1173.74609375,
+      "peak_cuda_reserved_mib": 1234.0
+    }
+  ],
+  "statistics": {
+    "call_wall_ms": {
+      "n": 1,
+      "mean": 18331.007300002966,
+      "stdev": null
+    },
+    "prepare_ms": {
+      "n": 1,
+      "mean": 108.00250000465894,
+      "stdev": null
+    },
+    "batch_tokens_per_s": {
+      "n": 1,
+      "mean": 9.710322901893733,
+      "stdev": null
+    },
+    "including_preparation_tokens_per_s": {
+      "n": 1,
+      "mean": 9.653446791916473,
+      "stdev": null
+    },
+    "generated_tokens": {
+      "n": 1,
+      "mean": 178,
+      "stdev": null
+    },
+    "padding_ratio": {
+      "n": 1,
+      "mean": 0.07822410147991543,
+      "stdev": null
+    },
+    "peak_rss_mib": {
+      "n": 1,
+      "mean": 1868.5703125,
+      "stdev": null
+    },
+    "peak_cuda_allocated_mib": {
+      "n": 1,
+      "mean": 1173.74609375,
+      "stdev": null
+    },
+    "peak_cuda_reserved_mib": {
+      "n": 1,
+      "mean": 1234.0,
+      "stdev": null
+    }
+  },
+  "quality": null
+}

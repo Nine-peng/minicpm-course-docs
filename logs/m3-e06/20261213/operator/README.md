@@ -1,0 +1,1 @@
+Archived operator scripts for provenance only. Do not run from this archive: paths refer to the original workspace. Use the frozen configs with course.scripts.run_experiment for a separately authorized new run; never overwrite or replay existing records.

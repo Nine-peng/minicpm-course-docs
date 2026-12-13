@@ -1,0 +1,453 @@
+From 8e9591ad71a5c10287c3843b69f978c6ff4cb708 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Sun, 13 Dec 2026 09:17:01 +0800
+Subject: [PATCH] Integrate M3 E06 measurement and indexed comparisons
+
+---
+ .../m3-e06-nf4-batch2.performance.json        |   4 +-
+ course/configs/m3-e06-nf4-batch2.quality.json |   9 +-
+ course/scripts/compare_e06.py                 | 101 ++++++++++++++++++
+ course/scripts/prepare_e06_smoke.py           |  35 ++++++
+ course/src/measurement/contract.py            |   5 +-
+ course/src/measurement/m2.py                  |  35 ++++--
+ course/src/measurement/records.py             |   4 +-
+ course/src/measurement/runner.py              |   8 +-
+ course/tests/test_e06_measurement.py          |  64 +++++++++++
+ 9 files changed, 245 insertions(+), 20 deletions(-)
+ create mode 100644 course/scripts/compare_e06.py
+ create mode 100644 course/scripts/prepare_e06_smoke.py
+ create mode 100644 course/tests/test_e06_measurement.py
+
+diff --git a/course/configs/m3-e06-nf4-batch2.performance.json b/course/configs/m3-e06-nf4-batch2.performance.json
+index 4ecc5c8..99f6496 100644
+--- a/course/configs/m3-e06-nf4-batch2.performance.json
++++ b/course/configs/m3-e06-nf4-batch2.performance.json
+@@ -31,7 +31,6 @@
+   "torch_threads": 1,
+   "rss_sampling_interval_ms": 10,
+   "pending_agreement": [
+-    "C integrates M3/E06 contract and calls validate_e06_loading",
+     "A reviews B/C changes, actual environment and freezes execution commit",
+     "One new combination validation before formal runs"
+   ],
+@@ -58,5 +57,6 @@
+     "bnb_4bit_compute_dtype": "float16",
+     "bnb_4bit_use_double_quant": false,
+     "bnb_4bit_quant_storage": "uint8"
+-  }
++  },
++  "run_scope": "formal"
+ }
+diff --git a/course/configs/m3-e06-nf4-batch2.quality.json b/course/configs/m3-e06-nf4-batch2.quality.json
+index 601592f..a051185 100644
+--- a/course/configs/m3-e06-nf4-batch2.quality.json
++++ b/course/configs/m3-e06-nf4-batch2.quality.json
+@@ -31,7 +31,6 @@
+   "torch_threads": 1,
+   "rss_sampling_interval_ms": 10,
+   "pending_agreement": [
+-    "C integrates M3/E06 contract and calls validate_e06_loading",
+     "A reviews B/C changes, actual environment and freezes execution commit",
+     "One new combination validation before formal runs"
+   ],
+@@ -52,5 +51,11 @@
+   "baseline_run_id": "7e6994bf4f004a3fa66099c748d1f390",
+   "baseline_code_commit": "861b625f42270c82cd1b99696a46f5b81782750b",
+   "baseline_records_sha256": "20e93b81f99a98ff0c5c405e9d26390be4a5c70651a180696374e5389f3ad631",
+-  "order": "original"
++  "order": "original",
++  "run_scope": "formal",
++  "quality_acceptance": {
++    "min_correct": 123,
++    "max_invalid": 0,
++    "max_failures": 0
++  }
+ }
+diff --git a/course/scripts/compare_e06.py b/course/scripts/compare_e06.py
+new file mode 100644
+index 0000000..d37b6a2
+--- /dev/null
++++ b/course/scripts/compare_e06.py
+@@ -0,0 +1,101 @@
++"""Compare a formal E06 record with all applicable A-indexed references."""
++import argparse
++from collections import Counter
++import hashlib
++import json
++from pathlib import Path
++from statistics import mean, stdev
++
++from course.src.measurement.contract import require
++from course.src.measurement.records import summarize, validate
++
++SHARED = ("machine_id", "model_id", "model_revision", "tokenizer_revision", "device",
++          "prompts_sha256", "purpose", "max_new_tokens", "quality_protocol", "scoring",
++          "do_sample", "enable_thinking", "seed", "torch_threads", "truncation",
++          "timing_boundary", "warmup_runs", "repeat_runs", "repeat_unit",
++          "rss_sampling_interval_ms", "capture_events")
++
++
++def performance(report, samples):
++    result = {}
++    for name in ("batch_tokens_per_s", "including_preparation_tokens_per_s", "prepare_ms",
++                 "call_wall_ms", "generated_tokens", "peak_rss_mib",
++                 "peak_cuda_allocated_mib", "peak_cuda_reserved_mib", "padding_ratio"):
++        values = [row.get(name) for row in report["rounds"]]
++        if name in ("call_wall_ms", "peak_rss_mib", "peak_cuda_allocated_mib", "peak_cuda_reserved_mib") and all(v is None for v in values):
++            for index, round_row in enumerate(report["rounds"]):
++                requests = [r for r in samples if r["purpose"] != "warmup" and r["repeat"] == round_row["repeat"]]
++                if requests and all(r["status"] == "ok" and r.get(name) is not None for r in requests):
++                    reducer = sum if name == "call_wall_ms" else max
++                    values[index] = reducer(r[name] for r in requests)
++        result[name] = dict(rounds=values, mean=mean(values) if values and None not in values else None,
++                            stdev=stdev(values) if len(values) > 1 and None not in values else None)
++    return result
++
++
++def compare(record, docs_root, index_path):
++    header, rows = validate(record)
++    cfg = header["config"]
++    require((cfg["phase"], cfg["experiment_id"], cfg["run_scope"]) == ("M3", "E06", "formal"),
++            "Expected formal E06")
++    index = json.loads(index_path.read_bytes())["references"]
++    quality = cfg["purpose"] == "quality"
++    keys = ("quality_primary_without_batching", "quality_fp16_project_reference") if quality else (
++        "performance_primary_without_quantization", "performance_without_batching", "performance_e00")
++    result = summarize(record)
++    candidate = result["quality"] if quality else performance(result, rows)
++    if quality:
++        result["quality_candidate_pass"] = (candidate["correct"] >= cfg["quality_acceptance"]["min_correct"]
++                                            and candidate["invalid_outputs"] == candidate["failures"] == 0)
++    result["comparisons"] = []
++    for key in keys:
++        entry = index[key]
++        path = docs_root / entry["path"]
++        ref, ref_rows = validate(path)
++        ref_cfg = ref["config"]
++        require(hashlib.sha256(path.read_bytes()).hexdigest() == entry["records_sha256"]
++                and ref["run_id"] == entry["run_id"] and ref_cfg["code_commit"] == entry["code_commit"],
++                f"Reference identity mismatch: {key}")
++        require(ref["synthetic"] == header["synthetic"], f"Evidence type mismatch: {key}")
++        if key == keys[0]:
++            for field, expected in (("run_id", entry["run_id"]), ("code_commit", entry["code_commit"]),
++                                    ("records_sha256", entry["records_sha256"])):
++                require(cfg["baseline_" + field] == expected, f"Primary binding mismatch: {field}")
++        for field in (*SHARED, "precision", "batch_size", "use_cache", "order"):
++            require(ref_cfg.get(field) == entry["config"].get(field), f"Index mismatch: {key}/{field}")
++        for field in SHARED:
++            require(cfg.get(field) == ref_cfg.get(field), f"Noncomparable: {key}/{field}")
++        require(cfg.get("event_mode", "auto") == ref_cfg.get("event_mode", "auto"),
++                f"Event mode mismatch: {key}")
++        old = {(r["repeat"], r["request_id"]): r for r in ref_rows if r["purpose"] != "warmup"}
++        new = {(r["repeat"], r["request_id"]): r for r in rows if r["purpose"] != "warmup"}
++        require(old.keys() == new.keys(), f"Different request sets: {key}")
++        reference_report = summarize(path)
++        change = {"reference": key, "run_id": ref["run_id"],
++                  "changed_outputs": sum(old[k]["text"] != new[k]["text"] for k in old)}
++        if quality:
++            require(all(old[k]["reference_answer"] == new[k]["reference_answer"] for k in old),
++                    f"Reference answer mismatch: {key}")
++            baseline = reference_report["quality"]
++            change.update(accuracy_delta_pp=100 * (candidate["accuracy"] - baseline["accuracy"]),
++                          changed_requests=[k[1] for k in old if old[k]["prediction_option"] != new[k]["prediction_option"]],
++                          reference_options={letter: sum(r["prediction_option"] == letter for r in old.values())
++                                             for letter in "ABCD"})
++        else:
++            baseline = performance(reference_report, ref_rows)
++            for metric in ("batch_tokens_per_s", "including_preparation_tokens_per_s"):
++                a, b = baseline[metric]["mean"], candidate[metric]["mean"]
++                change[metric + "_change_pct"] = 100 * (b / a - 1) if a and b is not None else None
++        change["reference_metrics"] = baseline
++        result["comparisons"].append(change)
++    result["candidate_metrics"] = candidate
++    return result
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("record", type=Path)
++    parser.add_argument("--docs-root", required=True, type=Path)
++    parser.add_argument("--index", type=Path, default=Path("course/configs/m3-e06.references.json"))
++    args = parser.parse_args()
++    print(json.dumps(compare(args.record, args.docs_root, args.index), indent=2, allow_nan=False))
+diff --git a/course/scripts/prepare_e06_smoke.py b/course/scripts/prepare_e06_smoke.py
+new file mode 100644
+index 0000000..3288349
+--- /dev/null
++++ b/course/scripts/prepare_e06_smoke.py
+@@ -0,0 +1,35 @@
++"""Derive one fixed smoke pair from A's frozen full configurations."""
++import argparse
++import json
++from pathlib import Path
++
++from course.src.measurement.contract import digest, read_config
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("performance", type=Path)
++    parser.add_argument("quality", type=Path)
++    parser.add_argument("output", type=Path)
++    args = parser.parse_args()
++    snapshots = []
++    for purpose, template, indices in (
++        ("performance", args.performance, (0, 10, 95)),
++        ("quality", args.quality, (0, 130, 260, 390)),
++    ):
++        cfg, _, prompts = read_config(template)
++        if (cfg["phase"], cfg["experiment_id"], cfg["purpose"], cfg["run_scope"]) != ("M3", "E06", purpose, "formal"):
++            parser.error(f"Expected formal E06 {purpose} configuration")
++        selected = [prompts[i] for i in indices]
++        raw = "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in selected).encode()
++        cfg.update(run_scope="smoke", expected_samples=len(selected), warmup_runs=0,
++                   repeat_runs=1, prompts_path=f"{purpose}.inputs.jsonl", prompts_sha256=digest(raw))
++        snapshots.append((purpose, cfg, raw))
++    args.output.mkdir(parents=True, exist_ok=False)
++    for purpose, cfg, raw in snapshots:
++        (args.output / f"{purpose}.inputs.jsonl").write_bytes(raw)
++        (args.output / f"{purpose}.json").write_bytes((json.dumps(cfg, indent=2) + "\n").encode())
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/course/src/measurement/contract.py b/course/src/measurement/contract.py
+index aee3b4b..3e8bdff 100644
+--- a/course/src/measurement/contract.py
++++ b/course/src/measurement/contract.py
+@@ -70,7 +70,7 @@ def read_config(path):
+         timing_boundary="synchronized_b_call",
+     )
+ 
+-    if cfg.get("phase") == "M2":
++    if cfg.get("phase") in ("M2", "M3"):
+         from .m2 import check_variant
+         check_variant(cfg)
+         for key in ("phase", "experiment_id", "precision", "use_cache", "batch_size"):
+@@ -167,6 +167,9 @@ def read_config(path):
+         "quality": 4 if smoke else 520,
+     }
+ 
++    if cfg.get("phase") == "M3" and cfg.get("run_scope") == "smoke":
++        expected_counts[purpose] = 3 if purpose == "performance" else 4
++
+     if purpose in expected_counts:
+         require(
+             len(prompts) == expected_counts[purpose],
+diff --git a/course/src/measurement/m2.py b/course/src/measurement/m2.py
+index 752c711..ee0b308 100644
+--- a/course/src/measurement/m2.py
++++ b/course/src/measurement/m2.py
+@@ -19,8 +19,11 @@ VARIANTS = {
+ 
+ def check_variant(cfg):
+     exp = cfg.get("experiment_id")
+-    require(cfg.get("phase") == "M2" and exp in VARIANTS, "Unknown M2 experiment")
+-    variable, precisions, cache, sizes, order = VARIANTS[exp]
++    combo = cfg.get("phase") == "M3"
++    require((combo and exp == "E06") or (cfg.get("phase") == "M2" and exp in VARIANTS),
++            "Unknown batched experiment")
++    variant = ("quantization_and_batching", ("nf4",), True, (2,), "original") if combo else VARIANTS[exp]
++    variable, precisions, cache, sizes, order = variant
+     require(cfg.get("status") == "frozen" and not cfg.get("pending_agreement"),
+             "Unapproved M2 configuration")
+     require(cfg.get("precision") in precisions and cfg.get("use_cache") is cache
+@@ -34,17 +37,27 @@ def check_variant(cfg):
+         require(re.fullmatch(f"[0-9a-f]{{{length}}}", str(cfg.get(key))), f"Invalid {key}")
+     quality = cfg.get("purpose") == "quality"
+     if quality:
+-        require(exp == "E01" and cfg.get("quality_protocol") == OPTION_PROTOCOL
++        require(exp in ("E01", "E06") and cfg.get("quality_protocol") == OPTION_PROTOCOL
+                 and cfg.get("scoring") == "ceval_option_accuracy"
+                 and not cfg.get("quality_smoke") and cfg.get("capture_events") is False,
+-                "Expected full E01 v3 quality")
++                "Expected v3 quality")
+     else:
+         require(cfg.get("purpose") == "performance" and not cfg.get("quality_protocol"),
+                 "Expected M2 performance")
+     expected = (520, 1, 0, 1) if quality else (96, 64, 2, 5)
++    if combo:
++        require(cfg.get("order") == "original" and cfg.get("run_scope") in ("formal", "smoke"),
++                "Expected explicit E06 order and run scope")
++        require(cfg.get("capture_events") is (not quality)
++                and cfg.get("event_mode", "auto") == "auto", "Invalid E06 event policy")
++        if cfg["run_scope"] == "smoke":
++            expected = (4, 1, 0, 1) if quality else (3, 64, 0, 1)
++        elif quality:
++            require(cfg.get("quality_acceptance") == {"min_correct": 123, "max_invalid": 0, "max_failures": 0},
++                    "Missing formal quality acceptance criteria")
+     for key, value in zip(("expected_samples", "max_new_tokens", "warmup_runs", "repeat_runs"), expected):
+         require(type(cfg.get(key)) is int and cfg[key] == value, f"Invalid {key}")
+-    if exp == "E01":
++    if exp in ("E01", "E06"):
+         expected_quant = cfg.get("expected_quantization")
+         require(isinstance(expected_quant, dict)
+                 and expected_quant.get("load_in_8bit") is (cfg["precision"] == "int8")
+@@ -56,7 +69,10 @@ def check_loader(cfg, metadata):
+     require(metadata.get("precision") == cfg["precision"]
+             and metadata.get("actual_parameter_devices") == [cfg["device"]],
+             "Actual precision/device mismatch")
+-    if cfg["experiment_id"] == "E01":
++    if cfg["experiment_id"] == "E06":
++        from course.src.quantization.e06 import validate_e06_loading
++        validate_e06_loading(cfg, metadata)
++    elif cfg["experiment_id"] == "E01":
+         from course.src.quantization.e01 import validate_e01_loading
+         validate_e01_loading(cfg, metadata)
+ 
+@@ -170,7 +186,7 @@ def analyze(rows):
+     cfg = first["config"]
+     check_variant(cfg)
+     require(first["kind"] == "load" and first["status"] == "ok" and last["kind"] == "complete",
+-            "Incomplete M2 run")
++            "Incomplete batched run")
+     check_loader(cfg, first["metadata"])
+     ids = last["request_ids"]
+     require(len(ids) == len(set(ids)) == cfg["expected_samples"], "Invalid request manifest")
+@@ -281,9 +297,10 @@ def analyze(rows):
+     if cfg["purpose"] == "quality":
+         correct = sum(row["score"] for row in samples)
+         counts = Counter(row["prediction_option"] for row in samples)
+-        quality = dict(denominator=520, correct=correct, accuracy=correct/520,
++        denominator = cfg["expected_samples"]
++        quality = dict(denominator=denominator, correct=correct, accuracy=correct/denominator,
+                        failures=failures, invalid_outputs=counts[None]-failures,
+-                       valid_wrong=520-counts[None]-correct,
++                       valid_wrong=denominator-counts[None]-correct,
+                        option_distribution={k: counts[k] for k in "ABCD"})
+     return samples, dict(run_id=first["run_id"], config=cfg, config_sha256=first["config_sha256"],
+                          synthetic=first["synthetic"], status=last["status"], failures=failures,
+diff --git a/course/src/measurement/records.py b/course/src/measurement/records.py
+index d3f6f25..f75b3f8 100644
+--- a/course/src/measurement/records.py
++++ b/course/src/measurement/records.py
+@@ -26,7 +26,7 @@ def validate(path):
+         "Incomplete run",
+     )
+ 
+-    if rows[0].get("phase") == "M2":
++    if rows[0].get("phase") in ("M2", "M3"):
+         from .m2 import analyze
+         return rows[0], analyze(rows)[0]
+ 
+@@ -302,7 +302,7 @@ def describe(values):
+ 
+ def summarize(path):
+     rows = read_jsonl(path.read_bytes())
+-    if rows and isinstance(rows[0], dict) and rows[0].get("phase") == "M2":
++    if rows and isinstance(rows[0], dict) and rows[0].get("phase") in ("M2", "M3"):
+         from .m2 import analyze
+         return analyze(rows)[1]
+     header, samples = validate(path)
+diff --git a/course/src/measurement/runner.py b/course/src/measurement/runner.py
+index ae70f94..936dd79 100644
+--- a/course/src/measurement/runner.py
++++ b/course/src/measurement/runner.py
+@@ -83,14 +83,14 @@ def measure(call, torch, process, device, interval):
+ def run(config_path, output_path):
+     cfg, config_hash, prompts = read_config(config_path)
+ 
+-    if cfg["phase"] == "M2":
++    if cfg["phase"] in ("M2", "M3"):
+         import subprocess
+         from pathlib import Path
+         from .m2 import check_loader, execute
+         root = Path(__file__).resolve().parents[3]
+         head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+         if head != cfg["code_commit"]:
+-            raise ValueError("M2 code_commit differs from the execution checkout")
++            raise ValueError("Measurement code_commit differs from the execution checkout")
+ 
+     import psutil
+     import torch
+@@ -139,7 +139,7 @@ def run(config_path, output_path):
+ 
+         try:
+             model, tokenizer, metadata = load_model(cfg)
+-            if cfg["phase"] == "M2":
++            if cfg["phase"] in ("M2", "M3"):
+                 check_loader(cfg, metadata)
+             inference_cfg = cfg | {"use_chat_template": True}
+             if cfg.get("quality_protocol") == OPTION_PROTOCOL:
+@@ -167,7 +167,7 @@ def run(config_path, output_path):
+             load_wall_ms=(time.perf_counter() - started) * 1000,
+         )
+ 
+-        if cfg["phase"] == "M2":
++        if cfg["phase"] in ("M2", "M3"):
+             def timed(call):
+                 return measure(call, torch, psutil.Process(), device,
+                                cfg["rss_sampling_interval_ms"] / 1000)
+diff --git a/course/tests/test_e06_measurement.py b/course/tests/test_e06_measurement.py
+new file mode 100644
+index 0000000..9465c6a
+--- /dev/null
++++ b/course/tests/test_e06_measurement.py
+@@ -0,0 +1,64 @@
++import json
++from pathlib import Path
++from types import SimpleNamespace
++import unittest
++from unittest.mock import patch
++
++from course.src.measurement.m2 import analyze, check_variant, execute
++from course.scripts.compare_e06 import compare
++
++
++class E06Tests(unittest.TestCase):
++    def config(self, purpose):
++        path = Path("course/configs") / f"m3-e06-nf4-batch2.{purpose}.json"
++        return json.loads(path.read_bytes()) | dict(status="frozen", code_commit="a"*40, pending_agreement=[])
++
++    def test_formal_limits(self):
++        for purpose in ("performance", "quality"):
++            cfg = self.config(purpose)
++            check_variant(cfg)
++            for invalid in (dict(batch_size=1), dict(expected_samples=4),
++                            dict(capture_events=not cfg["capture_events"]), dict(phase="M2")):
++                with self.assertRaises(ValueError):
++                    check_variant(cfg | invalid)
++
++    def test_quality_pair_and_failed_pair(self):
++        cfg = self.config("quality") | dict(run_scope="smoke", expected_samples=4)
++        shared = dict(config=cfg, phase="M3", experiment_id="E06", synthetic=True,
++                      config_sha256="b"*64, run_id="test")
++        rows = [shared | dict(kind="load", status="ok", metadata={})]
++
++        def infer(model, tokenizer, group, config, **kwargs):
++            ids = [r.request_id for r in group]
++            self.assertEqual(kwargs["batch_plan"], [ids])
++            if ids[0] == "2":
++                raise RuntimeError("Failed pair")
++            results = [SimpleNamespace(request_id=rid, status="ok", text=option,
++                        batch_id=0, prompt_tokens=2, generated_tokens=1, finish_reason="eos")
++                       for rid, option in zip(ids, "AB")]
++            return dict(cache_enabled=True, results=results,
++                        batches=[dict(batch_id=0, request_ids=ids, size=2, padded_length=2,
++                                      padding_tokens=0, generated_tokens=2, batch_elapsed_ms=999)])
++
++        def timed(call):
++            return call(), None, dict(call_wall_ms=10, peak_rss_mib=1,
++                                      peak_cuda_allocated_mib=1, peak_cuda_reserved_mib=1)
++
++        prompts = [dict(request_id=str(i), prompt="instruction\n\nquestion", reference_answer="A")
++                   for i in range(4)]
++        execute(cfg, prompts, None, lambda *a, **kw: {"input_ids":[0, 1]}, infer,
++                lambda rid, prompt: SimpleNamespace(request_id=rid, prompt=prompt),
++                timed, lambda **row: rows.append(shared | row), lambda r: None)
++        with patch("course.src.measurement.m2.check_loader"):
++            samples, report = analyze(rows)
++        self.assertEqual([r["score"] for r in samples], [1, 0, 0, 0])
++        self.assertEqual(report["quality"]["denominator"], 4)
++        self.assertEqual(report["quality"]["failures"], 2)
++        self.assertIsNone(report["rounds"][0]["batch_tokens_per_s"])
++        self.assertEqual([r["batch_tokens_per_s"] for r in rows if r["kind"] == "batch"], [200, None])
++
++    def test_smoke_cannot_enter_formal_comparisons(self):
++        cfg = self.config("quality") | dict(run_scope="smoke")
++        with patch("course.scripts.compare_e06.validate", return_value=({"config": cfg}, [])):
++            with self.assertRaisesRegex(ValueError, "Expected formal E06"):
++                compare(None, None, None)
+-- 
+2.56.1.windows.1
+

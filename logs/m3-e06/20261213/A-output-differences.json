@@ -1,0 +1,6270 @@
+{
+  "performance_primary_without_quantization": {
+    "changed_samples": 375,
+    "unique_requests": 75,
+    "rows": [
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "eos"
+      }
+    ]
+  },
+  "performance_without_batching": {
+    "changed_samples": 30,
+    "unique_requests": 6,
+    "rows": [
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 52,
+        "candidate_tokens": 55,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 52,
+        "candidate_tokens": 55,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 52,
+        "candidate_tokens": 55,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 52,
+        "candidate_tokens": 55,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 52,
+        "candidate_tokens": 55,
+        "reference_stop": "eos",
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": "max_new_tokens",
+        "candidate_stop": "max_new_tokens"
+      }
+    ]
+  },
+  "performance_e00": {
+    "changed_samples": 375,
+    "unique_requests": 75,
+    "rows": [
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 1,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 2,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 3,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 4,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-00186",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-00693",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-01051",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02068",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02482",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-02944",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-03798",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-04225",
+        "reference_tokens": 64,
+        "candidate_tokens": 52,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-04600",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-05060",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-06276",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-06997",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-07354",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-07972",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-08359",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-08737",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-09200",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10029",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10379",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-10754",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-11535",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-11991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-12353",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-12746",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-13176",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-13991",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-14786",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15223",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15591",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-15908",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16187",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-16903",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-17718",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-18092",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-18901",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-19432",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-20102",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-20473",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-21536",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-21935",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-22371",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23118",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23546",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-23989",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-24366",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-24831",
+        "reference_tokens": 64,
+        "candidate_tokens": 55,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-25188",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-25620",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-26714",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27033",
+        "reference_tokens": 45,
+        "candidate_tokens": 47,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27374",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-27675",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-28040",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-28879",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-29291",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-29718",
+        "reference_tokens": 64,
+        "candidate_tokens": 61,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-30125",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-30779",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31154",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31570",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-31876",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32201",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32569",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-32894",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33246",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33607",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-33992",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-34372",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-34881",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35151",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35510",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-35826",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-36169",
+        "reference_tokens": 64,
+        "candidate_tokens": 64,
+        "reference_stop": null,
+        "candidate_stop": "max_new_tokens"
+      },
+      {
+        "repeat": 5,
+        "request_id": "wikitext2-train-36546",
+        "reference_tokens": 64,
+        "candidate_tokens": 62,
+        "reference_stop": null,
+        "candidate_stop": "eos"
+      }
+    ]
+  },
+  "quality_vs_nf4": [
+    {
+      "request_id": "ceval-teacher_qualification-219",
+      "reference_option": "A",
+      "candidate_option": "B",
+      "answer": "C",
+      "reference_score": 0,
+      "candidate_score": 0
+    }
+  ]
+}
