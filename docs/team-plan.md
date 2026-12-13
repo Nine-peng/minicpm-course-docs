@@ -2,7 +2,7 @@
 
 更新时间：2026-12-13。**M0–M3已完成并合入main，当前按[M4任务](m4-tasks.md)制作最终交付。** 本页维护整个项目职责和阶段；具体个人待办以对应阶段清单为准。
 
-A背景/量化/取舍章节及贡献证据已整理，见[M4 A日志](../logs/M4-A-writing.md)。B交推理章节和上游候选，C整合报告/PPT及来源、复现、交付索引，A统一审阅。正式结果直接复用[M2](m2-results-and-metrics.md)与[M3](m3-results-and-metrics.md)，不重复GPU、旧测试或互审；独立环境复现仍暂缓。
+A背景/量化/取舍章节及贡献证据已整理，见[M4 A日志](../logs/M4-A-writing.md)。B[推理章节已接收](../logs/M4-B-acceptance.md)，继续完成选定的上游文档示例；C整合报告/PPT及来源、复现、交付索引，A统一审阅。正式结果直接复用[M2](m2-results-and-metrics.md)与[M3](m3-results-and-metrics.md)，不重复GPU、旧测试或互审；独立环境复现仍暂缓。
 
 技术选型见[技术选型](selection-and-assignments.md)，协作见[成员指南](member-guide.md)，实际贡献见[贡献记录](contributions.md)。历史阶段日志保留当时的等待状态，不作为当前新任务。上游PR及课程最终提交仍未完成。
 

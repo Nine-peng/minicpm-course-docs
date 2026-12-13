@@ -10,6 +10,8 @@
 | C 张抒唱 | runner与记录契约、同步计时/内存采样、性能及质量数据准备、v3受限单选协议、评分与比较；M2/M3测量适配；联合统计/图表和结果分析 | 核心源提交`ac80548`、`f2e1ed6847089c255977ed976fc218329272515d`、`edbcd9e`、`8e9591ad71a5c10287c3843b69f978c6ff4cb708`；[M3最终报告](m3-results-and-metrics.md)及[原报告归档](../logs/m3-c-report/20261213/M3-E06-results.source.md) |
 | A 彭丽诚（M4已完成部分） | 背景环境、量化方法及结果、方案取舍三份章节；贡献证据与核心运行入口整理 | [背景](../report/sections/system-background.md)、[量化](../report/sections/model-quantization.md)、[方案](../report/sections/configuration-selection.md)、[本轮日志](../logs/M4-A-writing.md) |
 
+B的M4[推理章节](../report/sections/inference-optimization.md)及[上游候选原提案](upstream-candidate-B.md)已接收，源提交`636a8bdff144b6c629633106825f788b08980d1a`；A修正机制解释的证据边界并明确图表复用，见[接收日志](../logs/M4-B-acceptance.md)。章节数值未变，无新实验。上游候选选择不是上游PR已提交。
+
 ## 补丁与实际执行版本
 
 | 内容 | 原实现来源 | 集成/实际执行说明 |
@@ -23,4 +25,4 @@ M2中B后续`7d2c69b`与A已接入修复存在重叠，不将该源提交直接�
 
 ## 尚未计入完成的M4交付
 
-B推理章节与上游候选、C整合报告/PPT及最终来源/复现索引、A最终成品审阅和课程提交，按[M4任务](m4-tasks.md)继续。C整合时可补充实际交付链接，不能提前写“已提交课程平台”或“已向上游提交”。使用的模型、量化后端及公开数据来源另见[来源表](../references/sources.md)，不计为本组自行实现或采集。
+B上游候选的具体文档片段与定向验证、C整合报告/PPT及最终来源/复现索引、A最终成品审阅及上游/课程提交，按[M4任务](m4-tasks.md)继续。C整合时可补充实际交付链接，不能提前写“已提交课程平台”或“已向上游提交”。使用的模型、量化后端及公开数据来源另见[来源表](../references/sources.md)，不计为本组自行实现或采集。

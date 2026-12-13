@@ -1,6 +1,6 @@
 # MiniCPM 端侧推理优化 · 课程资料
 
-**2026-12-13：M0–M3已完成并合入两仓库main，当前进行[M4最终交付](docs/m4-tasks.md)。** A背景/量化/取舍章节已完成，见[M4 A日志](logs/M4-A-writing.md)；B负责推理章节与上游候选，C整合报告/PPT及复现、来源、交付索引，A统一最终审阅。默认复用已有记录，不新增实验或重复互审。
+**2026-12-13：M0–M3已完成并合入两仓库main，当前进行[M4最终交付](docs/m4-tasks.md)。** A背景/量化/取舍章节已完成，见[M4 A日志](logs/M4-A-writing.md)；B[推理章节已接收](logs/M4-B-acceptance.md)，继续整理选定的上游文档示例；C整合报告/PPT及复现、来源、交付索引，A统一最终审阅。默认复用已有记录，不新增实验或重复互审。
 
 项目研究固定MiniCPM文本模型的量化、KV Cache与批处理，比较同步调用吞吐、内存和固定协议质量；正式TTFT、纯解码吞吐及独立请求延迟未测。结果见[M2报告](docs/m2-results-and-metrics.md)、[M3报告](docs/m3-results-and-metrics.md)。
 

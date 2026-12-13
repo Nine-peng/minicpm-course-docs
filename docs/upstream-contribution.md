@@ -1,12 +1,22 @@
 # 上游贡献登记
 
-更新：2026-12-13。**尚无本组已提交的上游PR；当前等待B提出可复用候选，A负责范围审阅。** 课程要求与流程见[M4任务](m4-tasks.md#6-上游pr与课程交付)。组内MiniCPM PR #9和资料PR #11是M3集成交付，不能代替向上游提交。
+更新：2026-12-13。**B候选已收到，A决定推进候选1的最小文档示例；候选2因上游已有说明而不推进。尚无本组已提交的上游PR。** 原提案见[候选记录](upstream-candidate-B.md)，课程流程见[M4任务](m4-tasks.md#6-上游pr与课程交付)。组内PR不能代替向上游提交。
 
 ## 目标与已查信息
 
 目标仓库：[OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM)。本次只读查看了[根目录](https://github.com/OpenBMB/MiniCPM)与[.github目录](https://github.com/OpenBMB/MiniCPM/tree/main/.github)：根目录有README、docs、demo、eval、quantize等；上述两层未看到CONTRIBUTING文件或PR模板，.github列出了ISSUE_TEMPLATE。这个观察不表示所有子目录都没有贡献规范，也不表示现有代码存在已确认缺陷。
 
-候选确定后，A再读取涉及目录的现行代码、README、测试和贡献要求，避免对无关目录做全面重复检查。当前不复制整套course、原始实验记录、模型缓存或课程报告到上游。
+本次进一步核对上游固定提交`8f2016e2220fd2c97ac4063d7cf5579dedd69034`的完整Git树（未截断）、中英文README、MiniCPM5-1B/2B的Transformers部署文档及其配套部署说明。树内未发现AGENTS.md、CONTRIBUTING、CODE_OF_CONDUCT或PR模板；.github包含issue模板。组织公共`.github`仓库查询返回404，因此不推定存在可读取的组织级要求。后续提交前仍检查目标版本与平台提示，不把“未发现”解释为不需要遵循维护者要求。
+
+## A范围决定
+
+1. **候选2不推进。** [固定版部署文档](https://github.com/OpenBMB/MiniCPM/blob/8f2016e2220fd2c97ac4063d7cf5579dedd69034/docs/deployment/transformers.md)的Generation defaults已列MiniCPM5-1B No-think与`enable_thinking=False`；[英文README](https://github.com/OpenBMB/MiniCPM/blob/8f2016e2220fd2c97ac4063d7cf5579dedd69034/README.md)的1B示例也已显式关闭。无需补同样说明，也无需新增开关对比实验。
+2. **候选1作为文档增强推进，不宣称修复已确认的上游bug。** 当前部署文档的GPU/CPU示例均为一条对话，未包含两条不同长度对话的左padding与输出切片示例；已查看的1B README和配套部署说明也没有等价完整示例。不是声称整个生态不存在批处理示例。
+3. **修改限定为`docs/deployment/transformers.md`中的一个独立小节。** B提供最小代码片段和简短解释，使用MiniCPM5-1B、两个不同长度输入、显式左padding/attention_mask、每条模板只加一次特殊token。按整个补齐输入宽度切出新增token，以原输入顺序关联request_id；不按各行非padding长度切输出。无排序时不引入逆排序框架，也不新增课程runner或分桶依赖。
+4. **模式和输出边界。** 非思考示例明确仅针对1B，不将1B开关泛化到2B；保留上游既有安装和其他模式说明。代码应能作为文档示例独立阅读；输出数量与原请求对应。若报告生成长度，需去除EOS之后的批填充；最小示例也可只解码输出而不报告token统计，避免扩展成基准工具。
+5. **验证只针对新片段。** B交代码及可执行环境下已有的语法/输入映射检查结果；无真实模型运行就注明未跑，不重装GPU环境或重跑M0–M3。A收到具体差异后检查实际模板、切片和映射；若仍缺真实运行证据，再只安排两条短输入的一次功能验证，不跑正式基准。
+
+建议英文小节标题为`Batched inference with MiniCPM5-1B`。不新增独立demo目录，不修改量化/缓存算法，不带课程日志和数据。B先完成这一小节供A审阅；实际提交前核对当时的上游差异及相关PR，未向上游发消息。
 
 ## 候选接收与提交条件
 
@@ -16,11 +26,11 @@ B提供一个实际问题或可复用示例候选即可，说明受益者、当�
 
 | 登记项 | 当前值 |
 | --- | --- |
-| 候选问题与改动位置 | 待B交候选、A核对 |
-| 实际实现作者、提交协调人 | 候选作者待定；A协调 |
-| 已有验证及新增验证范围 | 待具体候选，不以本组全套用例替代上游适用性验证 |
+| 候选问题与改动位置 | 候选1：部署文档中的1B批量推理小节；范围已定，具体补丁待交 |
+| 实际实现作者、提交协调人 | B准备片段；A审阅并协调提交 |
+| 已有验证及新增验证范围 | 上游现状已只读核对；新片段尚无验证，不以课程E04成功冒充新片段验证 |
 | 独立提交SHA / PR链接 | 未提交 |
 | 提交日期 / review状态 | 未提交，无维护者review |
-| 与课程代码关系 | 待登记；仅提炼可复用部分 |
+| 与课程代码关系 | 提炼B已有左padding、模板和逐请求映射经验；不引用course/ |
 
 本页是追踪记录，不能作为已完成上游贡献的证据。实际上游PR仍为M4未完成项。
