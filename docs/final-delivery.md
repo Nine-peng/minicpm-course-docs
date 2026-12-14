@@ -7,4 +7,4 @@
 - [E06 原始证据](https://github.com/Nine-peng/minicpm-course-docs/tree/c0c12af/logs/m3-e06/20261213)
 - 上游 PR、教师提交渠道与回执待 A 确认。
 
-答辩 PPT 为组长确认的 11 页 M0–M4 版。报告图表见 [M2 分桶图](../figures/m2/bucketing-cost.png)与 [M3 吞吐图](../figures/m3/m3-e06-throughput.svg)。
+答辩 PPT 为组长确认的 12 页 M0–M4 版（11 页主体及 1 页致谢）。报告图表见 [M2 分桶图](../figures/m2/bucketing-cost.png)与 [M3 吞吐图](../figures/m3/m3-e06-throughput.svg)。

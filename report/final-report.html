@@ -2,7 +2,7 @@
 <h2>摘要</h2>
 <p>本项目在 RTX 5060 Laptop GPU 上比较 FP16、INT8、NF4、KV Cache 开关、批处理和长度分桶。FP16 batch=2 的同步吞吐为 38.03 ± 1.09 token/s，较 FP16 batch=1 提高 123.10%。NF4 batch=2 的同步吞吐为 22.35 ± 0.57 token/s，较 FP16 batch=2 低 41.24%，CUDA allocated 峰值低 43.32%。固定 520 题 v3 质量协议下，NF4 batch=2 答对 127 题，A 选项占 95.58%。</p>
 <h2>背景、目标与实验环境</h2>
-<p>章节负责人：A 彭丽诚；2026-12-13，供C整合。背景目标是研究固定MiniCPM文本模型在单机GPU上的权重量化、KV Cache开关、批处理和长度分桶；通过已有实测观察吞吐、同步调用耗时、内存及固定任务质量之间的取舍。项目实现共享加载、推理与测量入口，使单项和组合结果可追溯，而非提出新的量化算法。</p>
+<p>章节负责人：A 彭丽诚；2026-12-13。背景目标是研究固定MiniCPM文本模型在单机GPU上的权重量化、KV Cache开关、批处理和长度分桶；通过已有实测观察吞吐、同步调用耗时、内存及固定任务质量之间的取舍。项目实现共享加载、推理与测量入口，使单项和组合结果可追溯，而非提出新的量化算法。</p>
 <h3>实验系统</h3>
 <table>
 <thead>
@@ -48,7 +48,7 @@
 <p>性能使用固定 WikiText-2 的 96 条自然长度输入，每条最多生成 64 token。实验运行 2 轮全数据预热和 5 轮正式测量。每个物理批次测量一次同步 B 调用墙钟，涵盖调用内编码、生成与解码。整轮吞吐以实际生成 token 除以同步调用耗时之和。含准备吞吐在分母加上请求构建、测长、排序、组批和映射的完整外层耗时。吞吐以五轮均值 ± 样本标准差报告。</p>
 <p>质量使用 C-Eval 固定 520 题，v3 将输出限制为一个 A/B/C/D token，失败和无效输出计零。旧生成协议普遍产生解释或截断，保留为方法修订记录。正式 TTFT、纯解码吞吐、独立请求延迟均未测。RSS 为周期采样峰值。CUDA allocated 与 reserved 分列。单项量化表使用五轮最大峰值，组合表使用逐轮峰值均值，E06 CUDA 峰值各轮相同。</p>
 <h2>量化设计与单项结果</h2>
-<p>章节负责人：A 彭丽诚；2026-12-13。供C直接整合到最终报告，本章使用已验收M1–M3数据，不新增实验。背景与环境见<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/report/sections/system-background.md">配套章节</a>，最终方案见<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/report/sections/configuration-selection.md">取舍章节</a>。</p>
+<p>章节负责人：A 彭丽诚；2026-12-13。本章使用已验收的 M1–M3 数据。背景与环境见<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/report/sections/system-background.md">配套章节</a>，最终方案见<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/report/sections/configuration-selection.md">取舍章节</a>。</p>
 <h3>设计目标与控制条件</h3>
 <p>本项目研究同一文本模型在笔记本GPU上的推理吞吐与显存占用，比较权重量化和批处理的独立及组合效果。量化的目标是降低权重存储需求，但端到端运行还包含输入编码、算子执行、反量化、缓存及输出解码，因此不能把权重位宽下降比例直接当作显存下降或吞吐提升比例。</p>
 <p>固定模型与分词器为<code>openbmb/MiniCPM5-1B</code>，revision均为<code>ac83f813ba7da263c51a9f3ec37c2072597e54af</code>。原模型配置声明BF16，本项目参考加载显式使用FP16；FP16、INT8、NF4均来自同一模型来源，没有更换模型或自行训练。所有配置指定<code>cuda:0</code>，不使用自动CPU回退。加载、分词器与运行依赖的证据见<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/docs/environment-A.md">环境记录</a>与<a href="https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/references/sources.md">来源登记</a>。</p>
@@ -378,11 +378,11 @@
 </table>
 <p>项目贡献是统一并验证了真实加载证据、请求/批次映射、完整准备成本和同步测量边界，使单项及组合的正负结果能够在同一组条件下解释。组合必须实际测量，本次NF4与batch=2组合相对NF4单请求更快，但没有超过FP16 batch=2，说明不同优化之间的收益不能直接相乘。</p>
 <p>所有质量结论限制在固定520题v3协议内。E06虽达到预设门槛，但仅比始终选A多答对2题，不能据此保证开放式问答质量。报告应展示这一限制，而非只强调“质量达标”。没有独立机器复现、正式token延迟或profiler证据，后续研究可以针对这些问题展开，但不把它们列作当前额外实验任务。</p>
-<p>供C合并时统一：吞吐展示均值±样本标准差，性能变化用百分比，准确率差用百分点；显存标MiB并区分allocated/reserved及峰值汇总方式。报告和PPT必须使用同一口径；现有图表可以直接复用，不为重新排版改动原始数值。</p>
+<p>吞吐以均值 ± 样本标准差呈现，性能变化以百分比呈现，准确率差以百分点呈现。显存以 MiB 计，区分 allocated、reserved 及各自的峰值汇总方式。</p>
 <h2>复现、来源与团队贡献</h2>
 <ul>
-<li>从资料仓库读取冻结配置、原始 JSONL、退出码、哈希及比较结果。离线统计使用核心仓库对应执行提交中的 <code>course.scripts.summarize_m1_records</code>、<code>course.scripts.compare_m2</code> 和 <code>course.scripts.compare_e06</code>。E06 执行提交为 <code>f5fa6eaf2ee9d145c706b4a795582ace7067e5f9</code>。参见 <a href="../docs/reproduction.md">复现说明</a>。</li>
-<li>性能数据为 Salesforce/wikitext 的 WikiText-2 raw 子集，质量数据为 C-Eval 固定子集。版本、哈希和来源信息见 <a href="../references/sources.md">来源索引</a>。</li>
-<li>彭丽诚（A）负责环境、量化、选型与统一执行和审阅。童晓涵（B）负责推理入口、缓存消融、批处理与分桶及其分析。张抒唱（C）负责测量契约、质量协议、比较统计及报告和答辩整合。见 <a href="../docs/contributions.md">贡献记录</a>。</li>
-<li>上游候选范围和提交状态由 A 最终确认。交付入口见 <a href="../docs/final-delivery.md">审阅索引</a>。</li>
+<li>从资料仓库读取冻结配置、原始 JSONL、退出码、哈希及比较结果。离线统计使用核心仓库对应执行提交中的 <code>course.scripts.summarize_m1_records</code>、<code>course.scripts.compare_m2</code> 和 <code>course.scripts.compare_e06</code>。E06 执行提交为 <code>f5fa6eaf2ee9d145c706b4a795582ace7067e5f9</code>。参见 <a href="https://github.com/Nine-peng/minicpm-course-docs/blob/18462038a571d81a15a7e2abdfa70766c6b60e65/docs/reproduction.md">复现说明</a>。</li>
+<li>性能数据为 Salesforce/wikitext 的 WikiText-2 raw 子集，质量数据为 C-Eval 固定子集。版本、哈希和来源信息见 <a href="https://github.com/Nine-peng/minicpm-course-docs/blob/18462038a571d81a15a7e2abdfa70766c6b60e65/references/sources.md">来源索引</a>。</li>
+<li>彭丽诚（A）负责环境、量化、选型与统一执行和审阅。童晓涵（B）负责推理入口、缓存消融、批处理与分桶及其分析。张抒唱（C）负责测量契约、质量协议、比较统计及报告和答辩整合。见 <a href="https://github.com/Nine-peng/minicpm-course-docs/blob/18462038a571d81a15a7e2abdfa70766c6b60e65/docs/contributions.md">贡献记录</a>。</li>
+<li>上游候选范围和提交状态由 A 最终确认。交付入口见 <a href="https://github.com/Nine-peng/minicpm-course-docs/blob/18462038a571d81a15a7e2abdfa70766c6b60e65/docs/final-delivery.md">审阅索引</a>。</li>
 </ul>
