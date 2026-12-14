@@ -1,0 +1,58 @@
+{
+  "kind": "single_batch_documentation_function_check",
+  "started_at": "2026-12-13T20:28:57.487168+08:00",
+  "upstream_base": "8f2016e2220fd2c97ac4063d7cf5579dedd69034",
+  "section_sha256": "0dd1fc6bc1b69a485e8978a91c48ccfb3113e96e43932b55c023fea64f0cfe4d",
+  "python_snippet_sha256": "758146401794c8a754e4a5d47c42a8eeac4302441a155d738b28d1cc98f94d9d",
+  "executed_snippet_sha256": "d262c8a62388aaab85eed7f66c1c2859e9b17ee0fe039484b51abedd077c6179",
+  "configuration_override": {
+    "model_path": "D:\\Homework\\COA project\\.hf-cache\\hub\\models--openbmb--MiniCPM5-1B\\snapshots\\ac83f813ba7da263c51a9f3ec37c2072597e54af"
+  },
+  "snapshot_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+  "python": "3.12.10",
+  "versions": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0"
+  },
+  "ci_run": false,
+  "benchmark": false,
+  "generation_calls_planned": 1,
+  "seed": 42,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda_runtime": "12.8",
+  "checks": {
+    "two_different_input_lengths": true,
+    "left_padding_and_last_position_valid": true,
+    "template_tokens_not_duplicated": false,
+    "two_output_rows": true,
+    "prompt_prefix_preserved": true,
+    "two_nonempty_decoded_outputs": true,
+    "request_order": true,
+    "cuda_parameters": true,
+    "bf16_floating_parameters": true
+  },
+  "passed": false,
+  "input_lengths": [
+    21,
+    26
+  ],
+  "padded_input_width": 26,
+  "generated_tensor_width": 16,
+  "model_revision": null,
+  "tokenizer_revision": null,
+  "hf_device_map": {},
+  "outputs": [
+    {
+      "request_id": "q1",
+      "text": "42"
+    },
+    {
+      "request_id": "q2",
+      "text": "计算机缓存通过存储频繁访问的数据和指令，减少CPU等待数据的时间。"
+    }
+  ],
+  "generation_calls_completed": 1,
+  "error": "Traceback (most recent call last):\n  File \"D:\\Homework\\COA project\\minicpm-course-docs\\logs\\upstream-batching\\20261213\\verify_snippet.py\", line 80, in <module>\n    raise AssertionError(\"Snippet functional checks failed\")\nAssertionError: Snippet functional checks failed\n",
+  "finished_at": "2026-12-13T20:29:22.633658+08:00"
+}

@@ -1,12 +1,8 @@
 # 全项目分工与阶段总览
 
-2026-12-13最新进度：M3 E06两项正式运行、C联合报告/统计/图表及A最终技术审阅均完成，进入PR/main交付。见[M3评审](../meetings/M3-combination-review.md)；此前“等待C/尚未GPU”为历史。M4最终交付尚未开始，不要求重跑M1–M3。
+2026-12-14：**M0–M3实验已完成，M4报告/PPT及配套材料审阅通过，上游PR已实际提交；课程渠道提交尚待完成。**
 
-更新时间：2026-12-12。**本文件只维护“整个项目谁负责什么、有哪些阶段、各阶段交什么”。这里的全部职责不要求在 M0 一次完成。**
-
-当前阶段：**M0/M1/M2已完成并合入main；M3开发准备已启动，A配置草案、参考索引和量化门禁完成，尚未GPU运行**。M3分工与精简范围见[M3任务](m3-tasks.md)，A交付见[M3日志](../logs/M3-A-integration.md)。技术选择见 [技术选型](selection-and-assignments.md)，协作操作见 [协作指南](member-guide.md)，正式实验规则见 [实验方案](experiment-plan.md)。
-
-当前按[M3任务清单](m3-tasks.md)执行。M1/M2实测作为历史同机参考复用，结果见[M2结果](m2-results-and-metrics.md)，不重复旧测试和正式实验。独立安装/另一成员独立复现仍暂缓。给B/C的文字见[M3交接消息](m3-handoff-messages.md)。
+当前状态与版本见[M4最终评审](../meetings/M4-delivery-review.md)，成品见[交付索引](final-delivery.md)。A负责发布与课程提交协调，B/C当前无需返工，不重复模型实验或互审。
 
 ## 1. 全项目职责
 

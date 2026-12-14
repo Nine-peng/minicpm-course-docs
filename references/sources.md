@@ -8,7 +8,8 @@
 | upstream-code | 上游代码 | MiniCPM | https://github.com/OpenBMB/MiniCPM （核心仓库 README 指向的上游） | 初始化检出 f4293a1a7bde05d1acce99488235792615fc241b | 以原仓库 LICENSE 及组件许可为准 | 2026-11-30 | 不适用 |
 | model | 模型权重 | openbmb/MiniCPM5-1B（最终版，M0 候选） | https://huggingface.co/openbmb/MiniCPM5-1B | ac83f813ba7da263c51a9f3ec37c2072597e54af | Apache-2.0；官方模型卡明确覆盖模型权重；再分发时遵守原许可及通知要求 | 2026-12-01 | model-00000-of-00001.safetensors：7ab8fd86563125929be78aeec8cb3969c7ed2ead3be1ab9d3ec0a9fa69c8660d |
 | tokenizer | 分词器及模板 | 同一模型仓库的 tokenizer 与 chat_template.jinja | https://huggingface.co/openbmb/MiniCPM5-1B/tree/ac83f813ba7da263c51a9f3ec37c2072597e54af | ac83f813ba7da263c51a9f3ec37c2072597e54af | 同模型仓库 Apache-2.0 声明 | 2026-12-01 | 配置及模板校验值见下文；tokenizer 已在后续 FP16 运行中下载并加载 |
-| evaluation-data | 质量评估输入 | 待选型 | 待填 | 待填 | 待核验 | 待填 | 待填 |
+| Salesforce/wikitext | performance | 96 条，WikiText-2 raw train 等距抽样 | https://huggingface.co/datasets/Salesforce/wikitext | b08601e04326c79dfdd32d625aee71d232d685c3 | 项目归档声明 CC-BY-SA-3.0 / GFDL | 随冻结配置留档 | 4ce912233481963dbef50b244fb9a57204a2b48625d412387e9ba1b12c923b1f |
+| ceval/ceval-exam | quality | 52 科各 10 题，test 固定子集 | https://huggingface.co/datasets/ceval/ceval-exam | 85ae5586dbc20cac29d0bef4df66c6569b04c1a0 | 项目归档声明 CC-BY-NC-SA-4.0 | 随冻结配置留档 | 57376d74747c1ad6062228f060afc83e4bb7fea0b6238d3d5c0387d289881ba5 |
 
 引用论文时另记作者、年份、标题、永久链接及采用的方法。自编输入注明作者与 Git commit。
 
@@ -18,7 +19,7 @@
 - [模型配置](https://huggingface.co/openbmb/MiniCPM5-1B/blob/ac83f813ba7da263c51a9f3ec37c2072597e54af/config.json)：`LlamaForCausalLM`，原始声明 dtype 为 `bfloat16`，配置中的 Transformers 版本为 `5.6.2`；这些不是本机实际加载结果。M0 仍先验证 FP16 转换加载。
 - model 与 tokenizer 均指定完整 revision，后续不依赖浮动 `main`。
 - [提示模板](https://huggingface.co/openbmb/MiniCPM5-1B/blob/ac83f813ba7da263c51a9f3ec37c2072597e54af/chat_template.jinja)：使用 `apply_chat_template(..., add_generation_prompt=True, enable_thinking=False)`，模板会附加已闭合的空 think 段。项目确定性生成另设 `do_sample=False`、`max_new_tokens=32`，不能把官方采样示例参数混入。
-- 官方模型卡建议 Transformers >=5.6。依赖选择及本机测试见 [A 环境](../docs/environment-A.md) 和 [M0-A 日志](../logs/M0-A-loader.md)。来源准备阶段只获取元数据、模型卡、配置及模板；后续 A 已下载权重并通过 FP16 三条生成，见 M0-A 日志。
+- 官方模型卡建议 Transformers >=5.6。依赖选择及本机测试见 [A 环境](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/docs/environment-A.md) 和 [M0-A 日志](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/logs/M0-A-loader.md)。来源准备阶段只获取元数据、模型卡、配置及模板；后续 A 已下载权重并通过 FP16 三条生成，见 M0-A 日志。
 
 下载文件的 SHA256（原始字节）：
 

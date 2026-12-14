@@ -4,19 +4,18 @@
 
 ## 1. 范围与依据
 
-[课程要求摘录](requirements.md)要求构建/运行脚本、测试、README和版本记录；现有摘录没有列出M1必须由另一成员重装环境并复跑。独立复现原为本组额外安排，本次调整不声称修改教师要求。若教师另有明确要求、出现无法解释的环境问题，或新机器加入正式比较，再补对应验证；不自动给M4安排一次全量重跑。
+[课程要求摘录](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/docs/requirements.md)要求构建/运行脚本、测试、README和版本记录；现有摘录没有列出M1必须由另一成员重装环境并复跑。独立复现原为本组额外安排，本次调整不声称修改教师要求。若教师另有明确要求、出现无法解释的环境问题，或新机器加入正式比较，再补对应验证；不自动给M4安排一次全量重跑。
 
-以下内容保持齐备：固定模型/tokenizer revision、精确依赖、安装说明、实际命令、输入与配置哈希、代码SHA、原始JSONL、校验结果和可重建统计。安装说明见核心 `course/environment-setup.md` 和 `course/requirements-m0-lock.txt`，本机环境见 [environment-A.md](environment-A.md)。复用现有环境及缓存，不因进入M1重新安装或升级。
+以下内容保持齐备：固定模型/tokenizer revision、精确依赖、安装说明、实际命令、输入与配置哈希、代码SHA、原始JSONL、校验结果和可重建统计。安装说明见核心 `course/environment-setup.md` 和 `course/requirements-m0-lock.txt`，本机环境见 [environment-A.md](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/docs/environment-A.md)。复用现有环境及缓存，不因进入M1重新安装或升级。
 
 ## 2. 已有证据入口
 
 | 证据 | 入口 | 如何使用 |
 | --- | --- | --- |
-| M0兼容性与评审 | [M0评审](../meetings/M0-selection-review.md) | 不重跑九组 |
-| M1真实联调 | [validation](../logs/m1-validation/20261208/README.md) | 接口未变直接复用 |
-| 正式性能与质量失败记录 | [E00记录](../logs/m1-e00/20261209/README.md) | 性能已完成；质量需修协议，不删除0/520记录 |
-| B自测/CUDA审阅 | [审阅记录](../logs/m1-b-selftest-review/20261209/README.md) | 新增3项CPU通过；1192条旧CUDA记录核对通过，无需新GPU验证 |
-| 当前剩余任务 | [M1清单](m1-tasks.md) | 只执行清单中的未完成项 |
+| M0兼容性与评审 | [M0评审](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/meetings/M0-selection-review.md) | 不重跑九组 |
+| M1真实联调 | [validation](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/logs/m1-validation/20261208/README.md) | 接口未变直接复用 |
+| 正式性能与质量失败记录 | [E00记录](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/logs/m1-e00/20261209/README.md) | 历史性能记录及旧协议 0/520 记录 |
+| B自测/CUDA审阅 | [审阅记录](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/logs/m1-b-selftest-review/20261209/README.md) | 新增3项CPU通过；1192条旧CUDA记录核对通过，无需新GPU验证 |
 
 历史E00实际执行SHA是 `9fd1b778cf1e8698bea916a2d4e3e99ae63f3c6c`；后续集成B的1a9fd3e和文档提交不改变这个事实。原始目录内 `preparation.json` 的 model_executed=false 只描述准备阶段，运行结果以JSONL与退出码为准。
 
@@ -30,14 +29,20 @@ python data/processed/m1-e00/20261209/rebuild.py
 
 该脚本只读取归档JSONL，不需要CUDA或模型权重；结果写入同目录compact-summary.json。逐请求C汇总已随原始目录保存，当前5轮性能数据无需重新生成。若派生新的token指标，保存到新的文件并说明规则，不覆盖历史原始记录。离线重建不冒充独立环境/模型复现。
 
-## 4. 下一次真正需要模型运行的范围
 
-C先提交质量协议修订、固定3–5题小样本配置、实际commit和完整命令；A审阅后执行一次小样本。此时只看输出是否符合预定协议、计数/停止及保存是否正确，不把小样本得分当正式成绩。通过后冻结新配置，只补一次520题质量全量。
+## 4. M4 读取和复算
 
-目前核心 `course/configs/m1-e00.quality.json` 已因520/520无效回答退回draft_not_runnable，不能直接解除状态重跑。性能模板已有正式证据，不再将“准备→性能全量→质量全量”的循环列为默认下一步。已有运行命令保留在对应历史证据README中，仅用于追溯。
+M1 的旧质量协议已由 v3 受限单 token 协议替代，正式基线为 133/520。两版记录均保留用于追溯。M2 单项与 M3 组合正式结果已归档。
 
-新的实际运行继续使用 `course.scripts.prepare_m1_run` 绑定当时HEAD、输入和机器条件，生成新目录；不覆盖旧JSONL。接电、设备、依赖、模型revision和必要控制条件按实际记录；性能/质量不并发争用同一GPU。代码或快照改变后重新准备目录，不套用旧SHA。
+- [M2 结果与证据](https://github.com/Nine-peng/minicpm-course-docs/blob/docs/m4-tasks/docs/m2-results-and-metrics.md)
+- [M3 E06 配置、JSONL、退出码与比较输出](https://github.com/Nine-peng/minicpm-course-docs/tree/c0c12af/logs/m3-e06/20261213)
 
-## 5. 何时才补测
+在与记录兼容的核心仓库中读取已有记录。以下命令只做离线复算，变量指向归档中的实际文件。
 
-只在新机器正式参与比较、运行环境或影响行为/计时的代码改变、已有证据出现异常/缺口时，补受影响部分。新机器必须建立自己的基线，不能直接引用local-laptop-01算加速比；已有机器和路径未变，不为成员签名、阅读文档或“再确认一次”重复实验。
+```powershell
+python -B -m course.scripts.summarize_m1_records $record
+python -B -m course.scripts.compare_m2 $baseline $m2Record
+python -B -m course.scripts.compare_e06 $e06Record --docs-root $docsRoot
+```
+
+需要新测量时使用实际执行版本及冻结快照，在新输出目录运行。同机比较需核对工作负载、设备、计时和事件口径。现成结果的读取和复算无需加载模型。

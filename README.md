@@ -1,16 +1,8 @@
 # MiniCPM 端侧推理优化 · 课程资料
 
-**2026-12-13最新状态：M3冻结范围已完成最终技术审阅，报告、统计和两张图已归档；M3的PR/main交付待完成，尚未启动M4最终制作。** 当前入口：[M3最终报告](docs/m3-results-and-metrics.md)、[M3评审及Git状态](meetings/M3-combination-review.md)。下方较早阶段说明保留为历史，不安排重复实验或验收。
+2026-12-14：**M0–M3实验已完成，M4报告/PPT及配套材料审阅通过，上游PR已实际提交；课程渠道提交尚待完成。**
 
-计算机组成原理课程项目，研究量化、KV Cache 与批处理对单机推理延迟、吞吐及内存的影响，并解释计算量、访存和存储容量之间的关系。
-
-**当前阶段（2026-12-12）：M0/M1/M2已完成并合入main；M3进入开发准备，A配置草案、参考索引与量化门禁已完成，尚未运行M3 GPU。** 当前任务见[M3清单](docs/m3-tasks.md)，交付见[M3 A日志](logs/M3-A-integration.md)。已有M0、旧validation和正式参考不重跑。
-
-M3最小组合为NF4/cache on/batch=2/original，复用[M2结果](docs/m2-results-and-metrics.md)和M1参考。B负责组合路径，C接入E06测量，A统一审阅与GPU执行；独立环境复跑仍暂缓。可转发给B/C的文字见[M3交接消息](docs/m3-handoff-messages.md)。
-
-统一交付位于核心 `run/m1-e00` / [PR #7](https://github.com/Nine-peng/MiniCPM/pull/7) 与资料 `docs/m1-e00-results` / [PR #9](https://github.com/Nine-peng/minicpm-course-docs/pull/9)。实际运行SHA、后续集成SHA与main状态分别记录，不能混用；最终结论见[M1评审记录](meetings/M1-baseline-review.md)。
-
-实验安排采用“各自完成实验，按机器分组汇报”：每组优化前后在同一台机器上运行，统一测法，不跨机器混算收益。已登记 `local-laptop-01` 的配置见 [环境记录](docs/environment-A.md)；其他成员使用 [机器记录模板](templates/environment.md) 新建各自记录。
+当前状态与版本见[M4最终评审](meetings/M4-delivery-review.md)，成品见[交付索引](docs/final-delivery.md)。A负责发布与课程提交协调，B/C当前无需返工，不重复模型实验或互审。
 
 ## 两个仓库
 
@@ -36,21 +28,22 @@ templates/          日志、会议、结果表等可复制模板
 
 ## 从这里开始
 
-阅读顺序：**全项目分工 → M3任务 → M2实测结论**；提交时查协作指南，进入正式测量后查实验方案。
+阅读顺序：**全项目分工 → M4任务 → M2/M3实测结论**；提交时查协作指南，进入正式测量后查实验方案。
 
 | 文件 | 唯一主要作用 | 什么时候看/更新 |
 | --- | --- | --- |
 | [docs/team-plan.md](docs/team-plan.md) | 谁负责什么、M0–M4 阶段与进度、贡献登记 | 全程项目总览；职责和状态只在这里维护 |
 | **[docs/m0-tasks.md](docs/m0-tasks.md)** | **M0 每人要做、交什么、不必做什么及验收条件** | 已验收，保留要求与证据索引 |
-| [docs/m1-tasks.md](docs/m1-tasks.md) | M1 三人任务、交付、依赖和基线验收条件 | 当前执行；正式测量须冻结输入与测法 |
-| [docs/m2-tasks.md](docs/m2-tasks.md) | M2单项优化分工、公共入口改造、执行顺序与验收 | 现在可开发；正式测量须满足进入条件 |
-| [docs/m3-tasks.md](docs/m3-tasks.md) | M3联合验证分工、参考复用、最小运行范围与验收 | 当前执行；A准备完成，等待B/C接入 |
+| [docs/m1-tasks.md](docs/m1-tasks.md) | M1 三人任务、交付、依赖和基线验收条件 | 已完成，保留基线要求与证据 |
+| [docs/m2-tasks.md](docs/m2-tasks.md) | M2单项优化分工、公共入口改造、执行顺序与验收 | 已完成，保留单项对照与证据 |
+| [docs/m3-tasks.md](docs/m3-tasks.md) | M3联合验证分工、参考复用、最小运行范围与验收 | 已完成，保留组合结果与证据 |
+| [docs/m4-tasks.md](docs/m4-tasks.md) | 最终报告、PPT、上游贡献和课程提交分工 | 当前执行；A统一最终审阅 |
 | [docs/selection-and-assignments.md](docs/selection-and-assignments.md) | 技术选型理由、候选参数与模块接口；保留历史文件名 | 选型或接口变化时；不再列个人工作清单 |
 | [docs/member-guide.md](docs/member-guide.md) | 日常协作、Git 分支/PR、冲突和借机交接 | 各阶段通用操作手册 |
 | [docs/experiment-plan.md](docs/experiment-plan.md) | E00–E06 正式对照、指标、同机配对和质量口径 | M1–M3；不是 M0 待办表 |
 | [docs/requirements.md](docs/requirements.md) | 课程要求与本组交付边界 | 检查是否满足课程要求 |
 | [docs/environment-A.md](docs/environment-A.md) | local-laptop-01 的实际环境记录 | 该机器环境变化时；其他机器独立建记录 |
-| [docs/reproduction.md](docs/reproduction.md) | 安装说明、M1 validation 运行与汇总步骤 | M1 起逐步完善，M4 按它复现 |
+| [docs/reproduction.md](docs/reproduction.md) | 安装说明、M1 validation 运行与汇总步骤 | C在M4更新历史任务；独立环境复跑暂缓 |
 | [references/sources.md](references/sources.md) | 模型、数据、代码来源与许可 | 获取或更换资源时 |
 | [templates/m0-review.md](templates/m0-review.md) | M0 选型评审填空模板 | 复制到 meetings，再依据真实证据填写 |
 | [report/outline.md](report/outline.md)、[slides/outline.md](slides/outline.md) | 最终报告与答辩提纲 | 各模块补章节，M4 整合 |
