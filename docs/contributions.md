@@ -23,8 +23,8 @@ B的M4[推理章节](https://github.com/Nine-peng/minicpm-course-docs/blob/06044
 
 M2中B后续`7d2c69b`与A已接入修复存在重叠，不将该源提交直接列作已合并版本；采用范围以M2集成日志和实际执行版本为准。
 
-## 尚未计入完成的M4交付
+## M4完成归属与剩余事项
 
-C整合报告/PPT及最终来源/复现索引、A最终成品审阅及上游/课程提交，按[M4任务](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/docs/m4-tasks.md)继续。C整合时可补充实际交付链接，不能提前写“已提交课程平台”或“已向上游提交”。使用的模型、量化后端及公开数据来源另见[来源表](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/references/sources.md)，不计为本组自行实现或采集。
+C已完成报告Markdown/HTML/PDF、12页PPT及文字稿、复现/来源/贡献索引，并交付三项修订（0295d49、be58804）。A已接受修订，见[成品审阅](../logs/M4-C-delivery-review.md)。B提供上游文档片段，A完成说明修订、一次真实生成及离线token复核，已实际提交[上游PR #403](https://github.com/OpenBMB/MiniCPM/pull/403)。上述工作不重复计作新的正式实验。
 
-B上游批量推理原片段已交付，A完成说明修订、补丁整理和一次真实生成及离线token复核，见[记录](https://github.com/Nine-peng/minicpm-course-docs/blob/06044ebd5b65a8acd2c30d0d26d9c84e95139a74/logs/upstream-batching/20261213/README.md)。没有把课程既有E04/E06当作独立片段验证；实际上游PR尚未提交。
+最终状态与两仓库发布入口见[M4评审](../meetings/M4-delivery-review.md)。课程平台提交与答辩安排仍待完成；公开模型、后端和数据不是本组自行实现或采集。

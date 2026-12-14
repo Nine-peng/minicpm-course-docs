@@ -4,7 +4,7 @@
 
 本页说明谁做什么、交什么、按什么顺序完成。课程要求以[要求摘录](requirements.md)及教师最新通知为准；整体职责见[team-plan.md](team-plan.md)，历史结果直接引用[M2报告](m2-results-and-metrics.md)、[M3报告](m3-results-and-metrics.md)及[M3评审](../meetings/M3-combination-review.md)。不在此重复实验协议。
 
-当前进度（2026-12-13）：A三份章节已完成：[背景](../report/sections/system-background.md)、[量化](../report/sections/model-quantization.md)、[取舍](../report/sections/configuration-selection.md)；[贡献记录](contributions.md)、[上游状态](upstream-contribution.md)和核心README已整理。详见[M4 A日志](../logs/M4-A-writing.md)。B[推理章节](../report/sections/inference-optimization.md)已接收，[上游候选范围](upstream-contribution.md)已确定为1B批量推理文档小节。B上游片段已接收，A已完成[补丁与一次短功能验证](../logs/upstream-batching/20261213/README.md)。C最终整合及上游实际提交未完成，下面清单不要求A/B重复写已交章节。
+当前进度（2026-12-14）：报告、12页PPT及配套材料已经A审阅通过，[上游PR #403](https://github.com/OpenBMB/MiniCPM/pull/403)已实际提交。成品及发布版本见[最终评审](../meetings/M4-delivery-review.md)。下文角色分工保留为职责说明，不要求重复已完成工作；课程渠道提交及回执仍待登记。
 
 ## 1. 起点与交付目标
 
@@ -95,14 +95,14 @@ M3核心[PR #9](https://github.com/Nine-peng/MiniCPM/pull/9)与资料[PR #11](ht
 
 - [x] M0–M3实现、实验与技术评审已完成，两个M3收尾PR已合并。
 - [x] A背景/量化/方案章节完成并提供C整合入口。
-- [x] B推理章节已接收；上游小节及一次功能验证已完成，实际上游提交仍待完成。
-- [ ] C测量/结果章节完成，三方章节整合。
-- [ ] 最终报告PDF及可编辑来源齐全，PPT及制作来源齐全，导出可读。
-- [ ] 关键图表与结论可追溯；负结果、质量偏向、未测指标和未实施项如实说明。
-- [ ] 复现文档更新到M3，旧任务不再被误当待办；命令、实际版本及新运行目录规则清楚。
-- [ ] 来源/许可引用、数据版本/哈希和实际贡献完整，仓库未加入权重、虚拟环境或凭据。
-- [ ] 上游PR实际提交并登记链接/状态；未提交时明确保持未完成。
-- [ ] A最终审阅通过，两个仓库最终版本发布，交付索引可用。
+- [x] B推理章节已接收；上游小节及一次功能验证已完成，上游PR #403已提交。
+- [x] C测量/结果章节完成，三方章节整合。
+- [x] 最终报告PDF及可编辑来源齐全，PPT及制作来源齐全，导出可读。
+- [x] 关键图表与结论可追溯；负结果、质量偏向、未测指标和未实施项如实说明。
+- [x] 复现文档更新到M3，旧任务不再被误当待办；命令、实际版本及新运行目录规则清楚。
+- [x] 来源/许可引用、数据版本/哈希和实际贡献完整，仓库未加入权重、虚拟环境或凭据。
+- [x] 上游PR实际提交并登记链接/状态；未提交时明确保持未完成。
+- [x] A最终审阅通过，交付索引可用；两仓库发布入口见M4评审中的PR记录。
 - [ ] 按教师指定渠道提交并登记版本/回执，完成`meetings/M4-delivery-review.md`。
 
 任何教师新增硬性要求单独登记后处理。M4不以额外漂亮结果、上游必须合并、B/C再次签名或重复全量实验作为本组自设门槛。
